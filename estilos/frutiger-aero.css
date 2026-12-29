@@ -1,0 +1,12 @@
+/* Frutiger Aero: Tecnología optimista: vidrio brillante, agua, cielo y naturaleza. */
+:root{
+  --fondo:#d9f1ff;--fondo-2:#c3e9d0;--superficie:#f4fcff;--texto:#06344f;--texto-2:#24536e;--acento:#0673b8;--sobre-acento:#ffffff;--acento-2:#3f9a2f;--borde:#8fcbe8;--enlace:#06344f;--error:#b3261e;
+  --inv-fondo:#06344f;--inv-superficie:#1f4861;--inv-texto:#ffffff;--inv-borde:#6f8999;--inv-texto-2:#cdd6dc;--inv-acento:#89bddd;--inv-sobre-acento:#06344f;--inv-enlace:#89bddd;
+  --letra-titulo:"Nunito",sans-serif;
+  --letra:"Nunito",sans-serif;
+  --radio:14px;--radio-boton:99px;--sombra:inset 0 1px 0 #fff,0 8px 24px rgba(0,90,150,.25);--sombra-flota:inset 0 1px 0 #fff,0 26px 60px rgba(0,60,110,.5);
+}
+body{background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.9) 0 26px,transparent 28px),radial-gradient(circle at 84% 30%,rgba(255,255,255,.7) 0 44px,transparent 46px),linear-gradient(#74c7f5,#d6f2ff 45%,#c8edb4) fixed}
+.seccion--suave{background:rgba(255,255,255,.72)}.seccion:not(.seccion--suave,.seccion--inversa) .contenedor{background:rgba(244,252,255,.82);border-radius:22px;padding-block:32px}
+.boton{background:linear-gradient(#fff,#dff3fd 49%,#bfe5f8 50%,#e6f7ff);box-shadow:inset 0 1px 0 #fff,0 2px 6px rgba(0,80,140,.35)}.boton--principal{background:linear-gradient(#2f86bd,#0b69a8 49%,#045488 50%,#0a6cad);border-color:#045488}.boton--texto{background:none;box-shadow:none}
+.barra{background:linear-gradient(#fff,#e2f4fd 50%,#cdebfa 51%,#e9f8ff)}

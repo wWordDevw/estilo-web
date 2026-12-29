@@ -1,0 +1,9 @@
+/* Diseño plano: Quita brillo y volumen: solo color, forma y texto. */
+:root{
+  --fondo:#ffffff;--fondo-2:#eaf2f8;--superficie:#ffffff;--texto:#22313f;--texto-2:#4d6072;--acento:#1f6fb2;--sobre-acento:#ffffff;--acento-2:#e67e22;--borde:#c9d8e4;--enlace:#1f6fb2;--error:#b3261e;
+  --inv-fondo:#22313f;--inv-superficie:#384652;--inv-texto:#ffffff;--inv-borde:#7f8890;--inv-texto-2:#d3d6d9;--inv-acento:#95bcda;--inv-sobre-acento:#22313f;--inv-enlace:#95bcda;
+  --letra-titulo:"Figtree",sans-serif;
+  --letra:"Figtree",sans-serif;
+  --radio:4px;--radio-boton:4px;--grosor:0px;--sombra-flota:0 0 0 1px #c9d8e4;
+}
+.tarjeta{background:var(--fondo-2)}.seccion--suave .tarjeta{background:#fff}.boton{background:#d5e3ee}.boton--principal{background:var(--acento)}.icono{background:var(--acento-2);color:#22313f}.barra{border-bottom:3px solid var(--acento)}.campo input,.campo textarea,.campo select,.tabla-marco{border:2px solid #8aa2b5}

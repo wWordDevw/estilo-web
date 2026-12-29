@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landing bento</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+.bento{display:grid;gap:var(--hueco);grid-template-columns:1fr}
+@media(min-width:620px){.bento{grid-template-columns:1fr 1fr}.b-grande,.b-ancha{grid-column:span 2}}
+@media(min-width:980px){.bento{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;grid-auto-rows:minmax(190px,auto)}.b-grande{grid-row:span 2}.b-alta{grid-row:span 2}}
+.b-dato,.b-cierre{align-content:space-between}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="landing-bento" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra"><div class="contenedor">
+  <a class="marca" href="#inicio">Tu marca</a>
+  <nav aria-label="Principal"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#preguntas">Preguntas</a></nav>
+  <a class="boton boton--principal solo-ancho" href="#contacto">Contacto</a>
+  <button class="boton solo-movil" type="button" data-abre="menu" aria-haspopup="dialog">Menú</button>
+</div></header>
+<dialog class="menu-completo" id="menu" aria-label="Menú"><div class="contenedor" style="padding-block:16px 40px;display:grid;gap:40px">
+  <div class="entre"><span class="marca">Tu marca</span><button class="boton" type="button" data-cierra>Cerrar</button></div>
+  <nav aria-label="Menú completo"><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></nav>
+</div></dialog>
+<main id="contenido">
+<section class="seccion" id="servicios"><div class="contenedor"><div class="cabecera-seccion"><h1>El producto entero en una mirada</h1><p class="entradilla">Cada celda enseña una sola idea. La más importante es la más grande.</p></div>
+<div class="bento">
+  <article class="tarjeta b-grande"><h2>La función principal</h2><p class="texto-2">Lo que más se usa, con una imagen que lo demuestre.</p><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Demostración principal"><span>Demostración principal</span></div></article>
+  <article class="tarjeta b-dato"><p class="precio">00 %</p><p class="texto-2">Un dato propio y comprobable</p></article>
+  <article class="tarjeta"><h3>Un ajuste que se prueba aquí</h3><label class="opcion"><input class="interruptor" type="checkbox" checked> Activado</label></article>
+  <article class="tarjeta b-alta"><h3>Integraciones</h3><ul class="pila pila--junta"><li class="etiqueta">Herramienta uno</li><li class="etiqueta">Herramienta dos</li><li class="etiqueta">Herramienta tres</li><li class="etiqueta">Herramienta cuatro</li></ul></article>
+  <article class="tarjeta b-ancha"><p class="cita">«Una frase corta de un cliente.»</p><p class="texto-2">Nombre y empresa</p></article>
+  <article class="tarjeta"><h3>Seguridad</h3><p class="texto-2">Qué protege y cómo.</p></article>
+  <article class="tarjeta b-cierre"><h3>Pruébalo con tus datos</h3><a class="boton boton--principal" href="#contacto">Crear cuenta</a></article>
+</div></div></section>
+<section class="seccion" id="preguntas"><div class="contenedor dos" style="align-items:start"><h2>Dudas que frenan la decisión</h2><div>
+  <details open><summary>¿Cuánto cuesta?</summary><p>Responde con un rango o con lo que cambia el precio.</p></details>
+  <details><summary>¿Cuánto tarda?</summary><p>Da un plazo real y de qué depende.</p></details>
+  <details><summary>¿Qué pasa si no me sirve?</summary><p>Explica garantías, cambios o cancelación.</p></details>
+</div></div></section>
+<section class="seccion seccion--inversa" id="contacto"><div class="contenedor dos">
+  <div class="pila"><h2>Invita a dar el siguiente paso</h2><p class="entradilla">Explica qué pasa después de escribir y cuánto tardas en responder.</p></div>
+  <form class="pila" data-prueba>
+    <div class="campo"><label for="c-nombre">Nombre</label><input id="c-nombre" autocomplete="name" required><p class="fallo" hidden>Escribe tu nombre.</p></div>
+    <div class="campo"><label for="c-correo">Correo</label><input id="c-correo" type="email" autocomplete="email" required><p class="fallo" hidden>Escribe un correo válido, como nombre@ejemplo.com.</p></div>
+    <div class="campo"><label for="c-msj">Mensaje</label><textarea id="c-msj" required></textarea><p class="fallo" hidden>Cuéntanos qué necesitas.</p></div>
+    <button class="boton boton--principal">Enviar mensaje</button>
+  </form>
+</div></section>
+</main>
+<footer class="pie"><div class="contenedor entre"><span class="marca">Tu marca</span><nav class="fila" aria-label="Pie"><a href="#">Privacidad</a><a href="#">Términos</a><a href="mailto:correo@ejemplo.com">Correo</a></nav></div></footer>
+<script src="../js/base.js"></script>
+</body>
+</html>

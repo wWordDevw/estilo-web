@@ -1,0 +1,14 @@
+/* Liquid Glass: Un material que curva la luz, se adapta al fondo y reacciona al uso. */
+:root{
+  --fondo:#cfe0f4;--fondo-2:#bcd3ee;--superficie:#eef5fd;--texto:#0b1b30;--texto-2:#2d4361;--acento:#0a4fc4;--sobre-acento:#ffffff;--acento-2:#a83a1e;--borde:#a9c3e2;--enlace:#0a4fc4;--error:#a6251f;
+  --inv-fondo:#0b1b30;--inv-superficie:#233245;--inv-texto:#ffffff;--inv-borde:#717b87;--inv-texto-2:#ced1d6;--inv-acento:#779dde;--inv-sobre-acento:#0b1b30;--inv-enlace:#779dde;
+  --letra-titulo:"Inter",system-ui,sans-serif;
+  --letra:"Inter",system-ui,sans-serif;
+  --radio:30px;--radio-boton:99px;--sombra:inset 0 1px 1px #fff,inset 0 -1px 1px rgba(255,255,255,.6),0 18px 40px -18px rgba(10,30,70,.5);--sombra-flota:inset 0 1px 1px #fff,0 40px 90px -20px rgba(10,30,70,.65);--curva:cubic-bezier(.3,1.4,.5,1);--tiempo:.35s;
+}
+body{background:linear-gradient(160deg,#a9cdf5,#e9d6f2 45%,#ffd9b8 75%,#bfe6e0) fixed}.seccion--suave,.pie{background:none}
+.barra{top:12px;margin:12px auto 0;width:min(calc(100% - 24px),1180px);border-radius:99px;border:1px solid rgba(255,255,255,.7)}.barra>.contenedor{min-height:60px;padding-inline:22px 10px}
+.barra,.dialogo,.hoja,.hoja-inferior,.cookies,.tarjeta{background:rgba(245,250,255,.7);backdrop-filter:blur(14px) saturate(190%);border-color:rgba(255,255,255,.75)}
+.chromium .barra,.chromium .dialogo,.chromium .cookies{backdrop-filter:blur(7px) url(#lente) saturate(180%)}
+.boton{box-shadow:inset 0 1px 1px rgba(255,255,255,.9),0 4px 12px rgba(10,30,70,.18)}.boton--texto{box-shadow:none}.boton:active{transform:scale(1.05,.95)}.seccion--inversa .tarjeta{background:var(--superficie)}.app .barra{margin:0}
+@media(prefers-reduced-transparency:reduce){.barra,.dialogo,.hoja,.hoja-inferior,.cookies,.tarjeta{background:#eef5fd!important;backdrop-filter:none!important}}

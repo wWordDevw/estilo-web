@@ -1,0 +1,334 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fichas de estilos de diseño",
+  "type": "object",
+  "required": [
+    "version",
+    "familias",
+    "reglas_comunes",
+    "estilos"
+  ],
+  "properties": {
+    "estilos": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ficha"
+      }
+    },
+    "niveles_construccion": {
+      "type": "object"
+    },
+    "capas": {
+      "type": "object"
+    },
+    "nota_niveles": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "ficha": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "nombre",
+        "alias",
+        "familia",
+        "epoca",
+        "idea",
+        "senas",
+        "receta_css",
+        "usar_en",
+        "evitar_en",
+        "riesgos",
+        "combina_con",
+        "respaldo",
+        "construccion",
+        "tipografias",
+        "plantillas"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "nombre": {
+          "type": "string",
+          "minLength": 1
+        },
+        "alias": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "familia": {
+          "enum": [
+            "material",
+            "composicion",
+            "actitud",
+            "epoca",
+            "atmosfera",
+            "experiencia"
+          ]
+        },
+        "epoca": {
+          "type": "string",
+          "minLength": 1
+        },
+        "idea": {
+          "type": "string",
+          "minLength": 1
+        },
+        "senas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "receta_css": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "usar_en": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "evitar_en": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "riesgos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "combina_con": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "respaldo": {
+          "type": "object",
+          "required": [
+            "nivel",
+            "fuentes"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "nivel": {
+              "enum": [
+                "primaria",
+                "secundaria",
+                "sin_contrastar"
+              ]
+            },
+            "fuentes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^https://"
+              }
+            }
+          }
+        },
+        "caso_propio": {
+          "type": "object",
+          "required": [
+            "proyecto",
+            "archivo",
+            "reglas"
+          ],
+          "properties": {
+            "proyecto": {
+              "type": "string",
+              "minLength": 1
+            },
+            "archivo": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reglas": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1
+            },
+            "nota": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "construccion": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "nivel",
+            "afecta_construccion",
+            "como_afecta",
+            "capas",
+            "componentes",
+            "mecanismos",
+            "se_aplica_encima"
+          ],
+          "properties": {
+            "nivel": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "tipico",
+                "minimo",
+                "maximo"
+              ],
+              "properties": {
+                "tipico": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 5
+                },
+                "minimo": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 5
+                },
+                "maximo": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 5
+                }
+              }
+            },
+            "afecta_construccion": {
+              "enum": [
+                "no",
+                "poco",
+                "si",
+                "del_todo"
+              ]
+            },
+            "como_afecta": {
+              "type": "string",
+              "minLength": 1
+            },
+            "capas": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "tokens",
+                  "css_avanzado",
+                  "estructura",
+                  "componentes",
+                  "comportamiento",
+                  "scroll",
+                  "recursos",
+                  "escena",
+                  "navegacion"
+                ]
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "componentes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true,
+              "minItems": 1
+            },
+            "mecanismos": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "se_aplica_encima": {
+              "enum": [
+                "si",
+                "con_ajustes",
+                "no"
+              ]
+            },
+            "version_ligera": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "tipografias": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "titulares",
+            "texto",
+            "incluidas"
+          ],
+          "properties": {
+            "titulares": {
+              "type": "string"
+            },
+            "texto": {
+              "type": "string"
+            },
+            "incluidas": {
+              "type": "boolean"
+            },
+            "nota": {
+              "type": "string"
+            }
+          }
+        },
+        "plantillas": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "landing-clasica",
+              "landing-bento",
+              "landing-editorial",
+              "landing-rejilla",
+              "landing-scroll",
+              "landing-producto",
+              "escena-3d",
+              "panel-lateral",
+                "panel-datos",
+              "escritorio-ventanas",
+              "login-centrado",
+              "login-dividido",
+              "modales",
+              "cargas",
+              "componentes"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

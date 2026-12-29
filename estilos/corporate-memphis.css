@@ -1,0 +1,9 @@
+/* Corporate Memphis: Personas planas de extremidades largas que hacen amable a una empresa. */
+:root{
+  --fondo:#ffffff;--fondo-2:#f1f0ff;--superficie:#ffffff;--texto:#23224a;--texto-2:#55547c;--acento:#5b4cf0;--sobre-acento:#ffffff;--acento-2:#ff7a7a;--borde:#dedcf7;--enlace:#5b4cf0;--error:#b3261e;
+  --inv-fondo:#23224a;--inv-superficie:#39385c;--inv-texto:#ffffff;--inv-borde:#7f7f96;--inv-texto-2:#d3d3db;--inv-acento:#aaa3f8;--inv-sobre-acento:#23224a;--inv-enlace:#aaa3f8;
+  --letra-titulo:"Nunito",sans-serif;
+  --letra:"Nunito",sans-serif;
+  --radio:18px;--radio-boton:99px;--peso-titulo:800;--sombra:0 10px 30px rgba(91,76,240,.1);
+}
+.imagen{border:0;background:radial-gradient(circle at 30% 38%,#ffc4a8 0 11%,transparent 11.5%),radial-gradient(ellipse at 32% 82%,#5b4cf0 0 27%,transparent 27.5%),radial-gradient(circle at 72% 30%,#7ad9c4 0 15%,transparent 15.5%),radial-gradient(ellipse at 74% 84%,#ff7a7a 0 25%,transparent 25.5%),#e9e6ff}.icono{border:0;background:#ffe1e1;border-radius:50%}

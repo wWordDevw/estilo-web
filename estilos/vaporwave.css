@@ -1,0 +1,9 @@
+/* Vaporwave: Nostalgia irónica en rosa y turquesa. */
+:root{color-scheme:dark;
+  --fondo:#241046;--fondo-2:#35165f;--superficie:#3f1c70;--texto:#ffe9fb;--texto-2:#e3c1f0;--acento:#ff71ce;--sobre-acento:#240a3c;--acento-2:#01cdfe;--borde:#7b45b8;--enlace:#ff71ce;--error:#ff8a80;
+  --inv-superficie:#3f1c70;--inv-texto:#ffe9fb;--inv-texto-2:#e3c1f0;--inv-acento:#ff71ce;--inv-sobre-acento:#240a3c;--inv-borde:#7b45b8;--inv-fondo:#35165f;--inv-enlace:#ff71ce;
+  --letra-titulo:"Archivo Black",Impact,sans-serif;
+  --letra:"Space Grotesk",system-ui,sans-serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--grosor:2px;--sombra:6px 6px 0 #01cdfe;--sombra-flota:10px 10px 0 #ff71ce;
+}
+body{background:linear-gradient(rgba(255,113,206,.28) 2px,transparent 2px) 0 0/100% 56px,linear-gradient(90deg,rgba(1,205,254,.2) 2px,transparent 2px) 0 0/56px 100%,linear-gradient(#241046,#4a1a72) fixed}.barra,.pie,.app .lado{background:#241046}.seccion:not(.seccion--suave,.seccion--inversa)>.contenedor{background:rgba(36,16,70,.9)}h1{color:#ffe9fb;text-shadow:3px 3px 0 #b3338a,6px 6px 0 #0a7f9e}.imagen{background:radial-gradient(circle at 50% 62%,transparent 0 30%,#241046 30.5%),linear-gradient(#fffb96,#ff71ce 60%,#b967ff)}.escena,.escena-final{background:none}

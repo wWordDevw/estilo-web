@@ -1,0 +1,24 @@
+{
+  "version": "0.1.0",
+  "nota": "Todas son libres (SIL OFL) y vienen de Google Fonts. La licencia de cada una se guarda en fuentes/licencias.",
+  "familias": [
+    {"id":"inter","nombre":"Inter","spec":"Inter:wght@400..800","tipo":"palo seco neutra","sirve_para":"interfaz y texto"},
+    {"id":"spacegrotesk","nombre":"Space Grotesk","spec":"Space+Grotesk:wght@400..700","tipo":"geométrica con carácter","sirve_para":"titulares técnicos"},
+    {"id":"playfairdisplay","nombre":"Playfair Display","spec":"Playfair+Display:ital,wght@0,400..900;1,400..900","tipo":"serifa de alto contraste","sirve_para":"titulares elegantes y palabras en cursiva"},
+    {"id":"archivoblack","nombre":"Archivo Black","spec":"Archivo+Black","tipo":"palo seco muy gruesa","sirve_para":"titulares de impacto"},
+    {"id":"poiretone","nombre":"Poiret One","spec":"Poiret+One","tipo":"art déco fina","sirve_para":"titulares grandes"},
+    {"id":"vt323","nombre":"VT323","spec":"VT323","tipo":"terminal de píxeles","sirve_para":"consola y retro"},
+    {"id":"pressstart2p","nombre":"Press Start 2P","spec":"Press+Start+2P","tipo":"8 bits","sirve_para":"titulares cortos"},
+    {"id":"jetbrainsmono","nombre":"JetBrains Mono","spec":"JetBrains+Mono:wght@400..700","tipo":"monoespaciada","sirve_para":"código y datos"},
+    {"id":"patrickhand","nombre":"Patrick Hand","spec":"Patrick+Hand","tipo":"manuscrita legible","sirve_para":"texto dibujado a mano"},
+    {"id":"bebasneue","nombre":"Bebas Neue","spec":"Bebas+Neue","tipo":"condensada en mayúsculas","sirve_para":"carteles"},
+    {"id":"orbitron","nombre":"Orbitron","spec":"Orbitron:wght@400..900","tipo":"futurista","sirve_para":"titulares de ciencia ficción"},
+    {"id":"fredoka","nombre":"Fredoka","spec":"Fredoka:wght@400..700","tipo":"redondeada","sirve_para":"marcas amables"},
+    {"id":"fraunces","nombre":"Fraunces","spec":"Fraunces:wght@400..900","tipo":"serifa blanda","sirve_para":"editorial y marcas naturales"},
+    {"id":"oswald","nombre":"Oswald","spec":"Oswald:wght@400..700","tipo":"condensada","sirve_para":"carteles y titulares largos"},
+    {"id":"jost","nombre":"Jost","spec":"Jost:wght@400..800","tipo":"geométrica años 20","sirve_para":"Bauhaus y modernismo"},
+    {"id":"roboto","nombre":"Roboto","spec":"Roboto:wght@400..700","tipo":"palo seco de sistema","sirve_para":"interfaz Material"},
+    {"id":"nunito","nombre":"Nunito","spec":"Nunito:wght@400..900","tipo":"redondeada suave","sirve_para":"interfaz amable"},
+    {"id":"figtree","nombre":"Figtree","spec":"Figtree:wght@400..800","tipo":"geométrica limpia","sirve_para":"interfaz y titulares","alternativa_libre_a":"Matter (de pago)"}
+  ]
+}

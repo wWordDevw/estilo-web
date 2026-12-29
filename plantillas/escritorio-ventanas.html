@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escritorio con ventanas</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+body{background:var(--mesa,var(--fondo-2))}.mesa{padding:16px;display:grid;gap:16px;padding-bottom:90px}
+.iconos{display:flex;flex-wrap:wrap;gap:12px}.iconos button{background:var(--fondo);border:0;color:var(--texto);display:grid;justify-items:center;gap:6px;width:96px;padding:8px;border-radius:min(var(--radio),12px)}
+.ventana{background:var(--superficie);border:max(1px,var(--grosor)) solid var(--borde);border-radius:var(--radio);box-shadow:var(--sombra-flota);overflow:hidden}
+.titulo-ventana{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--acento);color:var(--sobre-acento);padding:6px 6px 6px 14px;touch-action:none;user-select:none}.titulo-ventana h2{font-size:1rem;color:inherit}.titulo-ventana button{width:32px;height:30px;border:1px solid currentColor;background:none;color:inherit;line-height:1}
+.titulo-ventana:focus-visible{outline-offset:-4px;outline-color:var(--sobre-acento)}.ventana-cuerpo{padding:18px}
+.tareas{position:fixed;inset:auto 0 0;z-index:900;background:var(--superficie);border-top:max(1px,var(--grosor)) solid var(--borde);padding:8px 14px;display:flex;gap:16px;align-items:center;overflow-x:auto}.tareas .marca{margin:0}.tareas .fila{flex-wrap:nowrap}.tareas .boton{min-height:38px;padding:4px 12px;white-space:nowrap}.tareas [aria-pressed=true]{background:var(--fondo-2)}
+@media(min-width:820px){.mesa{min-height:100vh;position:relative;overflow:hidden}.iconos{flex-direction:column;align-content:start;width:110px;flex-wrap:nowrap}.ventana{position:absolute;left:var(--x);top:var(--y);width:350px}.titulo-ventana{cursor:move}}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="escritorio-ventanas" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido" class="mesa"><h1 class="oculto">Escritorio</h1>
+  <nav class="iconos" aria-label="Abrir ventana"><button type="button" data-ven="v1"><span class="icono" aria-hidden="true">A</span>Sobre mí</button><button type="button" data-ven="v2"><span class="icono" aria-hidden="true">B</span>Proyectos</button><button type="button" data-ven="v3"><span class="icono" aria-hidden="true">C</span>Contacto</button></nav>
+  <section class="ventana" id="v1" aria-labelledby="tv1" style="--x:150px;--y:40px"><header class="titulo-ventana"><h2 id="tv1">Sobre mí</h2><button type="button" data-oculta aria-label="Cerrar Sobre mí">×</button></header><div class="ventana-cuerpo pila"><p>Quién eres y qué haces, en un párrafo corto.</p><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Retrato o logotipo"><span>Retrato o logotipo</span></div></div></section>
+  <section class="ventana" id="v2" aria-labelledby="tv2" style="--x:520px;--y:110px"><header class="titulo-ventana"><h2 id="tv2">Proyectos</h2><button type="button" data-oculta aria-label="Cerrar Proyectos">×</button></header><div class="ventana-cuerpo"><ul class="pila"><li><a href="#">Proyecto uno</a></li><li><a href="#">Proyecto dos</a></li><li><a href="#">Proyecto tres</a></li></ul></div></section>
+  <section class="ventana" id="v3" aria-labelledby="tv3" style="--x:300px;--y:330px"><header class="titulo-ventana"><h2 id="tv3">Contacto</h2><button type="button" data-oculta aria-label="Cerrar Contacto">×</button></header><form class="ventana-cuerpo pila" data-prueba><div class="campo"><label for="v-correo">Correo</label><input id="v-correo" type="email" required><p class="fallo" hidden>Escribe un correo válido.</p></div><button class="boton boton--principal">Enviar</button></form></section>
+</main>
+<footer class="tareas"><span class="marca">Inicio</span><div class="fila" id="tareas"></div></footer>
+<script>
+/* Ventanas: se arrastran por el título, también con flechas; en móvil se apilan. */
+addEventListener('DOMContentLoaded',function(){var V=[].slice.call(document.querySelectorAll('.ventana')),z=5,T=document.getElementById('tareas');
+function frente(v){v.style.zIndex=++z}function estado(){V.forEach(function(v){v._b.setAttribute('aria-pressed',!v.hidden)})}
+V.forEach(function(v){var h=v.querySelector('header'),b=document.createElement('button');b.type='button';b.className='boton';b.textContent=v.querySelector('h2').textContent;b.onclick=function(){v.hidden=!v.hidden;frente(v);estado()};v._b=b;T.append(b);
+v.addEventListener('pointerdown',function(){frente(v)});v.querySelector('[data-oculta]').onclick=function(){v.hidden=true;estado();b.focus()};
+h.tabIndex=0;h.setAttribute('role','group');h.setAttribute('aria-label','Mover ventana con las flechas');
+function mueve(dx,dy){var s=getComputedStyle(v),x=parseFloat(s.getPropertyValue('--x'))+dx,y=parseFloat(s.getPropertyValue('--y'))+dy;v.style.setProperty('--x',Math.max(0,Math.min(innerWidth-80,x))+'px');v.style.setProperty('--y',Math.max(0,Math.min(innerHeight-110,y))+'px')}
+h.addEventListener('keydown',function(e){var k={ArrowLeft:[-16,0],ArrowRight:[16,0],ArrowUp:[0,-16],ArrowDown:[0,16]}[e.key];if(k&&e.target===h){e.preventDefault();mueve(k[0],k[1])}});
+h.addEventListener('pointerdown',function(e){if(e.target.closest('button')||innerWidth<820)return;h.setPointerCapture(e.pointerId);var X=e.clientX,Y=e.clientY;h.onpointermove=function(n){mueve(n.clientX-X,n.clientY-Y);X=n.clientX;Y=n.clientY}});h.addEventListener('pointerup',function(){h.onpointermove=null})});
+document.querySelectorAll('[data-ven]').forEach(function(b){b.onclick=function(){var v=document.getElementById(b.dataset.ven);v.hidden=false;frente(v);estado();v.querySelector('header').focus()}});estado()});
+</script>
+<script src="../js/base.js"></script>
+</body>
+</html>

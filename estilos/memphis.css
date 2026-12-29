@@ -1,0 +1,9 @@
+/* Memphis: Geometría juguetona contra el buen gusto serio. */
+:root{
+  --fondo:#fffaf0;--fondo-2:#ffe3ee;--superficie:#ffffff;--texto:#1c1c3a;--texto-2:#45456a;--acento:#d81e6f;--sobre-acento:#ffffff;--acento-2:#00a8a0;--borde:#1c1c3a;--enlace:#1c1c3a;--error:#b3261e;
+  --inv-fondo:#1c1c3a;--inv-superficie:#33334e;--inv-texto:#ffffff;--inv-borde:#7b7b8d;--inv-texto-2:#d2d2d8;--inv-acento:#e982b0;--inv-sobre-acento:#1c1c3a;--inv-enlace:#e982b0;
+  --letra-titulo:"Archivo Black",Impact,sans-serif;
+  --letra:"Jost",sans-serif;
+  --radio:0px;--radio-boton:99px;--peso-titulo:400;--grosor:3px;--sombra:8px 8px 0 #00c2b8;--sombra-flota:12px 12px 0 #ffd23f;
+}
+body{background:radial-gradient(#1c1c3a 2px,transparent 2.5px) 0 0/34px 34px,var(--fondo)}.seccion:not(.seccion--suave,.seccion--inversa)>.contenedor{background:var(--fondo);padding-block:28px}.seccion--suave{background:#ffe3ee;border-block:3px solid #1c1c3a}.tarjeta:nth-child(3n+1){box-shadow:8px 8px 0 #ffd23f}.tarjeta:nth-child(3n){box-shadow:8px 8px 0 #ff5fa2}.imagen{background:radial-gradient(circle at 25% 30%,#ffd23f 0 18%,transparent 18.5%),repeating-linear-gradient(135deg,#00c2b8 0 8px,#fffaf0 8px 18px)}.icono{background:#ffd23f;border-radius:50%}

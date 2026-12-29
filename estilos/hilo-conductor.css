@@ -1,0 +1,11 @@
+/* Hilo conductor: Una sola idea de marca se transforma mientras bajas y va llevando de una sección a otra. */
+:root{
+  --fondo:#ffffff;--fondo-2:#eceef4;--superficie:#ffffff;--texto:#06122a;--texto-2:#4d566b;--acento:#7a3cf5;--sobre-acento:#ffffff;--acento-2:#06122a;--borde:#d5d9e4;--enlace:#7a3cf5;--error:#b3261e;
+  --inv-fondo:#06122a;--inv-superficie:#14213f;--inv-texto:#ffffff;--inv-texto-2:#b9c1d3;--inv-acento:#b79bff;--inv-sobre-acento:#06122a;--inv-borde:#33405f;--inv-enlace:#b79bff;
+  --letra-titulo:"Figtree",sans-serif;
+  --letra:"Figtree",sans-serif;
+  --radio:24px;--radio-boton:99px;--peso-titulo:600;--ajuste-titulo:-.035em;--h1:clamp(2.7rem,6.6vw,6.6rem);--h2:clamp(1.9rem,3.9vw,3.7rem);--ancho:1300px;--curva:cubic-bezier(.16,1,.3,1);--tiempo:.35s;--sombra-flota:0 30px 80px rgba(6,18,42,.4);--trama:none;
+}
+.barra{border:0;background:rgba(255,255,255,.94)}h1 em,h2 em,.cita{font-family:"Playfair Display",serif;font-style:italic;font-weight:500}.boton:not(.boton--principal,.boton--texto){border-color:var(--acento)}
+.imagen{border:0;background:linear-gradient(150deg,#dcd3ff,#c3d5fa)}.tarjeta{border-color:transparent;background:var(--fondo-2)}.seccion--suave .tarjeta{background:#fff}.seccion--inversa{background:radial-gradient(60% 70% at 80% 110%,#3a1d86,transparent 70%),var(--fondo)}
+.menu-completo{background:#06122a;--texto:#fff;color:#fff;--fondo:#06122a}.menu-completo .boton{--texto:#fff;background:#1b2744;color:#fff}.menu-completo .marca{color:#fff}

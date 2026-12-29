@@ -1,0 +1,3253 @@
+{
+  "$schema": "./estilos.schema.json",
+  "version": "1.0.0",
+  "actualizado": "2026-12-29",
+  "idioma": "es",
+  "familias": {
+    "material": "De qué parece hecha la superficie",
+    "composicion": "Cómo se ordena la página",
+    "actitud": "Qué postura transmite",
+    "epoca": "Qué momento histórico evoca",
+    "atmosfera": "Qué ambiente crea el fondo",
+    "experiencia": "Cómo se vive el recorrido"
+  },
+  "niveles_respaldo": {
+    "primaria": "Leí la fuente original, al menos su parte inicial",
+    "secundaria": "Lo vi en resúmenes de búsqueda; falta leer la fuente",
+    "sin_contrastar": "Conocimiento general, sin fuente consultada"
+  },
+  "nota_respaldo": "El nivel cubre la definición y la época. Las recetas CSS y las recomendaciones de uso son criterio propio y no se han probado en navegador, salvo las de caso_propio.",
+  "reglas_comunes": [
+    "Comprobar el contraste del texto (4.5:1) y de los controles (3:1)",
+    "Foco de teclado siempre visible",
+    "Respetar prefers-reduced-motion y prefers-reduced-transparency",
+    "Dar un respaldo sólido a todo efecto que el navegador pueda no soportar",
+    "El efecto va donde ayuda a entender, no en toda la página"
+  ],
+  "niveles_construccion": {
+    "1": {
+      "nombre": "Piel",
+      "que_cambia": "Solo colores, letra, bordes y sombras",
+      "afecta_construccion": "No. Se aplica encima de una web ya hecha."
+    },
+    "2": {
+      "nombre": "Superficie",
+      "que_cambia": "Material y estados de los componentes, fondos y recursos gráficos",
+      "afecta_construccion": "Poco. Mismo HTML; hay que cuidar capas, respaldo y estados."
+    },
+    "3": {
+      "nombre": "Estructura",
+      "que_cambia": "Rejilla, jerarquía, orden y cantidad de contenido",
+      "afecta_construccion": "Sí. Se decide antes de maquetar."
+    },
+    "4": {
+      "nombre": "Componentes",
+      "que_cambia": "Piezas propias con comportamiento: menús, ventanas, paneles, tablas",
+      "afecta_construccion": "Sí. Lleva JavaScript, estados, teclado y pruebas."
+    },
+    "5": {
+      "nombre": "Experiencia",
+      "que_cambia": "El recorrido entero: scroll, escena, carga y paso entre páginas",
+      "afecta_construccion": "Del todo. Manda sobre la arquitectura, el contenido, la carga y el plan de trabajo."
+    }
+  },
+  "capas": {
+    "tokens": "Colores, tipografía, bordes, sombras",
+    "css_avanzado": "Filtros, máscaras, capas y fondos que cuestan de pintar",
+    "estructura": "Cambia el HTML, el orden o la rejilla",
+    "componentes": "Necesita piezas propias (menú, ventana emergente, tarjeta) con sus estados",
+    "comportamiento": "Necesita JavaScript: estado, teclado, foco, eventos",
+    "scroll": "El desplazamiento controla lo que se ve",
+    "recursos": "Hay que producir imágenes, vídeo, ilustración o modelos",
+    "escena": "Canvas o WebGL",
+    "navegacion": "Cambia cómo se carga o se pasa de una página a otra"
+  },
+  "nota_niveles": "Los niveles son criterio propio, no un estándar. \"tipico\" es la versión reconocible del estilo; \"minimo\" y \"maximo\", hasta dónde baja o sube.",
+  "estilos": [
+    {
+      "id": "esqueuomorfismo",
+      "nombre": "Esqueuomorfismo",
+      "alias": [
+        "Skeuomorphism"
+      ],
+      "familia": "material",
+      "epoca": "Años 2000 hasta inicios de 2010",
+      "idea": "La interfaz imita objetos reales para que se entienda sin aprender.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Los controles imitan objetos, así que cada uno necesita su forma y su respuesta física (girar, pulsar, deslizar).",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "componentes",
+          "comportamiento",
+          "recursos"
+        ],
+        "componentes": [
+          "perilla o interruptor con teclado",
+          "botón con hundimiento",
+          "panel con textura"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "no",
+        "version_ligera": "Texturas y relieve solo en uno o dos controles."
+      },
+      "senas": [
+        "texturas de cuero, madera o papel",
+        "brillos y biseles",
+        "iconos de objetos físicos"
+      ],
+      "receta_css": {
+        "background": "linear-gradient(#fdfdfd,#cfcfcf)",
+        "border": "1px solid #8a8a8a",
+        "box-shadow": "inset 0 1px 0 #fff, 0 2px 4px rgba(0,0,0,.4)"
+      },
+      "usar_en": [
+        "instrumentos musicales",
+        "juegos",
+        "funciones nuevas que necesitan una metáfora"
+      ],
+      "evitar_en": [
+        "paneles con muchos datos",
+        "interfaces que cambian mucho"
+      ],
+      "riesgos": [
+        "adornos que no aportan función",
+        "envejece rápido",
+        "imágenes pesadas"
+      ],
+      "combina_con": [
+        "frutiger-aero",
+        "grano-analogico"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://www.nngroup.com/articles/skeuomorphism/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Fraunces",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "flat",
+      "nombre": "Diseño plano",
+      "alias": [
+        "Flat design"
+      ],
+      "familia": "material",
+      "epoca": "Popular desde 2012",
+      "idea": "Quita brillo y volumen: solo color, forma y texto.",
+      "construccion": {
+        "nivel": {
+          "tipico": 1,
+          "minimo": 1,
+          "maximo": 2
+        },
+        "afecta_construccion": "no",
+        "como_afecta": "No toca la construcción; solo retira efectos.",
+        "capas": [
+          "tokens"
+        ],
+        "componentes": [
+          "botón con estados por color, no por sombra"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "si"
+      },
+      "senas": [
+        "colores lisos",
+        "sin sombras ni degradados",
+        "iconos simples"
+      ],
+      "receta_css": {
+        "background": "#2563eb",
+        "border": "0",
+        "box-shadow": "none"
+      },
+      "usar_en": [
+        "marcas claras",
+        "sistemas grandes",
+        "ilustración simple"
+      ],
+      "evitar_en": [
+        "pantallas donde no se distinga qué se puede pulsar"
+      ],
+      "riesgos": [
+        "los botones pueden no parecer botones"
+      ],
+      "combina_con": [
+        "suizo",
+        "bento",
+        "corporate-memphis"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://www.nngroup.com/articles/flat-design/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Figtree",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "flat-2",
+      "nombre": "Plano 2.0",
+      "alias": [
+        "Flat 2.0",
+        "Semi-flat"
+      ],
+      "familia": "material",
+      "epoca": "Desde mediados de 2010",
+      "idea": "Plano, con sombras suaves para señalar qué se puede pulsar.",
+      "construccion": {
+        "nivel": {
+          "tipico": 1,
+          "minimo": 1,
+          "maximo": 2
+        },
+        "afecta_construccion": "no",
+        "como_afecta": "No toca la construcción; añade sombra mínima para distinguir lo pulsable.",
+        "capas": [
+          "tokens"
+        ],
+        "componentes": [
+          "botón",
+          "tarjeta con elevación leve"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "si"
+      },
+      "senas": [
+        "base plana",
+        "sombra leve",
+        "capas discretas"
+      ],
+      "receta_css": {
+        "background": "#fff",
+        "border-radius": "10px",
+        "box-shadow": "0 1px 2px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.08)"
+      },
+      "usar_en": [
+        "productos SaaS",
+        "formularios",
+        "comercio"
+      ],
+      "evitar_en": [
+        "marcas que buscan destacar por estética"
+      ],
+      "riesgos": [
+        "puede verse genérico"
+      ],
+      "combina_con": [
+        "minimalismo",
+        "bento",
+        "material"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://www.nngroup.com/articles/flat-design/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Inter",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica",
+        "panel-lateral"
+      ]
+    },
+    {
+      "id": "material",
+      "nombre": "Material Design",
+      "alias": [],
+      "familia": "material",
+      "epoca": "Google, desde 2014",
+      "idea": "Hojas de papel digital con elevación y movimiento coherentes.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 2,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Es un sistema de componentes con elevación, estados y movimiento definidos; conviene una librería.",
+        "capas": [
+          "tokens",
+          "componentes",
+          "comportamiento"
+        ],
+        "componentes": [
+          "diálogo",
+          "panel inferior",
+          "menú",
+          "aviso temporal",
+          "campo con etiqueta flotante",
+          "onda al pulsar"
+        ],
+        "mecanismos": [
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Solo los tokens y la escala de elevación."
+      },
+      "senas": [
+        "elevación por niveles",
+        "color por roles",
+        "respuesta al toque en onda"
+      ],
+      "receta_css": {
+        "border-radius": "12px",
+        "box-shadow": "0 1px 3px rgba(0,0,0,.3), 0 4px 8px 3px rgba(0,0,0,.15)",
+        "transition": "200ms cubic-bezier(.2,0,0,1)"
+      },
+      "usar_en": [
+        "apps Android",
+        "productos con muchos componentes"
+      ],
+      "evitar_en": [
+        "marcas que no quieren parecer de Google"
+      ],
+      "riesgos": [
+        "identidad prestada"
+      ],
+      "combina_con": [
+        "flat-2"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://dev.to/codebridge_tech/the-evolution-of-user-interface-ui-design-from-skeuomorphism-to-neumorphism-hl7"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Roboto",
+        "texto": "Roboto",
+        "incluidas": true
+      },
+      "plantillas": [
+        "panel-datos",
+        "panel-lateral"
+      ]
+    },
+    {
+      "id": "neumorfismo",
+      "nombre": "Neumorfismo",
+      "alias": [
+        "Neumorphism",
+        "Soft UI"
+      ],
+      "familia": "material",
+      "epoca": "Hacia 2019-2021",
+      "idea": "Los elementos parecen salir del propio fondo, como relieve en plástico blando.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML, pero el estado pulsado se invierte (sombra hacia dentro) y hay que añadir otra señal para que se note.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "componentes"
+        ],
+        "componentes": [
+          "botón hundido o salido",
+          "interruptor",
+          "campo hundido"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "fondo y pieza del mismo color",
+        "una sombra clara y otra oscura",
+        "relieve hundido al pulsar"
+      ],
+      "receta_css": {
+        "background": "#e4e9f0",
+        "border-radius": "18px",
+        "box-shadow": "8px 8px 16px #c3c8cf, -8px -8px 16px #ffffff",
+        "box-shadow:active": "inset 6px 6px 12px #c3c8cf, inset -6px -6px 12px #ffffff"
+      },
+      "usar_en": [
+        "reproductores",
+        "domótica",
+        "pocos controles grandes"
+      ],
+      "evitar_en": [
+        "formularios",
+        "tablas",
+        "servicios públicos"
+      ],
+      "riesgos": [
+        "los bordes de los controles suelen tener poco contraste",
+        "cuesta ver qué está activo",
+        "exige un fondo liso"
+      ],
+      "combina_con": [
+        "minimalismo"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Neumorphism",
+          "https://builtin.com/design-ux/neumorphism-accessibility"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Nunito",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "glassmorphism",
+      "nombre": "Glassmorphism",
+      "alias": [
+        "Vidrio esmerilado",
+        "Acrylic (Microsoft)"
+      ],
+      "familia": "material",
+      "epoca": "Popular desde 2020",
+      "idea": "Vidrio esmerilado: se intuye lo que hay detrás.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 4
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML, pero exige orden de capas, algo con color detrás y un respaldo sólido.",
+        "capas": [
+          "tokens",
+          "css_avanzado"
+        ],
+        "componentes": [
+          "barra fija translúcida",
+          "ventana emergente sobre fondo desenfocado",
+          "hoja lateral"
+        ],
+        "mecanismos": [
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "con_ajustes",
+        "version_ligera": "Solo en la barra de navegación."
+      },
+      "senas": [
+        "fondo translúcido",
+        "desenfoque",
+        "borde claro fino",
+        "algo con color detrás"
+      ],
+      "receta_css": {
+        "background": "rgba(255,255,255,.58)",
+        "backdrop-filter": "blur(16px) saturate(180%)",
+        "border": "1px solid rgba(255,255,255,.8)",
+        "box-shadow": "inset 0 1px 0 rgba(255,255,255,.8), 0 24px 60px -28px rgba(11,22,40,.38)"
+      },
+      "usar_en": [
+        "barras de navegación",
+        "ventanas emergentes",
+        "capas flotantes"
+      ],
+      "evitar_en": [
+        "texto largo",
+        "fondos lisos, donde no se nota"
+      ],
+      "riesgos": [
+        "contraste variable según el fondo",
+        "desenfocar mucha superficie cuesta en móviles"
+      ],
+      "combina_con": [
+        "aurora",
+        "bento",
+        "minimalismo"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://www.nngroup.com/articles/glassmorphism/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Figtree",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "liquid-glass",
+      "nombre": "Liquid Glass",
+      "alias": [],
+      "familia": "material",
+      "epoca": "Apple, 2025",
+      "idea": "Un material que curva la luz, se adapta al fondo y reacciona al uso.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "El vidrio real curva la luz y los controles se funden y cambian de forma; en web pide filtros SVG o WebGL y medir cada navegador.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "componentes",
+          "comportamiento"
+        ],
+        "componentes": [
+          "barra que se encoge al bajar",
+          "menú que nace de su botón",
+          "control segmentado que se desliza"
+        ],
+        "mecanismos": [
+          "panel-desde-boton",
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Glassmorphism en lo flotante."
+      },
+      "senas": [
+        "refracción en los bordes",
+        "brillo que responde",
+        "controles que se funden o cambian de forma"
+      ],
+      "receta_css": {
+        "background": "rgba(255,255,255,.18)",
+        "backdrop-filter": "blur(4px) saturate(160%)",
+        "border-radius": "999px",
+        "box-shadow": "inset 0 1px 1px rgba(255,255,255,.9), inset 0 -6px 12px rgba(255,255,255,.25), 0 8px 24px rgba(0,0,0,.18)",
+        "nota": "CSS solo lo imita. La refracción necesita un filtro SVG (feDisplacementMap) o WebGL, con soporte desigual entre navegadores."
+      },
+      "usar_en": [
+        "navegación y controles que flotan sobre el contenido"
+      ],
+      "evitar_en": [
+        "la capa de contenido",
+        "muchos controles a la vez"
+      ],
+      "riesgos": [
+        "legibilidad sobre fondos claros o movidos",
+        "coste gráfico",
+        "hay que respetar reducir transparencia y movimiento"
+      ],
+      "combina_con": [
+        "minimalismo",
+        "spatial"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://developer.apple.com/design/human-interface-guidelines/materials"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Inter",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-bento"
+      ]
+    },
+    {
+      "id": "claymorphism",
+      "nombre": "Claymorphism",
+      "alias": [],
+      "familia": "material",
+      "epoca": "Hacia 2021-2022",
+      "idea": "Piezas infladas, como de plastilina.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con sombras dobles y radios grandes; suele pedir ilustración a juego.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "botón inflado que se aplasta",
+          "tarjeta blanda"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "esquinas muy redondas",
+        "doble sombra interior",
+        "colores pastel",
+        "ilustración 3D"
+      ],
+      "receta_css": {
+        "background": "#ffb8d2",
+        "border-radius": "32px",
+        "box-shadow": "0 18px 30px rgba(180,80,120,.3), inset -6px -6px 12px rgba(180,60,110,.3), inset 6px 6px 12px rgba(255,255,255,.7)"
+      },
+      "usar_en": [
+        "niños",
+        "educación",
+        "bienestar"
+      ],
+      "evitar_en": [
+        "banca",
+        "legal",
+        "tablas densas"
+      ],
+      "riesgos": [
+        "puede verse infantil",
+        "ocupa mucho espacio"
+      ],
+      "combina_con": [
+        "ilustracion-3d",
+        "corporate-memphis"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://www.smashingmagazine.com/2022/03/claymorphism-css-ui-design-trend"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Fredoka",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-producto"
+      ]
+    },
+    {
+      "id": "frutiger-aero",
+      "nombre": "Frutiger Aero",
+      "alias": [],
+      "familia": "material",
+      "epoca": "Mediados de 2000 a inicios de 2010",
+      "idea": "Tecnología optimista: vidrio brillante, agua, cielo y naturaleza.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML; el peso está en conseguir imágenes de agua, cielo y brillo.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "botón brillante",
+          "barra con reflejo"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "botones con brillo",
+        "azul y verde",
+        "burbujas",
+        "reflejos"
+      ],
+      "receta_css": {
+        "background": "linear-gradient(#e8faff 0 48%,#7fd0f5 50%,#c5f3ff)",
+        "border": "1px solid #4aa6d6",
+        "border-radius": "14px",
+        "box-shadow": "inset 0 1px 0 #fff, 0 3px 8px rgba(0,80,140,.35)"
+      },
+      "usar_en": [
+        "campañas nostálgicas",
+        "música",
+        "juegos"
+      ],
+      "evitar_en": [
+        "productos sobrios"
+      ],
+      "riesgos": [
+        "puede parecer anticuado sin querer",
+        "texto sobre brillo"
+      ],
+      "combina_con": [
+        "esqueuomorfismo",
+        "y2k"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Frutiger_Aero",
+          "https://cari.institute/aesthetics/frutiger-aero"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Nunito",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "spatial",
+      "nombre": "Interfaz espacial",
+      "alias": [],
+      "familia": "material",
+      "epoca": "Desde 2023-2024",
+      "idea": "Paneles flotantes en un espacio, con profundidad real.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 3,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "La interfaz son ventanas a distintas profundidades: cambia la estructura y la forma de señalar y enfocar.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "estructura",
+          "componentes",
+          "comportamiento"
+        ],
+        "componentes": [
+          "ventana flotante",
+          "barra de pestañas exterior",
+          "adorno que sobresale de la ventana"
+        ],
+        "mecanismos": [
+          "modal-accesible",
+          "inclinacion-puntero"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Dos o tres planos de profundidad fijos."
+      },
+      "senas": [
+        "ventanas translúcidas",
+        "profundidad en Z",
+        "controles grandes para mirar y pellizcar"
+      ],
+      "receta_css": {
+        "background": "rgba(120,120,120,.35)",
+        "backdrop-filter": "blur(30px)",
+        "border-radius": "32px",
+        "transform": "perspective(900px) translateZ(20px)"
+      },
+      "usar_en": [
+        "realidad mixta",
+        "demostraciones de producto"
+      ],
+      "evitar_en": [
+        "documentos largos",
+        "equipos modestos"
+      ],
+      "riesgos": [
+        "en pantalla plana es solo decoración",
+        "mareo por movimiento"
+      ],
+      "combina_con": [
+        "liquid-glass"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Inter",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-bento"
+      ]
+    },
+    {
+      "id": "suizo",
+      "nombre": "Estilo suizo",
+      "alias": [
+        "Estilo tipográfico internacional"
+      ],
+      "familia": "composicion",
+      "epoca": "Años 1950",
+      "idea": "La retícula y la tipografía hacen todo el trabajo.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 2,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "La rejilla manda: se maqueta desde ella y los textos deben caber.",
+        "capas": [
+          "tokens",
+          "estructura"
+        ],
+        "componentes": [
+          "titular alineado a columna",
+          "índice",
+          "tabla sobria"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "no",
+        "version_ligera": "Solo la tipografía y los espacios."
+      },
+      "senas": [
+        "retícula estricta",
+        "sans serif",
+        "texto a la izquierda",
+        "un color de acento"
+      ],
+      "receta_css": {
+        "display": "grid",
+        "grid-template-columns": "repeat(12,1fr)",
+        "font-family": "\"Inter\",\"Helvetica Neue\",sans-serif",
+        "letter-spacing": "-.02em"
+      },
+      "usar_en": [
+        "marcas serias",
+        "documentación",
+        "portafolios"
+      ],
+      "evitar_en": [
+        "productos infantiles"
+      ],
+      "riesgos": [
+        "frío si no hay una idea fuerte"
+      ],
+      "combina_con": [
+        "minimalismo",
+        "editorial",
+        "flat"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Inter",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-rejilla"
+      ]
+    },
+    {
+      "id": "minimalismo",
+      "nombre": "Minimalismo",
+      "alias": [],
+      "familia": "composicion",
+      "epoca": "Vigente",
+      "idea": "Queda solo lo necesario; el espacio ordena.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 1,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Obliga a decidir qué se quita; afecta al contenido y a la navegación, no a la técnica.",
+        "capas": [
+          "tokens",
+          "estructura"
+        ],
+        "componentes": [
+          "menú corto",
+          "una sola acción por pantalla"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "no",
+        "version_ligera": "Reducir colores y aumentar aire."
+      },
+      "senas": [
+        "mucho aire",
+        "pocos colores",
+        "una acción por pantalla"
+      ],
+      "receta_css": {
+        "max-width": "65ch",
+        "padding-block": "clamp(64px,10vw,160px)",
+        "color": "#111",
+        "background": "#fff"
+      },
+      "usar_en": [
+        "lujo",
+        "herramientas de foco",
+        "landings directas"
+      ],
+      "evitar_en": [
+        "tareas que necesitan muchos datos a la vista"
+      ],
+      "riesgos": [
+        "esconder funciones por estética",
+        "verse vacío"
+      ],
+      "combina_con": [
+        "suizo",
+        "glassmorphism",
+        "flat-2"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Figtree",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "minimalismo-exagerado",
+      "nombre": "Minimalismo exagerado",
+      "alias": [],
+      "familia": "composicion",
+      "epoca": "Años 2020",
+      "idea": "Casi nada en pantalla, pero enorme.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 2,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Titulares enormes: hay que resolver tamaño fluido y cortes de palabra en móvil.",
+        "capas": [
+          "tokens",
+          "estructura"
+        ],
+        "componentes": [
+          "titular a ancho completo",
+          "bloque casi vacío"
+        ],
+        "mecanismos": [
+          "texto-por-lineas"
+        ],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "titular gigante",
+        "contraste alto",
+        "un solo acento"
+      ],
+      "receta_css": {
+        "font-size": "clamp(3rem,12vw,11rem)",
+        "font-weight": "800",
+        "line-height": ".9",
+        "letter-spacing": "-.05em"
+      },
+      "usar_en": [
+        "lanzamientos",
+        "portafolios",
+        "moda"
+      ],
+      "evitar_en": [
+        "paneles",
+        "formularios"
+      ],
+      "riesgos": [
+        "titulares que se cortan en móvil",
+        "poca información"
+      ],
+      "combina_con": [
+        "suizo",
+        "tipografia-cinetica"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Archivo Black",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-rejilla"
+      ]
+    },
+    {
+      "id": "bento",
+      "nombre": "Cuadrícula bento",
+      "alias": [],
+      "familia": "composicion",
+      "epoca": "Popular en los años 2020",
+      "idea": "Cajas de distintos tamaños, cada una con una sola idea.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 3,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Rejilla con celdas de distinto tamaño; hay que definir otro orden para móvil y contenido que quepa.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "componentes"
+        ],
+        "componentes": [
+          "celda",
+          "celda con demostración viva"
+        ],
+        "mecanismos": [
+          "entrada-al-ver"
+        ],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "cajas redondeadas",
+        "tamaños según importancia",
+        "separación constante"
+      ],
+      "receta_css": {
+        "display": "grid",
+        "grid-template-columns": "repeat(4,1fr)",
+        "gap": "16px",
+        "border-radius": "24px"
+      },
+      "usar_en": [
+        "funciones de producto",
+        "resúmenes",
+        "portafolios"
+      ],
+      "evitar_en": [
+        "texto largo",
+        "tablas"
+      ],
+      "riesgos": [
+        "todas las cajas pesan igual",
+        "se ve en todas partes"
+      ],
+      "combina_con": [
+        "glassmorphism",
+        "flat-2",
+        "dark-tech"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Figtree",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-bento"
+      ]
+    },
+    {
+      "id": "editorial",
+      "nombre": "Editorial o revista",
+      "alias": [],
+      "familia": "composicion",
+      "epoca": "Tradición impresa",
+      "idea": "La página se lee como una revista.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Composición por piezas a medida; el contenido y las fotos se preparan para cada página.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "recursos"
+        ],
+        "componentes": [
+          "entradilla",
+          "cita destacada",
+          "pie de foto",
+          "imagen a sangre"
+        ],
+        "mecanismos": [
+          "texto-por-lineas",
+          "parallax-imagen"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Solo tipografía con serifa y anchos de lectura."
+      },
+      "senas": [
+        "serif con carácter",
+        "columnas",
+        "capitulares",
+        "fotos grandes"
+      ],
+      "receta_css": {
+        "font-family": "\"Newsreader\",Georgia,serif",
+        "columns": "2 18rem",
+        "line-height": "1.6",
+        "::first-letter": "float:left;font-size:4em;line-height:.8"
+      },
+      "usar_en": [
+        "medios",
+        "cultura",
+        "gastronomía",
+        "historias de marca"
+      ],
+      "evitar_en": [
+        "aplicaciones",
+        "paneles"
+      ],
+      "riesgos": [
+        "depende de buenas fotos y textos",
+        "columnas incómodas en móvil"
+      ],
+      "combina_con": [
+        "suizo",
+        "papel"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Playfair Display",
+        "texto": "Fraunces",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-editorial"
+      ]
+    },
+    {
+      "id": "denso-datos",
+      "nombre": "Panel denso de datos",
+      "alias": [],
+      "familia": "composicion",
+      "epoca": "Vigente",
+      "idea": "Mucha información comparable sin moverse de pantalla.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 3,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Tablas, filtros y atajos son funcionales; define estados de carga, vacío y error.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "componentes",
+          "comportamiento"
+        ],
+        "componentes": [
+          "tabla con orden y filtros",
+          "panel lateral de detalle",
+          "buscador de comandos",
+          "selección múltiple"
+        ],
+        "mecanismos": [
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "tablas compactas",
+        "cifras alineadas",
+        "color solo para estado"
+      ],
+      "receta_css": {
+        "font-size": "13px",
+        "font-variant-numeric": "tabular-nums",
+        "padding": "4px 8px",
+        "border-bottom": "1px solid #e5e7eb"
+      },
+      "usar_en": [
+        "finanzas",
+        "operaciones",
+        "ERP"
+      ],
+      "evitar_en": [
+        "landings",
+        "público ocasional"
+      ],
+      "riesgos": [
+        "abruma a quien empieza",
+        "botones pequeños para el dedo"
+      ],
+      "combina_con": [
+        "flat-2",
+        "dark-tech",
+        "terminal"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Inter",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "panel-datos",
+        "panel-lateral"
+      ]
+    },
+    {
+      "id": "tipografia-cinetica",
+      "nombre": "Tipografía cinética",
+      "alias": [],
+      "familia": "experiencia",
+      "epoca": "Años 2020",
+      "idea": "El texto se mueve y es la imagen principal.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Hay que partir el texto en piezas sin romper el lector de pantalla ni la traducción, y animarlo.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "comportamiento",
+          "scroll"
+        ],
+        "componentes": [
+          "titular por letras o líneas",
+          "marquesina"
+        ],
+        "mecanismos": [
+          "texto-por-lineas",
+          "texto-por-palabras",
+          "marquesina-scroll"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Una marquesina hecha con CSS."
+      },
+      "senas": [
+        "titulares animados",
+        "palabras que cambian",
+        "fuentes variables"
+      ],
+      "receta_css": {
+        "animation": "peso 4s ease-in-out infinite alternate",
+        "font-variation-settings": "\"wght\" 200"
+      },
+      "usar_en": [
+        "eventos",
+        "música",
+        "agencias"
+      ],
+      "evitar_en": [
+        "lectura larga",
+        "trámites"
+      ],
+      "riesgos": [
+        "mareo",
+        "hay que respetar reducir movimiento",
+        "lectores de pantalla"
+      ],
+      "combina_con": [
+        "minimalismo-exagerado",
+        "brutalismo"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Bebas Neue",
+        "texto": "Space Grotesk",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-scroll",
+        "landing-rejilla"
+      ]
+    },
+    {
+      "id": "narrativa-scroll",
+      "nombre": "Narrativa con scroll",
+      "alias": [
+        "Scrollytelling",
+        "Parallax"
+      ],
+      "familia": "experiencia",
+      "epoca": "Desde los años 2010",
+      "idea": "La historia avanza al desplazarse.",
+      "construccion": {
+        "nivel": {
+          "tipico": 5,
+          "minimo": 3,
+          "maximo": 5
+        },
+        "afecta_construccion": "del_todo",
+        "como_afecta": "El contenido se escribe como guion y la altura de cada sección depende de la animación.",
+        "capas": [
+          "estructura",
+          "comportamiento",
+          "scroll",
+          "recursos"
+        ],
+        "componentes": [
+          "sección anclada",
+          "indicador de avance",
+          "paso con imagen fija"
+        ],
+        "mecanismos": [
+          "seccion-anclada",
+          "scroll-horizontal",
+          "texto-por-palabras",
+          "avance-pasos"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Pasos con imagen fija y sin anclar."
+      },
+      "senas": [
+        "secciones fijas",
+        "capas a distinta velocidad",
+        "revelado por pasos"
+      ],
+      "receta_css": {
+        "position": "sticky",
+        "top": "0",
+        "animation-timeline": "view()"
+      },
+      "usar_en": [
+        "reportajes",
+        "lanzamientos",
+        "explicaciones"
+      ],
+      "evitar_en": [
+        "compras",
+        "tareas repetidas"
+      ],
+      "riesgos": [
+        "secuestrar el scroll",
+        "rendimiento",
+        "mareo"
+      ],
+      "combina_con": [
+        "editorial",
+        "ilustracion-3d"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Fraunces",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-scroll"
+      ]
+    },
+    {
+      "id": "brutalismo",
+      "nombre": "Brutalismo web",
+      "alias": [],
+      "familia": "actitud",
+      "epoca": "Popular desde mediados de 2010",
+      "idea": "La web sin maquillar: HTML crudo y directo.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 1,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Deja la estructura del HTML a la vista; la dificultad es conservar la jerarquía.",
+        "capas": [
+          "tokens",
+          "estructura"
+        ],
+        "componentes": [
+          "enlace subrayado",
+          "tabla sin adorno",
+          "bloque con borde"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "no",
+        "version_ligera": "Letra del sistema y bordes duros."
+      },
+      "senas": [
+        "fuentes del sistema",
+        "enlaces azules",
+        "sin adornos",
+        "estructura a la vista"
+      ],
+      "receta_css": {
+        "font-family": "monospace",
+        "background": "#fff",
+        "color": "#000",
+        "border": "1px solid #000"
+      },
+      "usar_en": [
+        "arte",
+        "medios independientes",
+        "portafolios"
+      ],
+      "evitar_en": [
+        "salud",
+        "banca",
+        "comercio masivo"
+      ],
+      "riesgos": [
+        "puede parecer roto",
+        "navegación poco clara"
+      ],
+      "combina_con": [
+        "terminal",
+        "suizo"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://www.nngroup.com/articles/neobrutalism/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Times New Roman",
+        "texto": "Times New Roman",
+        "incluidas": false,
+        "nota": "Times New Roman es del sistema; si falta se usa otra con serifa."
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "neobrutalismo",
+      "nombre": "Neobrutalismo",
+      "alias": [
+        "Neubrutalism"
+      ],
+      "familia": "actitud",
+      "epoca": "Años 2020",
+      "idea": "Brutalismo con color, orden y humor.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML; el botón se mueve hacia su sombra al pulsarlo.",
+        "capas": [
+          "tokens",
+          "componentes"
+        ],
+        "componentes": [
+          "botón con sombra dura",
+          "tarjeta con borde grueso",
+          "etiqueta"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "borde negro grueso",
+        "sombra dura desplazada",
+        "colores vivos",
+        "letra pesada"
+      ],
+      "receta_css": {
+        "border": "3px solid #000",
+        "box-shadow": "6px 6px 0 #000",
+        "background": "#ffd84a",
+        "font-weight": "800"
+      },
+      "usar_en": [
+        "startups jóvenes",
+        "herramientas creativas",
+        "educación"
+      ],
+      "evitar_en": [
+        "lujo",
+        "salud",
+        "duelo o temas delicados"
+      ],
+      "riesgos": [
+        "abruma si todo grita",
+        "jerarquía confusa"
+      ],
+      "combina_con": [
+        "bento",
+        "memphis"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://www.nngroup.com/articles/neobrutalism/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Space Grotesk",
+        "texto": "Space Grotesk",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "maximalismo",
+      "nombre": "Maximalismo",
+      "alias": [],
+      "familia": "actitud",
+      "epoca": "Años 2020",
+      "idea": "Más es más: capas, color y sorpresa.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Muchas capas y recursos: exige control de orden, peso y versión móvil propia.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "recursos"
+        ],
+        "componentes": [
+          "fondo ilustrado",
+          "bloques solapados",
+          "marquesina"
+        ],
+        "mecanismos": [
+          "marquesina-scroll"
+        ],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "elementos superpuestos",
+        "muchos colores",
+        "tipografías mezcladas",
+        "stickers"
+      ],
+      "receta_css": {
+        "mix-blend-mode": "multiply",
+        "transform": "rotate(-4deg)",
+        "background": "repeating-conic-gradient(#ff3d8b 0 25%,#ffe600 0 50%) 0 0/40px 40px"
+      },
+      "usar_en": [
+        "moda",
+        "música",
+        "marcas jóvenes"
+      ],
+      "evitar_en": [
+        "trámites",
+        "herramientas de trabajo"
+      ],
+      "riesgos": [
+        "ruido",
+        "carga lenta",
+        "difícil de mantener"
+      ],
+      "combina_con": [
+        "memphis",
+        "y2k"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Playfair Display",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-producto"
+      ]
+    },
+    {
+      "id": "anti-diseno",
+      "nombre": "Antidiseño",
+      "alias": [],
+      "familia": "actitud",
+      "epoca": "Oleadas desde los años 1990",
+      "idea": "Rompe las reglas a propósito.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Rompe la rejilla a propósito; navegación y formularios tienen que seguir funcionando.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "comportamiento"
+        ],
+        "componentes": [
+          "navegación no lineal",
+          "elementos solapados"
+        ],
+        "mecanismos": [
+          "arrastrable"
+        ],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "desalineado",
+        "proporciones raras",
+        "imperfección visible"
+      ],
+      "receta_css": {
+        "transform": "skew(-6deg)",
+        "letter-spacing": "-.12em",
+        "font-stretch": "ultra-expanded"
+      },
+      "usar_en": [
+        "arte",
+        "campañas",
+        "editoriales"
+      ],
+      "evitar_en": [
+        "casi cualquier tarea con objetivo"
+      ],
+      "riesgos": [
+        "usabilidad",
+        "parece error si falta intención"
+      ],
+      "combina_con": [
+        "brutalismo",
+        "maximalismo"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://www.screamingfrog.co.uk/blog/design-trends-shaping-2026/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Archivo Black",
+        "texto": "Times New Roman",
+        "incluidas": true,
+        "nota": "Times New Roman es del sistema; si falta se usa otra con serifa."
+      },
+      "plantillas": [
+        "landing-rejilla",
+        "escritorio-ventanas"
+      ]
+    },
+    {
+      "id": "memphis",
+      "nombre": "Memphis",
+      "alias": [],
+      "familia": "actitud",
+      "epoca": "Años 1980",
+      "idea": "Geometría juguetona contra el buen gusto serio.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con formas y patrones de fondo.",
+        "capas": [
+          "tokens",
+          "recursos"
+        ],
+        "componentes": [
+          "patrón SVG",
+          "separador con forma"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "garabatos y zigzags",
+        "colores que chocan",
+        "figuras sueltas"
+      ],
+      "receta_css": {
+        "background-image": "radial-gradient(#111 2px,transparent 2px)",
+        "background-size": "18px 18px",
+        "border": "3px solid #111"
+      },
+      "usar_en": [
+        "eventos",
+        "niños",
+        "envases"
+      ],
+      "evitar_en": [
+        "legal",
+        "salud"
+      ],
+      "riesgos": [
+        "distrae del contenido",
+        "cliché de los 80"
+      ],
+      "combina_con": [
+        "neobrutalismo",
+        "maximalismo"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Archivo Black",
+        "texto": "Jost",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "corporate-memphis",
+      "nombre": "Corporate Memphis",
+      "alias": [
+        "Alegria"
+      ],
+      "familia": "actitud",
+      "epoca": "Hacia 2017 en adelante",
+      "idea": "Personas planas de extremidades largas que hacen amable a una empresa.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "No toca la construcción; depende de una familia de ilustraciones coherente.",
+        "capas": [
+          "tokens",
+          "recursos"
+        ],
+        "componentes": [
+          "ilustración de sección",
+          "estado vacío ilustrado"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "ilustración vectorial",
+        "cabezas pequeñas",
+        "pocos colores lisos"
+      ],
+      "receta_css": {
+        "nota": "Es un estilo de ilustración, no de interfaz: necesita dibujos SVG propios."
+      },
+      "usar_en": [
+        "explicaciones sencillas",
+        "pantallas vacías"
+      ],
+      "evitar_en": [
+        "marcas que buscan diferenciarse"
+      ],
+      "riesgos": [
+        "muy visto",
+        "impersonal"
+      ],
+      "combina_con": [
+        "flat",
+        "claymorphism"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://aesthetics.fandom.com/wiki/Frutiger_Aero"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Nunito",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "dibujado-a-mano",
+      "nombre": "Dibujado a mano",
+      "alias": [],
+      "familia": "actitud",
+      "epoca": "Vigente",
+      "idea": "Parece hecho por una persona, no por un sistema.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 4
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML; bordes y subrayados son SVG que deben adaptarse al ancho.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "borde irregular",
+          "subrayado",
+          "flecha"
+        ],
+        "mecanismos": [
+          "linea-que-se-dibuja"
+        ],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "trazo irregular",
+        "letra manuscrita",
+        "subrayados y flechas"
+      ],
+      "receta_css": {
+        "border": "2px solid #222",
+        "border-radius": "255px 15px 225px 15px/15px 225px 15px 255px",
+        "font-family": "\"Patrick Hand\",cursive"
+      },
+      "usar_en": [
+        "bocetos",
+        "educación",
+        "marcas artesanales"
+      ],
+      "evitar_en": [
+        "datos precisos",
+        "contratos"
+      ],
+      "riesgos": [
+        "manuscritas poco legibles en textos largos"
+      ],
+      "combina_con": [
+        "papel",
+        "grano-analogico"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Patrick Hand",
+        "texto": "Patrick Hand",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "art-deco",
+      "nombre": "Art Déco",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Años 1920-1930",
+      "idea": "Lujo geométrico y simétrico.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con marcos y ornamentos geométricos.",
+        "capas": [
+          "tokens",
+          "recursos"
+        ],
+        "componentes": [
+          "marco",
+          "separador",
+          "titular con línea doble"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "líneas doradas",
+        "abanicos y rayos",
+        "simetría",
+        "letra estilizada"
+      ],
+      "receta_css": {
+        "background": "#10211c",
+        "color": "#d9b76a",
+        "border": "1px solid #d9b76a",
+        "outline": "1px solid #d9b76a",
+        "outline-offset": "6px"
+      },
+      "usar_en": [
+        "hoteles",
+        "cocteles",
+        "bodas"
+      ],
+      "evitar_en": [
+        "apps de uso diario"
+      ],
+      "riesgos": [
+        "dorado con poco contraste",
+        "recargado"
+      ],
+      "combina_con": [
+        "editorial"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Poiret One",
+        "texto": "Jost",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "bauhaus",
+      "nombre": "Bauhaus",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "1919-1933",
+      "idea": "La forma sigue a la función, con figuras básicas.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 1,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Las formas básicas organizan la página, no solo la decoran.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "recursos"
+        ],
+        "componentes": [
+          "bloque geométrico",
+          "composición de cabecera"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "no",
+        "version_ligera": "Paleta primaria y formas de fondo."
+      },
+      "senas": [
+        "círculo, cuadrado y triángulo",
+        "rojo, azul y amarillo",
+        "sans geométrica"
+      ],
+      "receta_css": {
+        "background": "#f2efe6",
+        "color": "#111",
+        "font-family": "\"Jost\",Futura,sans-serif",
+        "border-radius": "0 50% 0 0"
+      },
+      "usar_en": [
+        "cultura",
+        "arquitectura",
+        "educación"
+      ],
+      "evitar_en": [
+        "marcas con paleta propia muy definida"
+      ],
+      "riesgos": [
+        "se queda en decoración si no hay función"
+      ],
+      "combina_con": [
+        "suizo",
+        "flat"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Jost",
+        "texto": "Jost",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-rejilla"
+      ]
+    },
+    {
+      "id": "constructivismo",
+      "nombre": "Constructivismo",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Años 1910-1930",
+      "idea": "Cartel de propaganda: diagonal, urgente y rotundo.",
+      "construccion": {
+        "nivel": {
+          "tipico": 3,
+          "minimo": 2,
+          "maximo": 4
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Diagonales y texto girado: cuidar desbordes y lectura en móvil.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "recursos"
+        ],
+        "componentes": [
+          "bloque inclinado",
+          "titular en diagonal"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "diagonales",
+        "rojo, negro y crudo",
+        "fotomontaje"
+      ],
+      "receta_css": {
+        "background": "#c8102e",
+        "transform": "rotate(-8deg)",
+        "font-weight": "900",
+        "text-transform": "uppercase"
+      },
+      "usar_en": [
+        "eventos",
+        "causas",
+        "carteles"
+      ],
+      "evitar_en": [
+        "servicios neutrales"
+      ],
+      "riesgos": [
+        "carga política",
+        "diagonales difíciles en móvil"
+      ],
+      "combina_con": [
+        "bauhaus",
+        "brutalismo"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Bebas Neue",
+        "texto": "Oswald",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-rejilla"
+      ]
+    },
+    {
+      "id": "interfaz-90",
+      "nombre": "Interfaz de los 90",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Años 1990",
+      "idea": "Ventanas grises de escritorio clásico.",
+      "construccion": {
+        "nivel": {
+          "tipico": 4,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "si",
+        "como_afecta": "Si es fiel, las ventanas se mueven, se minimizan y se apilan: es un pequeño gestor de ventanas.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "componentes",
+          "comportamiento"
+        ],
+        "componentes": [
+          "ventana con barra de título",
+          "menú de inicio",
+          "cuadro de diálogo",
+          "barra de tareas"
+        ],
+        "mecanismos": [
+          "arrastrable",
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Biseles y colores grises, sin ventanas móviles."
+      },
+      "senas": [
+        "biseles duros",
+        "barra de título",
+        "gris con azul"
+      ],
+      "receta_css": {
+        "background": "#c0c0c0",
+        "border": "2px solid",
+        "border-color": "#fff #404040 #404040 #fff",
+        "font-family": "Tahoma,sans-serif"
+      },
+      "usar_en": [
+        "juegos",
+        "campañas",
+        "páginas ocultas"
+      ],
+      "evitar_en": [
+        "productos serios de hoy"
+      ],
+      "riesgos": [
+        "letra pequeña",
+        "es una broma que cansa"
+      ],
+      "combina_con": [
+        "pixel",
+        "terminal"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Tahoma",
+        "texto": "Tahoma",
+        "incluidas": false,
+        "nota": "Viene con Windows y macOS; en otros equipos se usa Verdana o la del sistema."
+      },
+      "plantillas": [
+        "escritorio-ventanas",
+        "panel-lateral"
+      ]
+    },
+    {
+      "id": "y2k",
+      "nombre": "Y2K",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Finales de los 90 a inicios de 2000",
+      "idea": "El futuro visto desde el año 2000.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 4
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con metal, brillo y recursos gráficos.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "botón cromado",
+          "insignia",
+          "estrella brillante"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "cromo",
+        "plata y azul hielo",
+        "formas de burbuja",
+        "letra futurista"
+      ],
+      "receta_css": {
+        "background": "linear-gradient(160deg,#fff,#9fb4d8 45%,#eef4ff 55%,#7f8fc0)",
+        "border-radius": "999px"
+      },
+      "usar_en": [
+        "moda",
+        "música",
+        "belleza"
+      ],
+      "evitar_en": [
+        "salud",
+        "gobierno"
+      ],
+      "riesgos": [
+        "cromo ilegible detrás del texto"
+      ],
+      "combina_con": [
+        "frutiger-aero",
+        "maximalismo"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://en.wikipedia.org/wiki/Frutiger_Aero"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Orbitron",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "vaporwave",
+      "nombre": "Vaporwave",
+      "alias": [
+        "Synthwave (pariente)"
+      ],
+      "familia": "epoca",
+      "epoca": "Años 2010, con nostalgia de los 80 y 90",
+      "idea": "Nostalgia irónica en rosa y turquesa.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 5
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML; la rejilla en perspectiva puede ser CSS o una escena.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "fondo con rejilla",
+          "titular con brillo"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "bustos clásicos",
+        "cuadrícula en perspectiva",
+        "atardecer a rayas"
+      ],
+      "receta_css": {
+        "background": "linear-gradient(#2b1055,#ff6ec7 60%,#7de2fc)",
+        "text-shadow": "2px 0 #0ff,-2px 0 #f0f"
+      },
+      "usar_en": [
+        "música",
+        "arte",
+        "eventos"
+      ],
+      "evitar_en": [
+        "negocios",
+        "comercio general"
+      ],
+      "riesgos": [
+        "muy cliché",
+        "contraste irregular"
+      ],
+      "combina_con": [
+        "y2k",
+        "cyberpunk"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Archivo Black",
+        "texto": "Space Grotesk",
+        "incluidas": true
+      },
+      "plantillas": [
+        "escritorio-ventanas"
+      ]
+    },
+    {
+      "id": "pixel",
+      "nombre": "Pixel art",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Años 1980, revival actual",
+      "idea": "Cada punto se ve y cuenta.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 5
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML; los gráficos deben escalar a múltiplos enteros para no emborronarse.",
+        "capas": [
+          "tokens",
+          "recursos"
+        ],
+        "componentes": [
+          "borde de píxeles",
+          "personaje animado por fotogramas"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "bordes escalonados",
+        "paleta corta",
+        "letra de mapa de bits"
+      ],
+      "receta_css": {
+        "image-rendering": "pixelated",
+        "font-family": "\"Press Start 2P\",monospace",
+        "box-shadow": "4px 0 #000,-4px 0 #000,0 4px #000,0 -4px #000"
+      },
+      "usar_en": [
+        "juegos",
+        "comunidades técnicas"
+      ],
+      "evitar_en": [
+        "textos largos",
+        "lujo"
+      ],
+      "riesgos": [
+        "letra difícil de leer",
+        "escalado borroso"
+      ],
+      "combina_con": [
+        "terminal",
+        "interfaz-90"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Press Start 2P",
+        "texto": "VT323",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "terminal",
+      "nombre": "Terminal",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Años 1970-1980, vigente en herramientas",
+      "idea": "Pantalla de comandos: texto y nada más.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 4
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Como estética no afecta; si se puede escribir de verdad, necesita intérprete de comandos y alternativa con enlaces.",
+        "capas": [
+          "tokens",
+          "componentes"
+        ],
+        "componentes": [
+          "bloque de consola",
+          "cursor",
+          "línea de comandos"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "monoespaciada",
+        "verde o ámbar sobre negro",
+        "cursor que parpadea"
+      ],
+      "receta_css": {
+        "background": "#050805",
+        "color": "#4dff88",
+        "font-family": "\"JetBrains Mono\",monospace"
+      },
+      "usar_en": [
+        "herramientas para desarrolladores",
+        "páginas técnicas"
+      ],
+      "evitar_en": [
+        "público general"
+      ],
+      "riesgos": [
+        "intimida",
+        "todo pesa igual"
+      ],
+      "combina_con": [
+        "denso-datos",
+        "brutalismo",
+        "pixel"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "JetBrains Mono",
+        "texto": "JetBrains Mono",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica",
+        "panel-datos"
+      ]
+    },
+    {
+      "id": "risografia",
+      "nombre": "Risografía",
+      "alias": [],
+      "familia": "epoca",
+      "epoca": "Imprenta de los años 1980, revival actual",
+      "idea": "Pocas tintas, mal registradas a propósito.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 3
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML; las imágenes se preparan a dos tintas y con trama.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "imagen a dos tintas",
+          "bloque con desajuste de tinta"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "dos o tres tintas",
+        "superposición",
+        "grano",
+        "desajuste"
+      ],
+      "receta_css": {
+        "mix-blend-mode": "multiply",
+        "background": "#ff4f5e",
+        "filter": "url(#grano)"
+      },
+      "usar_en": [
+        "carteles",
+        "fanzines",
+        "eventos"
+      ],
+      "evitar_en": [
+        "fotografía de producto fiel"
+      ],
+      "riesgos": [
+        "texto fino mal registrado",
+        "color no fiel"
+      ],
+      "combina_con": [
+        "grano-analogico",
+        "papel"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Archivo Black",
+        "texto": "Space Grotesk",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-editorial"
+      ]
+    },
+    {
+      "id": "aurora",
+      "nombre": "Aurora o malla de degradados",
+      "alias": [
+        "Mesh gradient"
+      ],
+      "familia": "atmosfera",
+      "epoca": "Años 2020",
+      "idea": "Luz de color difusa que da ambiente.",
+      "construccion": {
+        "nivel": {
+          "tipico": 1,
+          "minimo": 1,
+          "maximo": 5
+        },
+        "afecta_construccion": "no",
+        "como_afecta": "No toca la construcción: es un fondo. Con shader sube a nivel 5.",
+        "capas": [
+          "tokens",
+          "css_avanzado"
+        ],
+        "componentes": [
+          "fondo de manchas de color"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "si",
+        "version_ligera": "Degradado fijo."
+      },
+      "senas": [
+        "manchas desenfocadas",
+        "transiciones suaves",
+        "movimiento lento"
+      ],
+      "receta_css": {
+        "background": "radial-gradient(60% 80% at 20% 20%,#7df9d0,transparent),radial-gradient(60% 80% at 80% 30%,#8ab4ff,transparent),#fdfdff"
+      },
+      "usar_en": [
+        "fondos de portada",
+        "productos de IA"
+      ],
+      "evitar_en": [
+        "detrás de tablas o texto largo"
+      ],
+      "riesgos": [
+        "muy visto en webs de IA",
+        "bandas de color",
+        "animar desenfoques cuesta"
+      ],
+      "combina_con": [
+        "glassmorphism",
+        "dark-tech"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Figtree",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "dark-tech",
+      "nombre": "Oscuro técnico",
+      "alias": [],
+      "familia": "atmosfera",
+      "epoca": "Años 2020",
+      "idea": "Oscuro, preciso y con luces puntuales.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 5
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con otra escala de grises, bordes finos y brillo controlado.",
+        "capas": [
+          "tokens",
+          "css_avanzado"
+        ],
+        "componentes": [
+          "tarjeta con borde iluminado",
+          "rejilla de fondo",
+          "bloque de código"
+        ],
+        "mecanismos": [
+          "entrada-al-ver",
+          "foco-puntero"
+        ],
+        "se_aplica_encima": "con_ajustes",
+        "version_ligera": "Solo el tema oscuro."
+      },
+      "senas": [
+        "casi negro",
+        "bordes finos",
+        "un brillo de color",
+        "cuadrícula tenue"
+      ],
+      "receta_css": {
+        "background": "#08090a",
+        "color": "#f7f8f8",
+        "border": "1px solid rgba(255,255,255,.08)",
+        "box-shadow": "0 0 80px rgba(80,120,255,.15)"
+      },
+      "usar_en": [
+        "herramientas para desarrolladores",
+        "infraestructura"
+      ],
+      "evitar_en": [
+        "lectura larga",
+        "uso al sol"
+      ],
+      "riesgos": [
+        "muchas webs iguales",
+        "grises sin contraste"
+      ],
+      "combina_con": [
+        "bento",
+        "aurora",
+        "terminal"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Inter",
+        "texto": "Inter",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-bento",
+        "panel-lateral"
+      ]
+    },
+    {
+      "id": "cyberpunk",
+      "nombre": "Cyberpunk o HUD",
+      "alias": [
+        "FUI"
+      ],
+      "familia": "atmosfera",
+      "epoca": "Imaginario de los años 1980",
+      "idea": "Panel de ciencia ficción: neón y datos.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 5
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con recortes en diagonal y neón; el parpadeo se limita.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "panel con esquina cortada",
+          "titular con interferencia"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "esquinas cortadas",
+        "neón",
+        "líneas técnicas",
+        "fallos de imagen"
+      ],
+      "receta_css": {
+        "clip-path": "polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px))",
+        "border": "1px solid #00f0ff",
+        "text-shadow": "0 0 8px #00f0ff"
+      },
+      "usar_en": [
+        "juegos",
+        "eventos tecnológicos"
+      ],
+      "evitar_en": [
+        "salud",
+        "empresas sobrias"
+      ],
+      "riesgos": [
+        "fatiga",
+        "información falsa como adorno",
+        "destellos"
+      ],
+      "combina_con": [
+        "vaporwave",
+        "terminal"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Orbitron",
+        "texto": "Space Grotesk",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "papel",
+      "nombre": "Papel o tinta electrónica",
+      "alias": [],
+      "familia": "atmosfera",
+      "epoca": "Vigente",
+      "idea": "Lectura tranquila, sin brillo.",
+      "construccion": {
+        "nivel": {
+          "tipico": 1,
+          "minimo": 1,
+          "maximo": 3
+        },
+        "afecta_construccion": "no",
+        "como_afecta": "No toca la construcción; textura y sombra suaves.",
+        "capas": [
+          "tokens",
+          "css_avanzado"
+        ],
+        "componentes": [
+          "hoja",
+          "nota"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "si"
+      },
+      "senas": [
+        "fondo mate",
+        "tinta casi negra",
+        "sin sombras",
+        "ritmo de libro"
+      ],
+      "receta_css": {
+        "background": "#f4f3ef",
+        "color": "#1c1c1a",
+        "font-family": "Georgia,serif",
+        "box-shadow": "none"
+      },
+      "usar_en": [
+        "lectura",
+        "notas",
+        "escritura"
+      ],
+      "evitar_en": [
+        "vídeo",
+        "juegos"
+      ],
+      "riesgos": [
+        "el crema con serif ya es un cliché"
+      ],
+      "combina_con": [
+        "editorial",
+        "dibujado-a-mano"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Fraunces",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-editorial"
+      ]
+    },
+    {
+      "id": "organico",
+      "nombre": "Orgánico",
+      "alias": [],
+      "familia": "atmosfera",
+      "epoca": "Vigente",
+      "idea": "Formas y colores de la naturaleza.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 1,
+          "maximo": 4
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Mismo HTML con formas SVG; las máscaras no deben cortar texto.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "recursos"
+        ],
+        "componentes": [
+          "separador curvo",
+          "imagen con máscara"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "con_ajustes"
+      },
+      "senas": [
+        "curvas irregulares",
+        "tierra y verdes",
+        "texturas naturales"
+      ],
+      "receta_css": {
+        "border-radius": "58% 42% 37% 63%/45% 55% 45% 55%",
+        "background": "#5f7a4f"
+      },
+      "usar_en": [
+        "alimentos",
+        "bienestar",
+        "turismo"
+      ],
+      "evitar_en": [
+        "tecnología dura",
+        "datos"
+      ],
+      "riesgos": [
+        "aparentar ecología sin serlo",
+        "curvas que desperdician espacio"
+      ],
+      "combina_con": [
+        "papel",
+        "dibujado-a-mano"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Fraunces",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "grano-analogico",
+      "nombre": "Grano analógico",
+      "alias": [],
+      "familia": "atmosfera",
+      "epoca": "Revival de los años 2020",
+      "idea": "Imperfección de película o papel para dar calidez.",
+      "construccion": {
+        "nivel": {
+          "tipico": 1,
+          "minimo": 1,
+          "maximo": 2
+        },
+        "afecta_construccion": "no",
+        "como_afecta": "No toca la construcción: es una capa de ruido encima.",
+        "capas": [
+          "tokens",
+          "css_avanzado"
+        ],
+        "componentes": [
+          "capa de grano"
+        ],
+        "mecanismos": [],
+        "se_aplica_encima": "si"
+      },
+      "senas": [
+        "ruido fino",
+        "color lavado",
+        "bordes gastados"
+      ],
+      "receta_css": {
+        "background-image": "url(\"data:image/svg+xml,…feTurbulence…\")",
+        "opacity": ".12",
+        "mix-blend-mode": "multiply"
+      },
+      "usar_en": [
+        "fotografía",
+        "café",
+        "música"
+      ],
+      "evitar_en": [
+        "interfaces de datos"
+      ],
+      "riesgos": [
+        "ensucia el texto",
+        "pesa si se anima"
+      ],
+      "combina_con": [
+        "risografia",
+        "papel",
+        "aurora"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://bubble.io/blog/web-design-trends/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Fraunces",
+        "texto": "Figtree",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "ilustracion-3d",
+      "nombre": "Ilustración 3D",
+      "alias": [],
+      "familia": "atmosfera",
+      "epoca": "Años 2020",
+      "idea": "Objetos o personajes 3D llevan la historia.",
+      "construccion": {
+        "nivel": {
+          "tipico": 2,
+          "minimo": 2,
+          "maximo": 5
+        },
+        "afecta_construccion": "poco",
+        "como_afecta": "Con imágenes ya renderizadas no afecta; si el modelo se mueve en vivo, pasa a nivel 5.",
+        "capas": [
+          "tokens",
+          "recursos"
+        ],
+        "componentes": [
+          "imagen 3D de cabecera",
+          "iconos 3D"
+        ],
+        "mecanismos": [
+          "escena-3d"
+        ],
+        "se_aplica_encima": "con_ajustes",
+        "version_ligera": "Imágenes renderizadas."
+      },
+      "senas": [
+        "render suave",
+        "luz de estudio",
+        "figuras flotantes"
+      ],
+      "receta_css": {
+        "filter": "drop-shadow(0 30px 40px rgba(0,0,0,.25))",
+        "animation": "flotar 6s ease-in-out infinite"
+      },
+      "usar_en": [
+        "portadas",
+        "explicaciones",
+        "producto físico"
+      ],
+      "evitar_en": [
+        "conexiones lentas",
+        "tareas rápidas"
+      ],
+      "riesgos": [
+        "peso de imágenes",
+        "estilo de banco de imágenes"
+      ],
+      "combina_con": [
+        "claymorphism",
+        "narrativa-scroll"
+      ],
+      "respaldo": {
+        "nivel": "sin_contrastar",
+        "fuentes": []
+      },
+      "tipografias": {
+        "titulares": "Nunito",
+        "texto": "Nunito",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-clasica"
+      ]
+    },
+    {
+      "id": "hilo-conductor",
+      "nombre": "Hilo conductor",
+      "alias": [
+        "Sitio de estudio guiado por scroll"
+      ],
+      "familia": "experiencia",
+      "epoca": "2026",
+      "idea": "Una sola idea de marca se transforma mientras bajas y va llevando de una sección a otra.",
+      "construccion": {
+        "nivel": {
+          "tipico": 5,
+          "minimo": 3,
+          "maximo": 5
+        },
+        "afecta_construccion": "del_todo",
+        "como_afecta": "El scroll es el estilo. Primero se decide qué elemento viaja y en qué se convierte; después se escriben las secciones, su altura y su versión de móvil alrededor de eso.",
+        "capas": [
+          "tokens",
+          "css_avanzado",
+          "estructura",
+          "componentes",
+          "comportamiento",
+          "scroll",
+          "recursos",
+          "escena",
+          "navegacion"
+        ],
+        "componentes": [
+          "menú en panel oscuro con enlaces grandes",
+          "botón píldora con icono circular",
+          "filtros en píldora",
+          "cambio de vista escena/lista",
+          "preguntas desplegables",
+          "aviso de cookies",
+          "burbuja de cursor «Ver»",
+          "tarjeta de cierre con contacto"
+        ],
+        "mecanismos": [
+          "elemento-conductor",
+          "texto-por-palabras",
+          "texto-por-lineas",
+          "marquesina-scroll",
+          "scroll-horizontal",
+          "seccion-anclada",
+          "avance-pasos",
+          "cambio-de-tema",
+          "entrada-al-ver",
+          "cursor-contextual",
+          "transicion-pagina",
+          "pantalla-de-carga",
+          "escena-3d",
+          "siguiente-continuo",
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Nivel 3: misma tipografía, ritmo claro/oscuro y píldoras, con texto por palabras y una marquesina; sin escena ni elemento conductor."
+      },
+      "senas": [
+        "un elemento gráfico propio que se transforma al bajar",
+        "secciones claras y oscuras alternadas",
+        "titular enorme con una palabra en cursiva con serifa",
+        "un solo color de acento",
+        "mucho aire y pocas cajas",
+        "píldoras en acciones y filtros",
+        "cada sección se mueve de una forma distinta"
+      ],
+      "receta_css": {
+        "--acento": "#8448FC",
+        "--oscuro": "#06122A",
+        "--gris": "#ECEEF4",
+        "--radio": "24px",
+        "--h1": "clamp(42px, 6.6vw, 112px)",
+        "--margen": "clamp(20px, 6.2vw, 90px)",
+        "--curva-salida": "cubic-bezier(.16, 1, .3, 1)"
+      },
+      "usar_en": [
+        "estudios y agencias",
+        "portafolios",
+        "lanzamientos de marca"
+      ],
+      "evitar_en": [
+        "paneles de trabajo diario",
+        "trámites y formularios largos",
+        "webs con mucho contenido que cambia cada semana"
+      ],
+      "riesgos": [
+        "copiar el efecto en vez de buscar la idea propia de cada marca",
+        "interceptar la rueda puede sentirse lento",
+        "la escena retrasa la primera imagen si se carga al principio",
+        "el elemento conductor puede tapar texto",
+        "tamaños y movimientos de escritorio que no sirven en móvil"
+      ],
+      "combina_con": [
+        "editorial",
+        "tipografia-cinetica",
+        "narrativa-scroll"
+      ],
+      "respaldo": {
+        "nivel": "primaria",
+        "fuentes": [
+          "https://vowtech.co/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Figtree",
+        "texto": "Figtree",
+        "incluidas": true,
+        "nota": "Playfair Display se usa en citas en cursiva."
+      },
+      "plantillas": [
+        "landing-scroll"
+      ]
+    },
+    {
+      "id": "mundo-3d",
+      "nombre": "Mundo 3D recorrible",
+      "alias": [
+        "Experiencia inmersiva",
+        "WebGL de pantalla completa"
+      ],
+      "familia": "experiencia",
+      "epoca": "Desde 2015 aprox.",
+      "idea": "La página es un lugar y el scroll mueve la cámara.",
+      "construccion": {
+        "nivel": {
+          "tipico": 5,
+          "minimo": 5,
+          "maximo": 5
+        },
+        "afecta_construccion": "del_todo",
+        "como_afecta": "Es más parecido a un juego que a una web: escena, cámara, carga de modelos y audio. El texto necesita una versión en HTML.",
+        "capas": [
+          "comportamiento",
+          "scroll",
+          "recursos",
+          "escena",
+          "navegacion"
+        ],
+        "componentes": [
+          "pantalla de carga con avance real",
+          "textos anclados a la escena",
+          "botón de sonido apagado al inicio",
+          "alternativa en lista"
+        ],
+        "mecanismos": [
+          "escena-3d",
+          "pantalla-de-carga",
+          "elemento-conductor"
+        ],
+        "se_aplica_encima": "no"
+      },
+      "senas": [
+        "lienzo a pantalla completa",
+        "cámara ligada al scroll",
+        "profundidad con niebla y horizonte",
+        "poca interfaz"
+      ],
+      "receta_css": {
+        "canvas": "position: fixed; inset: 0",
+        "contenido": "position: relative; z-index: 1"
+      },
+      "usar_en": [
+        "campañas",
+        "lanzamientos",
+        "piezas de estudio"
+      ],
+      "evitar_en": [
+        "tiendas",
+        "contenido que debe encontrarse en buscadores",
+        "público con equipos modestos"
+      ],
+      "riesgos": [
+        "peso alto",
+        "batería",
+        "sin alternativa accesible si no se planea"
+      ],
+      "combina_con": [
+        "hilo-conductor",
+        "ilustracion-3d"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://themonolithproject.net/",
+          "https://www.planetono.space/",
+          "https://everswap.com/"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Space Grotesk",
+        "texto": "Space Grotesk",
+        "incluidas": true
+      },
+      "plantillas": [
+        "escena-3d"
+      ]
+    },
+    {
+      "id": "producto-jugueton",
+      "nombre": "Producto protagonista juguetón",
+      "alias": [
+        "Marca de comida o bebida con movimiento"
+      ],
+      "familia": "experiencia",
+      "epoca": "Desde 2020 aprox.",
+      "idea": "El envase es el personaje: flota, gira y cambia de sabor.",
+      "construccion": {
+        "nivel": {
+          "tipico": 5,
+          "minimo": 4,
+          "maximo": 5
+        },
+        "afecta_construccion": "del_todo",
+        "como_afecta": "El producto se recorta y anima por separado del fondo; el color de toda la página depende del sabor elegido y el carrito es funcional.",
+        "capas": [
+          "tokens",
+          "estructura",
+          "componentes",
+          "comportamiento",
+          "scroll",
+          "recursos"
+        ],
+        "componentes": [
+          "selector de sabor",
+          "panel de carrito con estado guardado",
+          "menú que crece desde su botón",
+          "carrusel de packs con arrastre",
+          "tarjeta de producto única para toda la web"
+        ],
+        "mecanismos": [
+          "panel-desde-boton",
+          "marquesina-scroll",
+          "texto-por-lineas",
+          "seccion-anclada",
+          "arrastrable",
+          "modal-accesible"
+        ],
+        "se_aplica_encima": "no",
+        "version_ligera": "Producto recortado sobre color plano y cambio de color por sabor."
+      },
+      "senas": [
+        "producto recortado enorme",
+        "colores planos muy saturados",
+        "letra gruesa y a veces en arco",
+        "pegatinas",
+        "rebotes al entrar"
+      ],
+      "receta_css": {
+        "--curva-rebote": "cubic-bezier(.34, 1.56, .64, 1)",
+        "--color-sabor": "cambia por producto",
+        ".producto": "filter: drop-shadow(0 30px 40px rgba(0,0,0,.25))"
+      },
+      "usar_en": [
+        "comida y bebida",
+        "productos con variantes",
+        "lanzamientos"
+      ],
+      "evitar_en": [
+        "servicios serios",
+        "catálogos de cientos de productos"
+      ],
+      "riesgos": [
+        "recursos pesados",
+        "añadir al carrito sin aviso claro",
+        "mismo producto maquetado dos veces con tamaños distintos"
+      ],
+      "combina_con": [
+        "maximalismo",
+        "claymorphism",
+        "tipografia-cinetica"
+      ],
+      "respaldo": {
+        "nivel": "secundaria",
+        "fuentes": [
+          "https://buckssauce.com"
+        ]
+      },
+      "tipografias": {
+        "titulares": "Archivo Black",
+        "texto": "Fredoka",
+        "incluidas": true
+      },
+      "plantillas": [
+        "landing-producto"
+      ]
+    }
+  ]
+}

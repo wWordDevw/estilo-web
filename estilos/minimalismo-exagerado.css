@@ -1,0 +1,9 @@
+/* Minimalismo exagerado: Casi nada en pantalla, pero enorme. */
+:root{
+  --fondo:#ffffff;--fondo-2:#f3f3f3;--superficie:#ffffff;--texto:#000000;--texto-2:#555555;--acento:#000000;--sobre-acento:#ffffff;--acento-2:#ff4d00;--borde:#000000;--enlace:#000000;--error:#b3261e;
+  --inv-fondo:#000000;--inv-superficie:#1a1a1a;--inv-texto:#ffffff;--inv-borde:#6b6b6b;--inv-texto-2:#cccccc;--inv-acento:#868686;--inv-sobre-acento:#000000;--inv-enlace:#868686;
+  --letra-titulo:"Archivo Black",Impact,sans-serif;
+  --letra:"Inter",system-ui,sans-serif;
+  --radio:0px;--radio-boton:99px;--peso-titulo:400;--ajuste-titulo:-.055em;--alto-titulo:.88;--h1:clamp(3rem,11.5vw,11rem);--h2:clamp(2.2rem,6.5vw,6rem);--aire:clamp(80px,14vw,200px);--ancho:1400px;--trama:none;
+}
+.dos:has(h1){grid-template-columns:1fr}.barra{border:0}.tarjeta{border:0;border-top:3px solid #000;padding-inline:0}.app h1,.acceso-caja h1,.mitad h1{font-size:clamp(2.2rem,5vw,4rem)}.dialogo h2{font-size:1.9rem}dialog{border-width:3px}

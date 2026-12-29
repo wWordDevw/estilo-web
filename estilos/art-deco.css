@@ -1,0 +1,9 @@
+/* Art Déco: Lujo geométrico y simétrico. */
+:root{color-scheme:dark;
+  --fondo:#0f1a17;--fondo-2:#14231f;--superficie:#182a25;--texto:#f3e6c4;--texto-2:#cdbf9b;--acento:#d4af37;--sobre-acento:#14100a;--acento-2:#7fb5a4;--borde:#8a7430;--enlace:#d4af37;--error:#ff8a80;
+  --inv-superficie:#182a25;--inv-texto:#f3e6c4;--inv-texto-2:#cdbf9b;--inv-acento:#d4af37;--inv-sobre-acento:#14100a;--inv-borde:#8a7430;--inv-fondo:#14231f;--inv-enlace:#d4af37;
+  --letra-titulo:"Poiret One",sans-serif;
+  --letra:"Jost",sans-serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--ajuste-titulo:.05em;--caja-titulo:uppercase;--alto-titulo:1.14;--h1:clamp(2.3rem,6vw,5rem);--sombra:inset 0 0 0 5px #182a25,inset 0 0 0 6px #8a7430;--sombra-flota:0 0 0 6px #0f1a17,0 0 0 7px #d4af37;
+}
+body{background:repeating-conic-gradient(from 0deg at 50% -10%,#0f1a17 0 5deg,#12211c 5deg 10deg) fixed}h1,h2{color:#e6c766}h1::after,.cabecera-seccion h2::after{content:"";display:block;height:7px;width:min(220px,60%);margin-top:18px;border-block:1px solid #d4af37}.barra{border-bottom:3px double #d4af37}.boton{text-transform:uppercase;letter-spacing:.08em;font-size:.92rem}.imagen{background:repeating-conic-gradient(from 270deg at 50% 100%,#d4af37 0 3deg,#182a25 3deg 12deg)}.icono{rotate:45deg}.tarjeta{padding:30px}

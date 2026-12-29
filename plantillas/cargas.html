@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Animaciones de carga</title>
+<link rel="stylesheet" href="../base.css">
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="cargas" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido" class="contenedor seccion"><div class="cabecera-seccion"><h1>Animaciones de carga</h1><p class="texto-2">Menos de un segundo: no muestres nada. Más de diez: enseña el avance real.</p></div>
+<div class="rejilla"><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Aro"><div class="c-aro"></div></div><h2 style="font-size:var(--h3)">Aro</h2><p class="texto-2">Espera corta sin avance conocido</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Barra"><div class="c-barra"><i></i></div></div><h2 style="font-size:var(--h3)">Barra</h2><p class="texto-2">Proceso en curso</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Puntos"><div class="c-puntos"><i></i><i></i><i></i></div></div><h2 style="font-size:var(--h3)">Puntos</h2><p class="texto-2">Respuesta que se está escribiendo</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Bloques"><div class="c-bloques"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h2 style="font-size:var(--h3)">Bloques</h2><p class="texto-2">Espera con más presencia</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Esqueleto"><div class="c-esqueleto"><i></i><i></i><i></i><i></i></div></div><h2 style="font-size:var(--h3)">Esqueleto</h2><p class="texto-2">Contenido cuya forma ya se conoce</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Trazo"><svg class="c-trazo" viewBox="0 0 84 84"><path pathLength="1" d="M12 14 L42 70 L72 14"/></svg></div><h2 style="font-size:var(--h3)">Trazo</h2><p class="texto-2">Logotipo que se dibuja</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Texto"><div class="c-texto">Cargando...</div></div><h2 style="font-size:var(--h3)">Texto</h2><p class="texto-2">Marca escrita</p></article><article class="tarjeta"><div class="carga" role="img" aria-label="Muestra: Onda"><div class="c-onda"><i></i><i></i><i></i><i></i><i></i></div></div><h2 style="font-size:var(--h3)">Onda</h2><p class="texto-2">Audio o vídeo</p></article>
+<article class="tarjeta"><div class="carga"><button class="boton boton--principal" type="button" data-telon="telon">Ver a pantalla completa</button></div><h2 style="font-size:var(--h3)">Telón con porcentaje</h2><p class="texto-2">Presentación de marca en la primera visita</p></article>
+<article class="tarjeta"><div class="carga"><button class="boton boton--principal" type="button" aria-busy="true" disabled>Guardando…</button></div><h2 style="font-size:var(--h3)">Botón ocupado</h2><p class="texto-2">Evita el doble envío</p></article></div></main>
+<div class="telon" id="telon" role="status" hidden><span class="marca" style="margin:0">Tu marca</span><b>0</b></div>
+<script src="../js/base.js"></script>
+</body>
+</html>

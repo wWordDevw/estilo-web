@@ -1,0 +1,9 @@
+/* Risografía: Pocas tintas, mal registradas a propósito. */
+:root{
+  --fondo:#f6f0e1;--fondo-2:#ece3cd;--superficie:#fbf7ec;--texto:#1d2a5e;--texto-2:#45507d;--acento:#1d4fa8;--sobre-acento:#ffffff;--acento-2:#ff5470;--borde:#1d2a5e;--enlace:#1d4fa8;--error:#b3261e;
+  --inv-fondo:#1d2a5e;--inv-superficie:#343f6e;--inv-texto:#ffffff;--inv-borde:#7c83a2;--inv-texto-2:#d2d4df;--inv-acento:#9db3d9;--inv-sobre-acento:#1d2a5e;--inv-enlace:#9db3d9;
+  --letra-titulo:"Archivo Black",Impact,sans-serif;
+  --letra:"Space Grotesk",system-ui,sans-serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--grosor:2px;--h1:clamp(2.7rem,7.4vw,6.4rem);--sombra:5px 5px 0 #ff5470;--sombra-flota:9px 9px 0 #ff5470;
+}
+body{background:radial-gradient(rgba(29,42,94,.13) 1px,transparent 1.4px) 0 0/5px 5px,var(--fondo)}h1,h2{text-shadow:.045em .03em 0 rgba(255,84,112,.75)}.seccion--inversa :is(h1,h2){text-shadow:none}.imagen{background:radial-gradient(circle at 38% 44%,rgba(255,84,112,.9) 0 30%,transparent 30.5%),radial-gradient(circle at 60% 58%,rgba(29,79,168,.85) 0 30%,transparent 30.5%),radial-gradient(#ffc93c 32%,transparent 34%) 0 0/9px 9px,#f6f0e1;mix-blend-mode:multiply}

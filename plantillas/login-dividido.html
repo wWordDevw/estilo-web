@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acceso dividido</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+.mitades{min-height:100vh;display:grid}.mitad{display:grid;place-items:center;padding:32px var(--margen);min-width:0}.mitad-caja{width:min(100%,420px)}.mitad-caja h1{font-size:var(--h2)}.mitad--visual>.pila{width:min(100%,460px)}
+@media(min-width:900px){.mitades{grid-template-columns:1fr 1fr}}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="login-dividido" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido" class="mitades"><section class="mitad"><div class="mitad-caja pila"><span class="marca">Tu marca</span><h1>Te damos la bienvenida</h1><form class="pila lleno" data-prueba>
+  <div class="campo"><label for="correo">Correo</label><input id="correo" type="email" autocomplete="username" required><p class="fallo" hidden>Escribe un correo válido, como nombre@ejemplo.com.</p></div>
+  <div class="campo"><label for="clave">Contraseña</label><div class="con-boton"><input id="clave" type="password" autocomplete="current-password" minlength="8" required><button class="boton" type="button" data-ver-clave="clave" aria-pressed="false">Mostrar</button></div><p class="fallo" hidden>La contraseña tiene al menos 8 caracteres.</p></div>
+  <div class="entre lleno"><label class="opcion"><input type="checkbox"> Recordarme</label><button class="boton boton--texto" type="button" data-abre="recuperar" aria-haspopup="dialog">Olvidé mi contraseña</button></div>
+  <button class="boton boton--principal lleno">Entrar</button>
+</form><p class="texto-2">¿Aún no tienes cuenta? <a href="#">Crear cuenta</a></p></div></section><aside class="seccion--inversa mitad mitad--visual"><div class="pila"><p class="cita">Una razón para volver a entrar cada día.</p><div class="imagen " role="img" aria-label="Imagen pendiente: Producto o ambiente"><span>Producto o ambiente</span></div></div></aside></main><dialog class="dialogo" id="recuperar" aria-labelledby="t-rec"><form class="dialogo-cuerpo" data-prueba><h2 id="t-rec">Recuperar acceso</h2><p class="texto-2">Te enviaremos un código si el correo tiene cuenta.</p><div class="campo"><label for="r-correo">Correo</label><input id="r-correo" type="email" autocomplete="email" required><p class="fallo" hidden>Escribe un correo válido.</p></div><div class="dialogo-pie"><button class="boton" type="button" data-cierra>Cancelar</button><button class="boton boton--principal">Enviar código</button></div></form></dialog>
+<script src="../js/base.js"></script>
+</body>
+</html>

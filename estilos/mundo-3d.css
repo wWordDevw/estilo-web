@@ -1,0 +1,9 @@
+/* Mundo 3D recorrible: La página es un lugar y el scroll mueve la cámara. */
+:root{color-scheme:dark;
+  --fondo:#090a1a;--fondo-2:#11132a;--superficie:#181b38;--texto:#eef0ff;--texto-2:#b4b9dd;--acento:#7df0ff;--sobre-acento:#06131c;--acento-2:#ff7ad9;--borde:#3c4279;--enlace:#7df0ff;--error:#ff8a80;
+  --inv-superficie:#181b38;--inv-texto:#eef0ff;--inv-texto-2:#b4b9dd;--inv-acento:#7df0ff;--inv-sobre-acento:#06131c;--inv-borde:#3c4279;--inv-fondo:#11132a;--inv-enlace:#7df0ff;
+  --letra-titulo:"Space Grotesk",system-ui,sans-serif;
+  --letra:"Space Grotesk",system-ui,sans-serif;
+  --radio:10px;--radio-boton:99px;--sombra:0 0 0 1px rgba(125,240,255,.12),0 20px 60px rgba(0,0,0,.5);--sombra-flota:0 0 60px rgba(125,240,255,.2);--trama:none;
+}
+body{background:radial-gradient(80vw 60vh at 50% 0,#1d2060,transparent 70%),var(--fondo)}.barra{background:rgba(9,10,26,.86);border:0}.imagen{background:linear-gradient(140deg,#27306f,#0e1030)}.tarjeta{transform:perspective(900px) rotateX(2deg);transition:transform .4s}.tarjeta:hover{transform:perspective(900px) translateZ(26px)}.acceso-caja{transform:none}

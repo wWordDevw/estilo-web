@@ -1,0 +1,9 @@
+/* Ilustración 3D: Objetos o personajes 3D llevan la historia. */
+:root{
+  --fondo:#eef3ff;--fondo-2:#e0e8ff;--superficie:#ffffff;--texto:#1b2350;--texto-2:#4b5585;--acento:#3b5bfd;--sobre-acento:#ffffff;--acento-2:#ff8a5c;--borde:#d3dcf8;--enlace:#1b2350;--error:#b3261e;
+  --inv-fondo:#1b2350;--inv-superficie:#323962;--inv-texto:#ffffff;--inv-borde:#7b7f9a;--inv-texto-2:#d1d3dc;--inv-acento:#91a3fd;--inv-sobre-acento:#1b2350;--inv-enlace:#91a3fd;
+  --letra-titulo:"Nunito",sans-serif;
+  --letra:"Nunito",sans-serif;
+  --radio:24px;--radio-boton:14px;--peso-titulo:800;--sombra:0 18px 40px -18px rgba(40,60,160,.35);--sombra-flota:0 40px 80px rgba(40,60,160,.4);--trama:none;
+}
+.imagen{border:0;background:radial-gradient(circle at 34% 32%,#ffd9c7 0,#ff8a5c 13%,#d95a2c 21%,transparent 21.6%),radial-gradient(ellipse at 36% 60%,rgba(27,35,80,.25) 0 14%,transparent 15%),linear-gradient(120deg,#8ea2ff 0 50%,#5a74f5 50%) 72% 62%/34% 40% no-repeat,linear-gradient(160deg,#dfe7ff,#bccbff)}.boton--principal{box-shadow:0 5px 0 #2238b8}.boton--principal:active{transform:translateY(5px);box-shadow:none}.icono{border:0;color:#fff;background:linear-gradient(145deg,#6b84ff,#2f49d8);box-shadow:inset 0 2px 3px rgba(255,255,255,.5),0 6px 12px rgba(40,60,160,.35)}

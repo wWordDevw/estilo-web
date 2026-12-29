@@ -1,0 +1,9 @@
+/* Cuadrícula bento: Cajas de distintos tamaños, cada una con una sola idea. */
+:root{
+  --fondo:#f4f4f6;--fondo-2:#eaeaee;--superficie:#ffffff;--texto:#17171c;--texto-2:#5a5a66;--acento:#4b3df0;--sobre-acento:#ffffff;--acento-2:#ff8a4c;--borde:#e3e3ea;--enlace:#4b3df0;--error:#b3261e;
+  --inv-fondo:#17171c;--inv-superficie:#2e2e33;--inv-texto:#ffffff;--inv-borde:#78787b;--inv-texto-2:#d1d1d2;--inv-acento:#9a92f7;--inv-sobre-acento:#17171c;--inv-enlace:#9a92f7;
+  --letra-titulo:"Figtree",sans-serif;
+  --letra:"Figtree",sans-serif;
+  --radio:26px;--radio-boton:99px;--sombra:0 1px 2px rgba(20,20,40,.06);--hueco:14px;--sombra-flota:0 30px 70px rgba(20,20,40,.25);
+}
+.tarjeta{border-color:transparent}.b-dato{background:var(--acento);--texto:#fff;--texto-2:#e9e7ff;color:#fff}.b-cierre{background:#17171c;--texto:#fff;color:#fff;--acento:#fff;--sobre-acento:#17171c}.b-alta{background:#ffe9dc}.imagen{border-radius:18px}

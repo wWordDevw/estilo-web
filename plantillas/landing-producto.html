@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Producto protagonista</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+.heroe{background:var(--v,var(--fondo-2));transition:background .5s;overflow:hidden}.heroe[data-variante="1"]{--v:color-mix(in srgb,var(--acento) 14%,var(--fondo))}.heroe[data-variante="2"]{--v:color-mix(in srgb,var(--acento-2) 20%,var(--fondo))}.heroe[data-variante="3"]{--v:var(--fondo-2)}
+.heroe-rejilla{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;align-items:center;padding-block:calc(var(--aire)*.6)}.heroe h1{font-size:clamp(2.6rem,7vw,6rem)}.heroe .entradilla{color:var(--texto)}
+.envase{justify-self:center;width:min(60vw,250px);aspect-ratio:1/2.1;border-radius:calc(var(--radio) + 34px) calc(var(--radio) + 34px) 18px 18px;border:max(2px,var(--grosor)) solid var(--texto);background:linear-gradient(var(--acento) 26%,var(--superficie) 26% 78%,var(--acento) 78%);display:grid;place-items:center;text-align:center;padding:12px;animation:flota 4s ease-in-out infinite alternate;color:var(--texto)}
+@keyframes flota{from{transform:translateY(8px) rotate(-4deg)}to{transform:translateY(-14px) rotate(4deg)}}
+@media(min-width:820px){.heroe-rejilla{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="landing-producto" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra"><div class="contenedor">
+  <a class="marca" href="#inicio">Tu marca</a>
+  <nav aria-label="Principal"><a href="#sabores">Variantes</a><a href="#beneficios">Beneficios</a><a href="#preguntas">Preguntas</a></nav>
+  <a class="boton boton--principal solo-ancho" href="#sabores">Comprar</a>
+  <button class="boton solo-movil" type="button" data-abre="menu" aria-haspopup="dialog">Menú</button>
+</div></header>
+<dialog class="menu-completo" id="menu" aria-label="Menú"><div class="contenedor" style="padding-block:16px 40px;display:grid;gap:40px">
+  <div class="entre"><span class="marca">Tu marca</span><button class="boton" type="button" data-cierra>Cerrar</button></div>
+  <nav aria-label="Menú completo"><a href="#sabores">Variantes</a><a href="#beneficios">Beneficios</a><a href="#preguntas">Preguntas</a><a href="#sabores">Comprar</a></nav>
+</div></dialog>
+<main id="contenido">
+<section class="heroe" id="sabores" data-variante="1"><div class="contenedor heroe-rejilla">
+  <div class="pila"><h1>Nombre del producto</h1><p class="entradilla" id="v-texto" aria-live="polite">Qué tiene de especial la primera variante.</p>
+    <div class="pestanas" role="group" aria-label="Variante" data-grupo="variante"><button value="1" aria-pressed="true">Uno</button><button value="2" aria-pressed="false">Dos</button><button value="3" aria-pressed="false">Tres</button></div>
+    <div class="fila"><button class="boton boton--principal" type="button" id="agregar">Añadir al carrito</button><button class="boton" type="button" data-abre="carrito" aria-haspopup="dialog">Carrito (<span id="cuenta">0</span>)</button></div></div>
+  <div class="envase" role="img" aria-label="Envase pendiente, recortado y sin fondo"><span>Producto recortado</span></div>
+</div></section>
+<div class="marquesina"><div><span>Una promesa corta</span><span aria-hidden="true">Una promesa corta</span><span aria-hidden="true">Una promesa corta</span><span aria-hidden="true">Una promesa corta</span></div></div>
+<section class="seccion" id="beneficios"><div class="contenedor"><div class="cabecera-seccion"><h2>Por qué elegirlo</h2></div><div class="rejilla"><article class="tarjeta" data-entra><h3>Primera razón</h3><p class="texto-2">Un ingrediente, material o dato comprobable.</p></article><article class="tarjeta" data-entra><h3>Segunda razón</h3><p class="texto-2">Un ingrediente, material o dato comprobable.</p></article><article class="tarjeta" data-entra><h3>Tercera razón</h3><p class="texto-2">Un ingrediente, material o dato comprobable.</p></article></div></div></section>
+<section class="seccion" id="preguntas"><div class="contenedor dos" style="align-items:start"><h2>Dudas que frenan la decisión</h2><div>
+  <details open><summary>¿Cuánto cuesta?</summary><p>Responde con un rango o con lo que cambia el precio.</p></details>
+  <details><summary>¿Cuánto tarda?</summary><p>Da un plazo real y de qué depende.</p></details>
+  <details><summary>¿Qué pasa si no me sirve?</summary><p>Explica garantías, cambios o cancelación.</p></details>
+</div></div></section>
+</main>
+<footer class="pie"><div class="contenedor entre"><span class="marca">Tu marca</span><nav class="fila" aria-label="Pie"><a href="#">Privacidad</a><a href="#">Términos</a><a href="mailto:correo@ejemplo.com">Correo</a></nav></div></footer>
+<dialog class="hoja" id="carrito" aria-labelledby="t-carrito"><div class="dialogo-cuerpo"><div class="entre"><h2 id="t-carrito">Carrito</h2><button class="boton" type="button" data-cierra>Cerrar</button></div><p id="vacio" class="texto-2">Todavía no has añadido nada.</p><ul class="pila" id="lineas"></ul><button class="boton boton--principal" type="button" data-temporal="Conecta aquí el pago.">Ir a pagar</button></div></dialog>
+<script>
+/* Variante y carrito de muestra: vive en memoria. Conecta aquí tu tienda. */
+addEventListener('DOMContentLoaded',function(){var v='1',n={},h=document.querySelector('.heroe'),T={1:'primera',2:'segunda',3:'tercera'};
+document.addEventListener('grupo',function(e){v=e.detail.valor;h.dataset.variante=v;document.getElementById('v-texto').textContent='Qué tiene de especial la '+T[v]+' variante.'});
+function pinta(){var u=document.getElementById('lineas'),t=0;u.textContent='';Object.keys(n).forEach(function(k){t+=n[k];var li=document.createElement('li');li.className='entre lleno';li.append('Variante '+k+' × '+n[k]);var b=document.createElement('button');b.type='button';b.className='boton';b.textContent='Quitar';b.setAttribute('aria-label','Quitar variante '+k);b.onclick=function(){delete n[k];pinta()};li.append(b);u.append(li)});document.getElementById('cuenta').textContent=t;document.getElementById('vacio').hidden=t>0}
+document.getElementById('agregar').onclick=function(){n[v]=(n[v]||0)+1;pinta();Plantilla.temporal('Variante '+v+' añadida al carrito')}});
+</script>
+<script src="../js/base.js"></script>
+</body>
+</html>

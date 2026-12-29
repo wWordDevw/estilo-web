@@ -1,0 +1,9 @@
+/* Bauhaus: La forma sigue a la función, con figuras básicas. */
+:root{
+  --fondo:#f4eedd;--fondo-2:#e9e0c8;--superficie:#fffaf0;--texto:#161616;--texto-2:#4c4a44;--acento:#c8201c;--sobre-acento:#ffffff;--acento-2:#1f4fa3;--borde:#161616;--enlace:#161616;--error:#b3261e;
+  --inv-fondo:#161616;--inv-superficie:#2d2d2d;--inv-texto:#ffffff;--inv-borde:#787878;--inv-texto-2:#d0d0d0;--inv-acento:#dd7875;--inv-sobre-acento:#161616;--inv-enlace:#dd7875;
+  --letra-titulo:"Jost",sans-serif;
+  --letra:"Jost",sans-serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:800;--grosor:3px;--ajuste-titulo:-.035em;--caja-titulo:lowercase;--h1:clamp(2.8rem,7.6vw,6.6rem);
+}
+.imagen{background:radial-gradient(circle at 30% 42%,#c8201c 0 24%,transparent 24.4%),linear-gradient(#1f4fa3,#1f4fa3) 88% 88%/38% 46% no-repeat,linear-gradient(135deg,transparent 50%,#161616 50.3%) 100% 0/36% 44% no-repeat,#f2b705}.icono{background:#f2b705}.tarjeta:nth-child(3n+1) .icono{border-radius:50%;background:#c8201c;color:#fff}.tarjeta:nth-child(3n) .icono{background:#1f4fa3;color:#fff}.seccion--suave{border-block:3px solid #161616}.viajero{border-radius:50%}

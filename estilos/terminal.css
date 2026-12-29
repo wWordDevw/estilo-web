@@ -1,0 +1,9 @@
+/* Terminal: Pantalla de comandos: texto y nada más. */
+:root{color-scheme:dark;
+  --fondo:#0b0f0c;--fondo-2:#0f1511;--superficie:#111813;--texto:#c8f7d0;--texto-2:#8fc79a;--acento:#4be37a;--sobre-acento:#04140a;--acento-2:#f2c14e;--borde:#2f5a3b;--enlace:#4be37a;--error:#ff8a80;
+  --inv-superficie:#111813;--inv-texto:#c8f7d0;--inv-texto-2:#8fc79a;--inv-acento:#4be37a;--inv-sobre-acento:#04140a;--inv-borde:#2f5a3b;--inv-fondo:#0f1511;--inv-enlace:#4be37a;
+  --letra-titulo:"JetBrains Mono",monospace;
+  --letra:"JetBrains Mono",monospace;
+  --radio:0px;--radio-boton:0px;--ajuste-titulo:-.03em;--h1:clamp(1.8rem,4.6vw,3.4rem);--h2:clamp(1.3rem,2.6vw,2rem);--h3:1.05rem;--sombra-flota:0 0 0 1px #4be37a;--trama:none;--tiempo:.05s;
+}
+body{font-size:.96rem;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.25) 2px 4px),var(--fondo)}h1::before,h2::before{content:"> ";color:#4be37a}h1::after{content:"";display:inline-block;width:.55em;height:.95em;background:#4be37a;vertical-align:-.12em;margin-left:.15em;animation:late 1s steps(2) infinite}.imagen{background:repeating-linear-gradient(90deg,#16301f 0 2px,transparent 2px 12px)}.boton--principal:hover{filter:invert(1)}.etiqueta{border-radius:0}.etiqueta::before{content:"["}.etiqueta::after{content:"]"}.etiqueta{border:0;padding:0;background:none}.dialogo h2::before{content:""}

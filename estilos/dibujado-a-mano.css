@@ -1,0 +1,9 @@
+/* Dibujado a mano: Parece hecho por una persona, no por un sistema. */
+:root{
+  --fondo:#fdfbf4;--fondo-2:#f3eedd;--superficie:#fffefa;--texto:#2b2b2b;--texto-2:#555047;--acento:#c2432d;--sobre-acento:#ffffff;--acento-2:#2f6f9f;--borde:#2b2b2b;--enlace:#2b2b2b;--error:#b3261e;
+  --inv-fondo:#2b2b2b;--inv-superficie:#404040;--inv-texto:#ffffff;--inv-borde:#848484;--inv-texto-2:#d5d5d5;--inv-acento:#e09f92;--inv-sobre-acento:#2b2b2b;--inv-enlace:#e09f92;
+  --letra-titulo:"Patrick Hand",cursive;
+  --letra:"Patrick Hand",cursive;
+  --radio:14px;--radio-boton:14px;--grosor:2px;--ajuste-titulo:0;--peso-titulo:400;--sombra:3px 4px 0 rgba(43,43,43,.15);
+}
+body{font-size:1.12rem;background:linear-gradient(rgba(47,111,159,.1) 1px,transparent 1px) 0 0/100% 32px,var(--fondo)}.boton,.tarjeta,.dialogo,.imagen,.campo :is(input,textarea,select),.aviso,.tabla-marco{border-radius:255px 15px 225px 15px/15px 225px 15px 255px}.dialogo{overflow:auto}h1,h2{text-decoration:underline;text-decoration-color:var(--acento);text-decoration-style:wavy;text-decoration-thickness:2px;text-underline-offset:.22em}.tarjeta{padding:30px}

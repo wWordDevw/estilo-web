@@ -1,0 +1,10 @@
+/* Claymorphism: Piezas infladas, como de plastilina. */
+:root{
+  --fondo:#f1e8ff;--fondo-2:#e5d8ff;--superficie:#ffffff;--texto:#35245c;--texto-2:#5d4b85;--acento:#7a3fe0;--sobre-acento:#ffffff;--acento-2:#ffb347;--borde:#d9c8fa;--enlace:#35245c;--error:#b3261e;
+  --inv-fondo:#35245c;--inv-superficie:#493a6c;--inv-texto:#ffffff;--inv-borde:#8a80a0;--inv-texto-2:#d7d3de;--inv-acento:#c0a4f0;--inv-sobre-acento:#35245c;--inv-enlace:#c0a4f0;
+  --letra-titulo:"Fredoka",sans-serif;
+  --letra:"Nunito",sans-serif;
+  --radio:32px;--radio-boton:99px;--grosor:0px;--peso-titulo:600;--sombra:inset 0 -8px 14px rgba(122,63,224,.13),inset 0 6px 8px #fff,0 16px 30px rgba(122,63,224,.2);--sombra-flota:inset 0 -8px 14px rgba(122,63,224,.13),0 30px 60px rgba(80,40,160,.4);--curva:cubic-bezier(.3,1.7,.5,1);
+}
+.boton{box-shadow:inset 0 -5px 8px rgba(60,20,130,.16),inset 0 4px 5px rgba(255,255,255,.6),0 8px 16px rgba(122,63,224,.22)}.boton:active{transform:scale(.95)}.boton--texto{box-shadow:none}
+.icono{border-radius:18px;background:var(--acento-2);box-shadow:inset 0 -5px 8px rgba(160,80,0,.25),inset 0 4px 5px rgba(255,255,255,.6)}.campo :is(input,textarea,select){border:2px solid #9a83c9;box-shadow:inset 0 4px 8px rgba(80,40,160,.13)}

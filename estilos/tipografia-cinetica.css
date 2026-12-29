@@ -1,0 +1,10 @@
+/* Tipografía cinética: El texto se mueve y es la imagen principal. */
+:root{
+  --fondo:#ff5a36;--fondo-2:#ff7352;--superficie:#ffd9cf;--texto:#1a0a06;--texto-2:#3b150c;--acento:#1a0a06;--sobre-acento:#ffffff;--acento-2:#ffe14d;--borde:#1a0a06;--enlace:#1a0a06;--error:#4e140e;
+  --inv-fondo:#1a0a06;--inv-superficie:#31221f;--inv-texto:#ffffff;--inv-borde:#7a716f;--inv-texto-2:#d1cecd;--inv-acento:#9b9592;--inv-sobre-acento:#1a0a06;--inv-enlace:#9b9592;
+  --letra-titulo:"Bebas Neue",Impact,sans-serif;
+  --letra:"Space Grotesk",system-ui,sans-serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--ajuste-titulo:-.01em;--alto-titulo:.88;--caja-titulo:uppercase;--grosor:2px;--h1:clamp(3.8rem,13vw,12rem);--h2:clamp(2.6rem,7vw,6rem);--trama:none;
+}
+h1{animation:estira 3.2s ease-in-out infinite alternate;transform-origin:left bottom}@keyframes estira{from{transform:scale(1,.86)}to{transform:scale(.94,1.08)}}.marquesina span{font-size:clamp(3rem,10vw,9rem)}.marquesina{background:#1a0a06;color:#ffd9cf}
+.app h1,.acceso-caja h1,.mitad h1,.dialogo h2{font-size:3rem;animation:none}.heroe h1{font-size:clamp(3.6rem,11vw,10rem)}

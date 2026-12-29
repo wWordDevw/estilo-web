@@ -1,0 +1,1027 @@
+{
+  "version": "0.1.0",
+  "actualizado": "2026-12-29",
+  "nota": "demos_locales y librerias se pueden usar conservando su licencia. webs_para_mirar son solo inspiración: no copiar código, textos ni recursos. \"vista\": false = respondió, pero no pude verla bien en mi navegador.",
+  "cuidado_con_licencias": [
+    {
+      "nombre": "React Bits",
+      "url": "https://reactbits.dev",
+      "regla": "Se puede usar dentro de una web, pero no redistribuir sus componentes en una biblioteca o plantilla. Por eso no se incluye."
+    },
+    {
+      "nombre": "GSAP",
+      "url": "https://gsap.com/standard-license",
+      "regla": "Licencia propia, no MIT: leerla antes de usarla en un producto."
+    },
+    {
+      "nombre": "fullPage.js",
+      "url": "https://alvarotrigo.com/fullPage/",
+      "regla": "GPL-3.0 o licencia comercial."
+    }
+  ],
+  "por_estilo": {
+    "esqueuomorfismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-007-skeuomorphism.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/01-soft-tactile-ui/007-skeuomorphism/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-light-skeuomorphism.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Light_Skeuomorphism.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "flat": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/r-35-flat-2013.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/35-flat-2013/index.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-flat-design.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Flat_Design.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "flat-2": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-metro-design.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Metro_Design.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/c-091-saas-landing.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/10-business-ready/091-saas-landing/demo.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "material": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-material-design.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Material_Design.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Material Web (solo mantenimiento)",
+          "url": "https://material-web.dev",
+          "licencia": "Apache-2.0"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "neumorfismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-003-neumorphism.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/01-soft-tactile-ui/003-neumorphism/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-37-neumorphism.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/37-neumorphism/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Generador de sombras",
+          "url": "https://neumorphism.io",
+          "licencia": "BSD-3-Clause"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "glassmorphism": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-001-glassmorphism.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/01-soft-tactile-ui/001-glassmorphism/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-36-glassmorphism.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/36-glassmorphism/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "liquid-glass": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-002-liquid-glass.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/01-soft-tactile-ui/002-liquid-glass/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-liquid-glass.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Liquid_Glass.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "liquid-glass (SVG)",
+          "url": "https://github.com/shuding/liquid-glass",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "liquid-glass-react",
+          "url": "https://github.com/rdev/liquid-glass-react",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "claymorphism": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-004-claymorphism.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/01-soft-tactile-ui/004-claymorphism/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-39-claymorphism.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/39-claymorphism/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Tailwind claymorphism",
+          "url": "https://dulltackle.github.io/tailwindcss-claymorphism/",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "frutiger-aero": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/r-12-frutiger-aero.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/12-frutiger-aero/index.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-frutiger-aero.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Frutiger_Aero.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "7.css",
+          "url": "https://khang-nd.github.io/7.css/",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "spatial": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-078-spatial-ui.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/08-3d-depth/078-spatial-ui/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-spatial-ui.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Spatial_UI.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "suizo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-013-swiss-grid.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/013-swiss-grid/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-41-swiss-intl.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/41-swiss-intl/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": [
+        {
+          "url": "https://rsms.me/raster/examples/poster.html",
+          "vista": true
+        },
+        {
+          "url": "https://swissgrid.posterhouse.org",
+          "vista": false
+        }
+      ]
+    },
+    "minimalismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/r-46-monochrome-zen.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/46-monochrome-zen/index.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-neo-minimalism.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Neo_Minimalism.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "minimalismo-exagerado": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-014-bold-type-hero.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/014-bold-type-hero/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-grotesk-display.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Grotesk_Display.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "bento": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-021-bento-grid.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/03-layout-patterns/021-bento-grid/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-bento-grid.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Bento_Grid.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": [
+        {
+          "url": "https://bentogrids.com",
+          "vista": true
+        }
+      ]
+    },
+    "editorial": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-029-magazine-layout.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/03-layout-patterns/029-magazine-layout/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-editorial-magazine-layout.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Editorial_Magazine_Layout.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Tufte CSS",
+          "url": "https://edwardtufte.github.io/tufte-css/",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://lynnandtonic.com",
+          "vista": true
+        }
+      ]
+    },
+    "denso-datos": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-096-analytics-dashboard.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/10-business-ready/096-analytics-dashboard/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-33-btop-meters.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/33-btop-meters/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Tabler",
+          "url": "https://preview.tabler.io",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "tipografia-cinetica": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-051-kinetic-type.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/06-typography/051-kinetic-type/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-kinetic-typography.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Kinetic_Typography.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Motion Primitives",
+          "url": "https://motion-primitives.com",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "narrativa-scroll": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-025-scrollytelling.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/03-layout-patterns/025-scrollytelling/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-scrollytelling.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Scrollytelling.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Lenis",
+          "url": "https://lenis.dev",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "Codrops: secciones fijas",
+          "url": "https://github.com/codrops/StickySections",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://www.apple.com/airpods-pro/",
+          "vista": true
+        },
+        {
+          "url": "https://pudding.cool",
+          "vista": true
+        }
+      ]
+    },
+    "brutalismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-012-raw-brutalist.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/012-raw-brutalist/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-40-brutalist-web.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/40-brutalist-web/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "neobrutalismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-011-neo-brutalism.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/011-neo-brutalism/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-neubrutalism.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Neubrutalism.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Neobrutalism components",
+          "url": "https://neobrutalism.dev",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://gumroad.com",
+          "vista": true
+        }
+      ]
+    },
+    "maximalismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-maximalism.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Maximalism.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-53-maximalist-banners.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/53-maximalist-banners/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "anti-diseno": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-015-anti-design.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/015-anti-design/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-anti-design.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Anti_Design.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": [
+        {
+          "url": "https://mschf.com",
+          "vista": true
+        }
+      ]
+    },
+    "memphis": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-017-memphis.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/017-memphis/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-17-memphis.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/17-memphis/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "corporate-memphis": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-corporate-memphis.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Corporate_Memphis.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "dibujado-a-mano": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-hand-drawn.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Hand_Drawn.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-48-wireframe-sketch.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/48-wireframe-sketch/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Rough.js",
+          "url": "https://roughjs.com",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "Wired Elements",
+          "url": "https://wiredjs.com",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "PaperCSS",
+          "url": "https://getpapercss.com",
+          "licencia": "ISC"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "art-deco": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-088-art-deco.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/09-cultural-aesthetic/088-art-deco/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-art-deco.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Art_Deco.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "bauhaus": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-087-bauhaus.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/09-cultural-aesthetic/087-bauhaus/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-42-bauhaus.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/42-bauhaus/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "constructivismo": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-constructivism.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Constructivism.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-suprematism.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Suprematism.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "interfaz-90": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/r-02-windows-95.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/02-windows-95/index.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-windows-95-98.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Windows_95_98.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "98.css",
+          "url": "https://jdan.github.io/98.css/",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "XP.css",
+          "url": "https://botoxparty.github.io/XP.css/",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "system.css",
+          "url": "https://sakofchit.github.io/system.css/",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://poolsuite.net",
+          "vista": true
+        }
+      ]
+    },
+    "y2k": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-016-y2k-revival.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/016-y2k-revival/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-50-y2k-chrome.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/50-y2k-chrome/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "vaporwave": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-085-vaporwave.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/09-cultural-aesthetic/085-vaporwave/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-16-vaporwave.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/16-vaporwave/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Aesthetic CSS",
+          "url": "https://torch2424.github.io/aesthetic-css/",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "pixel": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-018-retro-pixel.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/018-retro-pixel/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-11-8bit-arcade.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/11-8bit-arcade/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "NES.css",
+          "url": "https://nostalgic-css.github.io/NES.css/",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "terminal": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-037-terminal-dev.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/04-ai-era-interfaces/037-terminal-dev/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-09-crt-phosphor.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/09-crt-phosphor/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Terminal CSS",
+          "url": "https://terminalcss.xyz",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "TuiCss",
+          "url": "https://github.com/vinibiavatti1/TuiCss",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "risografia": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-020-risograph-poster.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/02-bold-raw/020-risograph-poster/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/r-26-risograph.html",
+          "origen": "https://github.com/NovusGFX/retro-design-system/blob/HEAD/styles/26-risograph/index.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Risograph UI",
+          "url": "https://sanchezalvarez.github.io/risograph-design-system/demo.html",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://pudding.cool",
+          "vista": true
+        }
+      ]
+    },
+    "aurora": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-041-aurora-gradient.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/05-color-light/041-aurora-gradient/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-aurora-gradient.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Aurora_Gradient.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Auroral",
+          "url": "https://github.com/LunarLogic/auroral",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://stripe.com",
+          "vista": true
+        }
+      ]
+    },
+    "dark-tech": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-038-linear-style.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/04-ai-era-interfaces/038-linear-style/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/c-050-glow-borders.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/05-color-light/050-glow-borders/demo.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Magic UI",
+          "url": "https://magicui.design",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://linear.app",
+          "vista": true
+        }
+      ]
+    },
+    "cyberpunk": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-045-neon-cyberpunk.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/05-color-light/045-neon-cyberpunk/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-cyberpunk.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Cyberpunk.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Cybercore CSS",
+          "url": "https://sebyx07.github.io/cybercore-css/",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "Arwes",
+          "url": "https://github.com/arwes/arwes",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": []
+    },
+    "papel": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-010-paper-stack.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/01-soft-tactile-ui/010-paper-stack/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-paper-cut.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Paper_Cut.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "organico": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-046-earthy-natural.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/05-color-light/046-earthy-natural/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-organic-modern.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Organic_Modern.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "grano-analogico": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-049-grainy-gradient.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/05-color-light/049-grainy-gradient/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-grain-and-grit.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Grain_and_Grit.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "ilustracion-3d": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-077-3d-product.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/08-3d-depth/077-3d-product/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/w-isometric-design.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Isometric_Design.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "mundo-3d": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-3d-immersive.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/3D_Immersive.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/c-075-perspective-scroll.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/08-3d-depth/075-perspective-scroll/demo.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "React Three Fiber",
+          "url": "https://docs.pmnd.rs/react-three-fiber",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "drei",
+          "url": "https://docs.pmnd.rs/drei",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://bruno-simon.com",
+          "vista": true
+        },
+        {
+          "url": "https://igloo.inc",
+          "vista": false
+        },
+        {
+          "url": "https://activetheory.net",
+          "vista": false
+        }
+      ]
+    },
+    "producto-jugueton": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/w-candy-pop.html",
+          "origen": "https://github.com/chrislemke/website_designs/blob/HEAD/examples/Candy_Pop.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/c-074-floating-elements.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/08-3d-depth/074-floating-elements/demo.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [],
+      "webs_para_mirar": []
+    },
+    "hilo-conductor": {
+      "demos_locales": [
+        {
+          "archivo": "referencias/c-061-scroll-driven.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/07-motion/061-scroll-driven/demo.html",
+          "licencia": "MIT"
+        },
+        {
+          "archivo": "referencias/c-026-horizontal-scroll.html",
+          "origen": "https://github.com/mmrahmanbappi/100-css-designs/blob/HEAD/03-layout-patterns/026-horizontal-scroll/demo.html",
+          "licencia": "MIT"
+        }
+      ],
+      "librerias": [
+        {
+          "nombre": "Codrops: composición con scroll",
+          "url": "https://github.com/codrops/OnScrollLayoutFormations",
+          "licencia": "MIT"
+        },
+        {
+          "nombre": "Satus",
+          "url": "https://satus.darkroom.engineering",
+          "licencia": "MIT"
+        }
+      ],
+      "webs_para_mirar": [
+        {
+          "url": "https://vowtech.co",
+          "vista": true
+        }
+      ]
+    }
+  },
+  "por_pieza": {
+    "login": [
+      {
+        "nombre": "shadcn/ui: bloques de acceso",
+        "url": "https://ui.shadcn.com/blocks/login",
+        "licencia": "MIT"
+      }
+    ],
+    "modales": [
+      {
+        "nombre": "Hoja inferior accesible",
+        "url": "https://viliket.github.io/pure-web-bottom-sheet/",
+        "licencia": "MIT"
+      },
+      {
+        "nombre": "Headless UI",
+        "url": "https://headlessui.com",
+        "licencia": "MIT"
+      }
+    ],
+    "cargas": [
+      {
+        "nombre": "SpinKit",
+        "url": "https://tobiasahlin.com/spinkit/",
+        "licencia": "MIT"
+      },
+      {
+        "nombre": "SVG Spinners",
+        "url": "https://github.com/n3r4zzurr0/svg-spinners",
+        "licencia": "MIT"
+      },
+      {
+        "nombre": "CSS Loaders",
+        "url": "https://github.com/lukehaas/css-loaders",
+        "licencia": "MIT"
+      }
+    ],
+    "panel": [
+      {
+        "nombre": "Tabler",
+        "url": "https://preview.tabler.io",
+        "licencia": "MIT"
+      }
+    ],
+    "componentes": [
+      {
+        "nombre": "shadcn/ui",
+        "url": "https://ui.shadcn.com",
+        "licencia": "MIT"
+      },
+      {
+        "nombre": "daisyUI",
+        "url": "https://daisyui.com",
+        "licencia": "MIT"
+      }
+    ]
+  }
+}

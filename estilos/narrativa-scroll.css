@@ -1,0 +1,9 @@
+/* Narrativa con scroll: La historia avanza al desplazarse. */
+:root{color-scheme:dark;
+  --fondo:#0e1116;--fondo-2:#171c24;--superficie:#1b212b;--texto:#f2efe8;--texto-2:#bcb8ae;--acento:#f2b84b;--sobre-acento:#1b1405;--acento-2:#6fb7c9;--borde:#39414e;--enlace:#f2b84b;--error:#ff8a80;
+  --inv-superficie:#1b212b;--inv-texto:#f2efe8;--inv-texto-2:#bcb8ae;--inv-acento:#f2b84b;--inv-sobre-acento:#1b1405;--inv-borde:#39414e;--inv-fondo:#171c24;--inv-enlace:#f2b84b;
+  --letra-titulo:"Fraunces",Georgia,serif;
+  --letra:"Figtree",sans-serif;
+  --radio:14px;--radio-boton:99px;--peso-titulo:500;--h1:clamp(2.8rem,7.4vw,6.4rem);--sombra-flota:0 30px 80px rgba(0,0,0,.6);--trama:none;
+}
+.imagen{background:linear-gradient(170deg,#2a3648,#141a23)}.barra{background:rgba(14,17,22,.9);border:0}

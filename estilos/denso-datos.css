@@ -1,0 +1,9 @@
+/* Panel denso de datos: Mucha información comparable sin moverse de pantalla. */
+:root{
+  --fondo:#ffffff;--fondo-2:#f5f6f8;--superficie:#ffffff;--texto:#1a2030;--texto-2:#535d73;--acento:#1d5fd1;--sobre-acento:#ffffff;--acento-2:#0c8a6a;--borde:#d5dae3;--enlace:#1d5fd1;--error:#b3261e;
+  --inv-fondo:#1a2030;--inv-superficie:#313645;--inv-texto:#ffffff;--inv-borde:#7a7e87;--inv-texto-2:#d1d2d6;--inv-acento:#81a6e5;--inv-sobre-acento:#1a2030;--inv-enlace:#81a6e5;
+  --letra-titulo:"Inter",system-ui,sans-serif;
+  --letra:"Inter",system-ui,sans-serif;
+  --radio:6px;--radio-boton:6px;--h1:clamp(1.7rem,3vw,2.4rem);--h2:clamp(1.25rem,2vw,1.6rem);--h3:1rem;--aire:clamp(28px,4vw,48px);--hueco:12px;--ancho:1360px;--peso-titulo:650;
+}
+body{font-size:.92rem;line-height:1.45}.boton,.campo input,.campo select,.entrada{min-height:38px;padding:6px 12px}.tarjeta{padding:14px}th,td{padding:7px 12px}thead th{background:var(--fondo-2);position:sticky;top:0}.precio{font-size:1.6rem}tbody tr:hover{background:var(--fondo-2)}@media(pointer:coarse){.boton,.campo input,.pestanas button{min-height:44px}}

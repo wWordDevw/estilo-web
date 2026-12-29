@@ -1,0 +1,9 @@
+/* Antidiseño: Rompe las reglas a propósito. */
+:root{
+  --fondo:#c8ff00;--fondo-2:#ff9bf0;--superficie:#ffffff;--texto:#0b0b0b;--texto-2:#2c2c2c;--acento:#0b0bff;--sobre-acento:#ffffff;--acento-2:#ff2a00;--borde:#0b0b0b;--enlace:#0b0b0b;--error:#8f201a;
+  --inv-fondo:#0b0b0b;--inv-superficie:#232323;--inv-texto:#ffffff;--inv-borde:#717171;--inv-texto-2:#cecece;--inv-acento:#8282ff;--inv-sobre-acento:#0b0b0b;--inv-enlace:#8282ff;
+  --letra-titulo:"Archivo Black",Impact,sans-serif;
+  --letra:"Times New Roman",Times,serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--ajuste-titulo:-.07em;--alto-titulo:.84;--grosor:2px;--h1:clamp(3rem,10vw,9rem);--h2:clamp(2rem,6vw,5rem);--enlace:#0b0bff;
+}
+h1{transform:skewX(-6deg)}h2{font-family:"Times New Roman",serif;font-style:italic;letter-spacing:-.05em}.tarjeta:nth-child(odd){transform:rotate(-2.4deg)}.tarjeta:nth-child(even){transform:translateY(22px) rotate(1.6deg);border-style:dashed}.boton--principal{border-radius:50%;padding-inline:30px}.imagen{background:repeating-linear-gradient(0deg,#0b0bff 0 3px,#fff 3px 9px)}.acceso-caja,.cifras .tarjeta,.pila .tarjeta{transform:none!important}.app h1,.acceso-caja h1,.mitad h1,.dialogo h2{font-size:2.4rem}

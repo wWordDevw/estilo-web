@@ -1,0 +1,11 @@
+/* Interfaz espacial: Paneles flotantes en un espacio, con profundidad real. */
+:root{color-scheme:dark;
+  --fondo:#5d6773;--fondo-2:#525c68;--superficie:#3b4450;--texto:#ffffff;--texto-2:#e2e7ee;--acento:#ffffff;--sobre-acento:#1c232c;--acento-2:#9cc7ff;--borde:#8c97a5;--enlace:#ffffff;--error:#ffe0dd;
+  --inv-superficie:#3b4450;--inv-texto:#ffffff;--inv-texto-2:#e2e7ee;--inv-acento:#ffffff;--inv-sobre-acento:#1c232c;--inv-borde:#8c97a5;--inv-fondo:#525c68;--inv-enlace:#ffffff;
+  --letra-titulo:"Inter",system-ui,sans-serif;
+  --letra:"Inter",system-ui,sans-serif;
+  --radio:34px;--radio-boton:99px;--sombra:inset 0 1px 0 rgba(255,255,255,.35),0 30px 60px -20px rgba(0,0,0,.5);--sombra-flota:inset 0 1px 0 rgba(255,255,255,.4),0 60px 120px -20px rgba(0,0,0,.7);--velo:rgba(20,25,32,.45);--peso-titulo:600;
+}
+body{background:linear-gradient(170deg,#6d7680,#515a66 50%,#665d55) fixed;perspective:1400px}.seccion--suave,.pie{background:none}
+.barra{top:14px;margin:14px auto 0;width:fit-content;max-width:calc(100% - 24px);border-radius:99px;border:1px solid rgba(255,255,255,.3);background:rgba(48,56,67,.86);backdrop-filter:blur(24px)}.barra>.contenedor{padding-inline:24px 10px;min-height:58px}
+.tarjeta,.dialogo,.hoja{background:rgba(52,60,71,.88);backdrop-filter:blur(28px) saturate(140%);border-color:rgba(255,255,255,.25)}.tarjeta{transition:transform .35s var(--curva)}.tarjeta:hover{transform:translateY(-6px) scale(1.012)}.imagen{border-radius:22px}.heroe[data-variante]{--v:#46505d}.heroe[data-variante="2"]{--v:#3d5268}

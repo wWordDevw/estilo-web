@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Escena recorrible</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+.mundo{height:500vh;position:relative}.mundo canvas{position:sticky;top:0;width:100%;height:100vh;display:block}
+.mundo-ui{position:sticky;bottom:0;padding-block:20px 32px;text-align:center;display:grid;gap:4px;background:var(--fondo)}.mundo{display:flex;flex-direction:column;justify-content:space-between}
+[data-vista=escena] #lista,[data-vista=lista] .mundo{display:none}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="escena-3d" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra"><div class="contenedor"><a class="marca" href="#inicio">Tu marca</a><div class="pestanas" role="group" aria-label="Vista" data-grupo="vista"><button value="escena" aria-pressed="true">Escena</button><button value="lista" aria-pressed="false">Lista</button></div></div></header>
+<main id="contenido"><h1 class="oculto">Proyectos</h1>
+<!-- ESCENA: un túnel sencillo en canvas 2D, sin librerías. Para modelos reales, sustituye dibuja() por Three.js. -->
+<section class="mundo" id="mundo"><canvas id="lienzo" aria-hidden="true"></canvas><div class="mundo-ui contenedor"><p class="texto-2" id="m-cuenta">1 de 5</p><h2 id="m-titulo">Proyecto uno</h2><p id="m-texto">Baja para avanzar.</p></div></section>
+<section class="seccion contenedor" id="lista" aria-label="Lista de proyectos"><div class="rejilla"><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Proyecto uno"><span>Proyecto uno</span></div><h3>Proyecto uno</h3><p class="texto-2">Resultado principal en una frase.</p></article><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Proyecto dos"><span>Proyecto dos</span></div><h3>Proyecto dos</h3><p class="texto-2">Resultado principal en una frase.</p></article><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Proyecto tres"><span>Proyecto tres</span></div><h3>Proyecto tres</h3><p class="texto-2">Resultado principal en una frase.</p></article><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Proyecto cuatro"><span>Proyecto cuatro</span></div><h3>Proyecto cuatro</h3><p class="texto-2">Resultado principal en una frase.</p></article><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Proyecto cinco"><span>Proyecto cinco</span></div><h3>Proyecto cinco</h3><p class="texto-2">Resultado principal en una frase.</p></article></div></section>
+</main>
+<footer class="pie"><div class="contenedor entre"><span class="marca">Tu marca</span><nav class="fila" aria-label="Pie"><a href="#">Privacidad</a><a href="#">Términos</a><a href="mailto:correo@ejemplo.com">Correo</a></nav></div></footer>
+<script>
+addEventListener('DOMContentLoaded',function(){
+  var m=document.getElementById('mundo'),c=document.getElementById('lienzo'),x=c.getContext('2d'),N=['uno','dos','tres','cuatro','cinco'],vista='escena',z=0,sucio=true,W,H,C={},act=-1;
+  function tokens(){var s=getComputedStyle(document.body);['--fondo','--texto','--acento','--borde','--superficie'].forEach(function(k){C[k]=s.getPropertyValue(k).trim()});C.letra=s.getPropertyValue('--letra-titulo')}
+  function mide(){var d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);tokens();sucio=true}
+  function P(px,py,pz){var f=H*.9/Math.max(.05,pz);return[W/2+px*f,H*.42+py*f]}
+  function linea(a,b){x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()}
+  function dibuja(){x.fillStyle=C['--fondo'];x.fillRect(0,0,W,H);x.strokeStyle=C['--borde'];x.lineWidth=1;
+    for(var i=-6;i<=6;i++)linea(P(i*.5,.55,.3),P(i*.5,.55,14));for(var k=0;k<28;k++){var q=k*.5-(z*3%.5)+.3;if(q>.3)linea(P(-3,.55,q),P(3,.55,q))}
+    for(var j=N.length-1;j>=0;j--){var d=(j-z)*3+1.6;if(d<.35||d>14)continue;var s=j%2?.28:-.28,w=.62,h=.4,a=P(s-w/2,-h/2-.05,d),b=P(s+w/2,h/2-.05,d);x.globalAlpha=Math.min(1,(14-d)/5)*Math.min(1,(d-.35)/.6);x.fillStyle=C['--superficie'];x.fillRect(a[0],a[1],b[0]-a[0],b[1]-a[1]);x.strokeStyle=C['--acento'];x.lineWidth=Math.max(1,6/d);x.strokeRect(a[0],a[1],b[0]-a[0],b[1]-a[1]);x.fillStyle=C['--texto'];x.font='700 '+Math.max(8,(b[1]-a[1])*.16)+'px '+C.letra;x.textAlign='center';x.fillText('Proyecto '+N[j],(a[0]+b[0])/2,(a[1]+b[1])/2);x.globalAlpha=1}}
+  function bucle(){requestAnimationFrame(bucle);var r=m.getBoundingClientRect();if(vista!=='escena'||r.bottom<0)return;var t=Math.min(1,Math.max(0,-r.top/Math.max(1,r.height-H)))*(N.length-1);if(Math.abs(t-z)>.0008){z+=(t-z)*.14;sucio=true}if(!sucio)return;sucio=false;dibuja();var a=Math.round(z);if(a!==act){act=a;document.getElementById('m-cuenta').textContent=(a+1)+' de '+N.length;document.getElementById('m-titulo').textContent='Proyecto '+N[a]}}
+  function pon(v){vista=v;document.body.dataset.vista=v;scrollTo(0,0);sucio=true}
+  document.addEventListener('grupo',function(e){pon(e.detail.valor)});addEventListener('resize',mide);document.getElementById('estilo').addEventListener('load',mide);
+  mide();if(Plantilla.quieto)document.querySelector('[value=lista]').click();else pon('escena');bucle();
+});
+</script>
+<script src="../js/base.js"></script>
+</body>
+</html>

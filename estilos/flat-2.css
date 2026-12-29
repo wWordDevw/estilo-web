@@ -1,0 +1,9 @@
+/* Plano 2.0: Plano, con sombras suaves para señalar qué se puede pulsar. */
+:root{
+  --fondo:#ffffff;--fondo-2:#f5f7fa;--superficie:#ffffff;--texto:#1d2433;--texto-2:#55607a;--acento:#3455db;--sobre-acento:#ffffff;--acento-2:#14a37f;--borde:#dfe4ec;--enlace:#3455db;--error:#b3261e;
+  --inv-fondo:#1d2433;--inv-superficie:#343a47;--inv-texto:#ffffff;--inv-borde:#7c8089;--inv-texto-2:#d2d3d6;--inv-acento:#98a9ed;--inv-sobre-acento:#1d2433;--inv-enlace:#98a9ed;
+  --letra-titulo:"Inter",system-ui,sans-serif;
+  --letra:"Inter",system-ui,sans-serif;
+  --radio:10px;--radio-boton:8px;--sombra:0 1px 3px rgba(20,30,60,.1),0 6px 16px rgba(20,30,60,.06);--sombra-flota:0 24px 60px rgba(20,30,60,.25);
+}
+.boton--principal{box-shadow:0 2px 5px rgba(52,85,219,.35)}.icono{background:color-mix(in srgb,var(--acento) 12%,#fff);color:var(--acento);border:0}

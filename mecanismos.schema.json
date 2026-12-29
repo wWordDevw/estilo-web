@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mecanismos de interacción",
+  "type": "object",
+  "required": [
+    "version",
+    "orden_de_trabajo",
+    "reglas",
+    "mecanismos"
+  ],
+  "properties": {
+    "mecanismos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "nombre",
+          "para_que",
+          "como_se_construye",
+          "en_movil",
+          "movimiento_reducido",
+          "fallos_tipicos",
+          "capas",
+          "coste"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "para_que": {
+            "type": "string",
+            "minLength": 1
+          },
+          "como_se_construye": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en_movil": {
+            "type": "string",
+            "minLength": 1
+          },
+          "movimiento_reducido": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fallos_tipicos": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "capas": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "tokens",
+                "css_avanzado",
+                "estructura",
+                "componentes",
+                "comportamiento",
+                "scroll",
+                "recursos",
+                "escena",
+                "navegacion"
+              ]
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "coste": {
+            "enum": [
+              "bajo",
+              "medio",
+              "alto",
+              "muy alto"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

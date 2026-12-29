@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel con menú lateral</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+/* Medidas del menú: abierto y encogido */
+.app{--menu:260px;--menu-corto:72px;display:flex;min-height:100vh;align-items:flex-start}
+.lado{width:var(--menu);flex:none;height:100vh;height:100dvh;position:sticky;top:0;display:flex;flex-direction:column;gap:16px;padding:14px;background:var(--fondo-2);border-right:var(--grosor) solid var(--borde);transition:width var(--tiempo) var(--curva)}
+.lado-cabeza{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px}.lado-cabeza .marca{margin:0;padding-left:10px;white-space:nowrap;overflow:hidden}
+.lado nav{flex:1;min-height:0;overflow:hidden auto;scrollbar-width:thin;display:flex;flex-direction:column;gap:4px;padding:4px;margin:-4px}
+.nav-item{width:100%;min-height:44px;padding:8px 12px;display:flex;align-items:center;gap:12px;border:0;background:none;color:var(--texto);font:inherit;text-align:left;text-decoration:none;border-radius:min(var(--radio),14px);cursor:pointer;flex:none}
+.nav-item:hover{background:var(--superficie)}.nav-item[aria-current]{background:var(--acento);color:var(--sobre-acento)}.txt{flex:1;white-space:nowrap}
+.lado ul{list-style:none;margin:0;padding:0 0 0 32px;display:grid;gap:2px}.lado ul[hidden]{display:none}.lado ul .nav-item{min-height:40px}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.flecha{width:16px;height:16px;transition:rotate var(--tiempo)}[aria-expanded=true]>.flecha{rotate:180deg}
+.zona{flex:1;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-content:start;padding:clamp(18px,3vw,40px)}.zona h1{font-size:var(--h2)}.zona .entre{flex-wrap:wrap}
+.lista-simple{list-style:none;margin:0;padding:0;display:grid;gap:12px}.fila-lista{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+.barra-movil,.velo{display:none}
+@media(min-width:900px){
+  .corto-menu .lado{width:var(--menu-corto)}.corto-menu .lado :is(.marca,.flecha,ul){display:none}.corto-menu .lado-cabeza{justify-content:center}
+  .corto-menu .txt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.corto-menu .nav-item{justify-content:center;padding-inline:0}
+  .corto-menu .nav-item.dentro-activo{background:var(--acento);color:var(--sobre-acento)}
+}
+@media(max-width:899px){
+  .app{display:block}.barra-movil{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:var(--fondo-2);border-bottom:var(--grosor) solid var(--borde);position:sticky;top:0;z-index:20}.barra-movil .marca{margin:0}
+  .lado{position:fixed;left:0;z-index:60;width:min(300px,86vw);box-shadow:var(--sombra-flota);translate:0;transition:translate var(--tiempo) var(--curva)}
+  .corto-menu .lado{translate:-110%;visibility:hidden;transition:translate var(--tiempo) var(--curva),visibility 0s var(--tiempo)}
+  body:not(.corto-menu) .velo{display:block;position:fixed;inset:0;z-index:50;background:var(--velo)}
+}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="panel-lateral" id="inicio">
+<script>if(matchMedia('(max-width:899px)').matches)document.body.classList.add('corto-menu')</script>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="app">
+  <div class="barra-movil" id="barra-movil"><span class="marca">Tu marca</span><button class="boton" type="button" data-menu aria-controls="menu-lateral" aria-expanded="false">Menú</button></div>
+  <!-- MENÚ: un <a> es una página suelta; un <button> con su <ul> es una sección que se despliega. -->
+  <aside class="lado" id="menu-lateral"><div class="lado-cabeza"><span class="marca">Tu marca</span><button class="boton boton--icono" type="button" data-menu aria-controls="menu-lateral" aria-expanded="true" aria-label="Menú lateral"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM10 5v14"/></svg></button></div>
+  <nav aria-label="Principal">
+    <a class="nav-item" href="#inicio-panel" title="Inicio"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9H4z"/></svg><span class="txt">Inicio</span></a>
+    <button class="nav-item" type="button" aria-expanded="false" aria-controls="g-b" title="Sección uno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><span class="txt">Sección uno</span><svg class="i flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button><ul id="g-b" hidden><li><a class="nav-item" href="#uno-1" data-seccion="Sección uno">Página 1</a></li><li><a class="nav-item" href="#uno-2" data-seccion="Sección uno">Página 2</a></li><li><a class="nav-item" href="#uno-3" data-seccion="Sección uno">Página 3</a></li><li><a class="nav-item" href="#uno-4" data-seccion="Sección uno">Página 4</a></li></ul>
+    <button class="nav-item" type="button" aria-expanded="false" aria-controls="g-c" title="Sección dos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z"/></svg><span class="txt">Sección dos</span><svg class="i flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button><ul id="g-c" hidden><li><a class="nav-item" href="#dos-1" data-seccion="Sección dos">Página 1</a></li><li><a class="nav-item" href="#dos-2" data-seccion="Sección dos">Página 2</a></li><li><a class="nav-item" href="#dos-3" data-seccion="Sección dos">Página 3</a></li></ul>
+    <button class="nav-item" type="button" aria-expanded="false" aria-controls="g-d" title="Sección tres"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/></svg><span class="txt">Sección tres</span><svg class="i flecha" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg></button><ul id="g-d" hidden><li><a class="nav-item" href="#tres-1" data-seccion="Sección tres">Página 1</a></li><li><a class="nav-item" href="#tres-2" data-seccion="Sección tres">Página 2</a></li></ul>
+    <a class="nav-item" href="#suelta" title="Página suelta"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span class="txt">Página suelta</span></a>
+  </nav></aside>
+  <div class="velo" id="velo"></div>
+  <!-- CONTENIDO: quédate con el bloque que necesites y borra el otro. -->
+  <main class="zona" id="contenido">
+    <div class="entre"><div class="pila pila--junta"><h1 id="titulo">Página 1</h1><p class="texto-2" id="apoyo">Sección uno</p></div><button class="boton boton--principal" type="button">Acción principal</button></div>
+    <div class="pestanas" role="group" aria-label="Tipo de contenido" data-grupo="bloque"><button value="lista" aria-pressed="true">Lista</button><button value="tarjetas" aria-pressed="false">Tarjetas</button></div>
+    <section data-bloque="lista" aria-label="Lista"><ul class="lista-simple"><li class="tarjeta fila-lista"><div><h3>Elemento uno</h3><p class="texto-2">Dato secundario</p></div><button class="boton" type="button" aria-label="Abrir elemento uno">Abrir</button></li><li class="tarjeta fila-lista"><div><h3>Elemento dos</h3><p class="texto-2">Dato secundario</p></div><button class="boton" type="button" aria-label="Abrir elemento dos">Abrir</button></li><li class="tarjeta fila-lista"><div><h3>Elemento tres</h3><p class="texto-2">Dato secundario</p></div><button class="boton" type="button" aria-label="Abrir elemento tres">Abrir</button></li><li class="tarjeta fila-lista"><div><h3>Elemento cuatro</h3><p class="texto-2">Dato secundario</p></div><button class="boton" type="button" aria-label="Abrir elemento cuatro">Abrir</button></li></ul></section>
+    <section data-bloque="tarjetas" aria-label="Tarjetas" hidden><div class="rejilla"><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente"><span>Imagen</span></div><h3>Elemento uno</h3><p class="texto-2">Una línea de apoyo.</p></article><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente"><span>Imagen</span></div><h3>Elemento dos</h3><p class="texto-2">Una línea de apoyo.</p></article><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente"><span>Imagen</span></div><h3>Elemento tres</h3><p class="texto-2">Una línea de apoyo.</p></article></div></section>
+  </main>
+</div>
+<script src="../js/base.js"></script>
+<script>
+(function(){
+  var B=document.body,$$=function(s){return [].slice.call(document.querySelectorAll(s))},movil=matchMedia('(max-width:899px)');
+  var lado=document.getElementById('menu-lateral'),bots=$$('[data-menu]'),links=$$('.lado a'),secs=$$('.lado nav>button');
+  /* En ancho se encoge a iconos; en móvil es un cajón que se cierra con Escape o tocando fuera. */
+  function menu(v,foco){B.classList.toggle('corto-menu',!v);bots.forEach(function(b){b.setAttribute('aria-expanded',v)});['contenido','barra-movil'].forEach(function(i){document.getElementById(i).inert=v&&movil.matches});if(foco&&movil.matches)bots[v?1:0].focus()}
+  bots.forEach(function(b){b.onclick=function(){menu(B.classList.contains('corto-menu'),true)}});
+  document.getElementById('velo').onclick=function(){menu(false,true)};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&movil.matches&&!B.classList.contains('corto-menu'))menu(false,true)});
+  movil.addEventListener('change',function(){menu(!movil.matches)});
+  function abre(b,v){b.setAttribute('aria-expanded',v);b.nextElementSibling.hidden=!v}
+  /* Encogido, tocar una sección ensancha el menú y la abre */
+  secs.forEach(function(b){b.onclick=function(){if(B.classList.contains('corto-menu')){menu(true);abre(b,true)}else abre(b,b.getAttribute('aria-expanded')!=='true')}});
+  /* La dirección (#uno-2) marca la página activa */
+  function ruta(){var a=links.find(function(x){return x.getAttribute('href')===location.hash});if(!a){if(location.hash)return;a=links[1]}
+    links.forEach(function(x){x===a?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current')});
+    secs.forEach(function(b){var v=b.nextElementSibling.contains(a);b.classList.toggle('dentro-activo',v);if(v)abre(b,true)});
+    document.getElementById('titulo').textContent=a.textContent;document.getElementById('apoyo').textContent=a.dataset.seccion||'Una línea de contexto'}
+  addEventListener('hashchange',function(){ruta();if(movil.matches)menu(false,true)});
+  document.addEventListener('grupo',function(e){$$('[data-bloque]').forEach(function(s){s.hidden=s.dataset.bloque!==e.detail.valor})});
+  menu(!movil.matches);ruta();
+})();
+</script>
+</body>
+</html>

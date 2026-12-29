@@ -1,0 +1,94 @@
+{
+  "plantillas": [
+    {
+      "id": "landing-clasica",
+      "nombre": "Landing clásica",
+      "grupo": "web",
+      "archivo": "plantillas/landing-clasica.html"
+    },
+    {
+      "id": "landing-bento",
+      "nombre": "Landing bento",
+      "grupo": "web",
+      "archivo": "plantillas/landing-bento.html"
+    },
+    {
+      "id": "landing-editorial",
+      "nombre": "Portada editorial",
+      "grupo": "web",
+      "archivo": "plantillas/landing-editorial.html"
+    },
+    {
+      "id": "landing-rejilla",
+      "nombre": "Landing en rejilla",
+      "grupo": "web",
+      "archivo": "plantillas/landing-rejilla.html"
+    },
+    {
+      "id": "landing-scroll",
+      "nombre": "Landing con scroll",
+      "grupo": "web",
+      "archivo": "plantillas/landing-scroll.html"
+    },
+    {
+      "id": "landing-producto",
+      "nombre": "Producto protagonista",
+      "grupo": "web",
+      "archivo": "plantillas/landing-producto.html"
+    },
+    {
+      "id": "escena-3d",
+      "nombre": "Escena recorrible",
+      "grupo": "web",
+      "archivo": "plantillas/escena-3d.html"
+    },
+    {
+      "id": "panel-lateral",
+      "nombre": "Panel con menú lateral",
+      "grupo": "web",
+      "archivo": "plantillas/panel-lateral.html"
+    },
+    {
+      "id": "panel-datos",
+      "nombre": "Panel de trabajo",
+      "grupo": "web",
+      "archivo": "plantillas/panel-datos.html"
+    },
+    {
+      "id": "escritorio-ventanas",
+      "nombre": "Escritorio con ventanas",
+      "grupo": "web",
+      "archivo": "plantillas/escritorio-ventanas.html"
+    },
+    {
+      "id": "login-centrado",
+      "nombre": "Acceso centrado",
+      "grupo": "acceso",
+      "archivo": "plantillas/login-centrado.html"
+    },
+    {
+      "id": "login-dividido",
+      "nombre": "Acceso dividido",
+      "grupo": "acceso",
+      "archivo": "plantillas/login-dividido.html"
+    },
+    {
+      "id": "modales",
+      "nombre": "Ventanas emergentes",
+      "grupo": "piezas",
+      "archivo": "plantillas/modales.html"
+    },
+    {
+      "id": "cargas",
+      "nombre": "Animaciones de carga",
+      "grupo": "piezas",
+      "archivo": "plantillas/cargas.html"
+    },
+    {
+      "id": "componentes",
+      "nombre": "Piezas sueltas",
+      "grupo": "piezas",
+      "archivo": "plantillas/componentes.html"
+    }
+  ]
+}

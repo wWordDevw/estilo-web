@@ -1,0 +1,9 @@
+/* Producto protagonista juguetón: El envase es el personaje: flota, gira y cambia de sabor. */
+:root{
+  --fondo:#ffe45c;--fondo-2:#ffd21f;--superficie:#fff7cf;--texto:#2a1204;--texto-2:#57300f;--acento:#d4261c;--sobre-acento:#ffffff;--acento-2:#1b8f3a;--borde:#2a1204;--enlace:#2a1204;--error:#a8241c;
+  --inv-fondo:#2a1204;--inv-superficie:#3f2a1d;--inv-texto:#ffffff;--inv-borde:#83766d;--inv-texto-2:#d4d0cd;--inv-acento:#e47b75;--inv-sobre-acento:#2a1204;--inv-enlace:#e47b75;
+  --letra-titulo:"Archivo Black",Impact,sans-serif;
+  --letra:"Fredoka",sans-serif;
+  --radio:28px;--radio-boton:99px;--peso-titulo:400;--ajuste-titulo:-.04em;--alto-titulo:.92;--caja-titulo:uppercase;--grosor:3px;--h1:clamp(2.9rem,8vw,7.4rem);--h2:clamp(2rem,5vw,4.2rem);--curva:cubic-bezier(.34,1.56,.64,1);--tiempo:.35s;--trama:none;--sombra-flota:0 14px 0 #2a1204;
+}
+.boton:hover{transform:rotate(-2deg) scale(1.05)}.tarjeta:nth-child(odd){transform:rotate(-1.2deg)}.tarjeta:nth-child(even){transform:rotate(1.2deg)}.acceso-caja,.cifras .tarjeta,.pila .tarjeta{transform:none!important}.marquesina{background:var(--acento);color:#fff}.envase{border-width:4px;filter:drop-shadow(0 26px 24px rgba(42,18,4,.35))}.app h1,.acceso-caja h1,.mitad h1,.dialogo h2{font-size:2rem}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piezas sueltas</title>
+<link rel="stylesheet" href="../base.css">
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="componentes" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<main id="contenido" class="contenedor seccion"><div class="cabecera-seccion"><h1>Piezas sueltas</h1><p class="texto-2">Todos los estados de cada pieza, para revisar un estilo de un vistazo.</p></div>
+<div class="dos" style="align-items:start"><div class="pila"><h2>Botones</h2><div class="fila"><button class="boton boton--principal">Principal</button><button class="boton">Secundario</button><button class="boton boton--texto">De texto</button><button class="boton" disabled>Desactivado</button></div>
+<h2>Selección</h2><div class="pestanas" role="group" aria-label="Periodo" data-grupo="periodo"><button aria-pressed="true">Día</button><button aria-pressed="false">Semana</button><button aria-pressed="false">Mes</button></div><label class="opcion"><input class="interruptor" type="checkbox" checked> Avisos activados</label><label class="opcion"><input class="interruptor" type="checkbox"> Modo silencioso</label><label class="opcion"><input type="checkbox" checked> Casilla</label><label class="opcion"><input type="radio" checked name="r"> Opción única</label>
+<h2>Avisos</h2><p class="aviso">Información que no bloquea.</p><p class="aviso aviso--error">Qué falló y cómo arreglarlo.</p><div class="fila"><span class="etiqueta">Nuevo</span><span class="etiqueta">En curso</span></div></div>
+<div class="pila"><h2>Campos</h2><div class="campo"><label for="p1">Nombre</label><input id="p1" value="Texto escrito"><p class="ayuda">Como aparece en tu documento.</p></div><div class="campo"><label for="p2">Correo</label><input id="p2" value="correo@" aria-invalid="true" aria-describedby="p2f"><p class="fallo" id="p2f">Falta lo que va después de la arroba.</p></div><div class="campo"><label for="p3">Ciudad</label><select id="p3"><option>Elige una ciudad</option></select></div>
+<h2>Tarjeta</h2><article class="tarjeta"><div class="imagen imagen--ancha" role="img" aria-label="Imagen pendiente: Imagen"><span>Imagen</span></div><h3>Título de la tarjeta</h3><p class="texto-2">Texto secundario de apoyo.</p><a href="#">Un enlace</a></article></div></div>
+<div class="pila" style="margin-top:40px"><h2>Tabla</h2><div class="tabla-marco" tabindex="0" role="region" aria-label="Tabla de ejemplo"><table><thead><tr><th scope="col">Concepto</th><th scope="col">Estado</th><th scope="col" class="num">Valor</th></tr></thead><tbody><tr><td>Primera fila</td><td>Listo</td><td class="num">120</td></tr><tr><td>Segunda fila</td><td>Pendiente</td><td class="num">85</td></tr></tbody></table></div><details open><summary>Pregunta desplegable</summary><p>Respuesta breve.</p></details></div></main>
+<script src="../js/base.js"></script>
+</body>
+</html>

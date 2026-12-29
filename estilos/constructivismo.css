@@ -1,0 +1,10 @@
+/* Constructivismo: Cartel de propaganda: diagonal, urgente y rotundo. */
+:root{
+  --fondo:#efe6d3;--fondo-2:#e2d5ba;--superficie:#f8f1e2;--texto:#14110f;--texto-2:#463d34;--acento:#b81414;--sobre-acento:#ffffff;--acento-2:#14110f;--borde:#14110f;--enlace:#b81414;--error:#a6241d;
+  --inv-fondo:#14110f;--inv-superficie:#2c2927;--inv-texto:#ffffff;--inv-borde:#777574;--inv-texto-2:#d0cfcf;--inv-acento:#d77b7b;--inv-sobre-acento:#14110f;--inv-enlace:#d77b7b;
+  --letra-titulo:"Bebas Neue",Impact,sans-serif;
+  --letra:"Oswald",sans-serif;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--ajuste-titulo:0;--alto-titulo:.92;--caja-titulo:uppercase;--grosor:3px;--h1:clamp(3.2rem,9.4vw,8.4rem);--h2:clamp(2.2rem,5vw,4.4rem);
+}
+main>section:first-of-type{background:linear-gradient(112deg,transparent 62%,#b81414 62.2%)}main>section:first-of-type h1{rotate:-4deg;transform-origin:left}.cabecera-seccion h2{background:#14110f;color:#f8f1e2;padding:8px 22px 4px 14px;width:fit-content;clip-path:polygon(0 0,100% 0,calc(100% - 14px) 100%,0 100%)}.imagen{background:linear-gradient(135deg,#b81414 34%,#14110f 34.3% 40%,#efe6d3 40.3%)}.boton{text-transform:uppercase}.app h1,.app~*{rotate:none}.dialogo h2{font-size:2.2rem}main.contenedor:first-of-type{background:none}
+@media(max-width:819px){main>section:first-of-type{background:linear-gradient(112deg,transparent 88%,#b81414 88.3%)}}

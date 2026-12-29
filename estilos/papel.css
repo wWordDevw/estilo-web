@@ -1,0 +1,9 @@
+/* Papel o tinta electrónica: Lectura tranquila, sin brillo. */
+:root{
+  --fondo:#efe9dd;--fondo-2:#e5ddcd;--superficie:#fffdf8;--texto:#2f2a24;--texto-2:#60574b;--acento:#37614a;--sobre-acento:#ffffff;--acento-2:#b5523b;--borde:#d8cdb8;--enlace:#37614a;--error:#b3261e;
+  --inv-fondo:#2f2a24;--inv-superficie:#443f3a;--inv-texto:#ffffff;--inv-borde:#868380;--inv-texto-2:#d5d4d3;--inv-acento:#a1b5a9;--inv-sobre-acento:#2f2a24;--inv-enlace:#a1b5a9;
+  --letra-titulo:"Fraunces",Georgia,serif;
+  --letra:"Nunito",sans-serif;
+  --radio:3px;--radio-boton:6px;--peso-titulo:600;--sombra:0 1px 1px rgba(60,45,20,.18),0 8px 18px -8px rgba(60,45,20,.35);--sombra-flota:0 2px 3px rgba(60,45,20,.2),0 34px 60px -16px rgba(60,45,20,.5);--trama:none;
+}
+.tarjeta,.dialogo{background:repeating-linear-gradient(transparent 0 31px,rgba(55,97,74,.07) 31px 32px),var(--superficie)}.tarjeta{border:0}.rejilla>.tarjeta:nth-child(odd){rotate:-.7deg}.rejilla>.tarjeta:nth-child(even){rotate:.6deg}.cifras>.tarjeta{rotate:none!important}.imagen{border:9px solid #fffdf8;background:linear-gradient(160deg,#cfc3a8,#a9b99f);box-shadow:0 6px 16px -6px rgba(60,45,20,.45)}

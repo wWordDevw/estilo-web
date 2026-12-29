@@ -1,0 +1,9 @@
+/* Grano analógico: Imperfección de película o papel para dar calidez. */
+:root{
+  --fondo:#ee6a40;--fondo-2:#f07c52;--superficie:#fff0e2;--texto:#240b03;--texto-2:#3f1709;--acento:#240b03;--sobre-acento:#ffffff;--acento-2:#ffc83d;--borde:#a8350f;--enlace:#240b03;--error:#50130b;
+  --inv-fondo:#240b03;--inv-superficie:#3a231c;--inv-texto:#ffffff;--inv-borde:#80716d;--inv-texto-2:#d3cecd;--inv-acento:#a19591;--inv-sobre-acento:#240b03;--inv-enlace:#a19591;
+  --letra-titulo:"Fraunces",Georgia,serif;
+  --letra:"Figtree",sans-serif;
+  --radio:14px;--radio-boton:99px;--peso-titulo:600;--trama:none;--h1:clamp(2.8rem,7vw,6rem);--borde:#8f2f10;
+}
+body{background:radial-gradient(70vw 70vh at 90% 0,#ffc83d,transparent 70%),radial-gradient(60vw 60vh at 0 90%,#ff8f6b,transparent 70%),#f0703f;background-attachment:fixed}body::after{content:"";position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.32;mix-blend-mode:soft-light;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}.seccion--suave{background:#fff0e2}.barra,.pie{background:#fff0e2}.app,.mitad:first-child{background:#fff0e2}.imagen{border:0;background:linear-gradient(160deg,#ffc83d,#e9572b 60%,#7a1f3d)}

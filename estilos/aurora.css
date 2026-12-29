@@ -1,0 +1,9 @@
+/* Aurora o malla de degradados: Luz de color difusa que da ambiente. */
+:root{
+  --fondo:#f4f2ff;--fondo-2:#ebe8ff;--superficie:#ffffff;--texto:#1c1838;--texto-2:#504a78;--acento:#5a3de0;--sobre-acento:#ffffff;--acento-2:#d23f94;--borde:#d8d2f5;--enlace:#5a3de0;--error:#b3261e;
+  --inv-fondo:#1c1838;--inv-superficie:#332f4c;--inv-texto:#ffffff;--inv-borde:#7b798c;--inv-texto-2:#d2d1d7;--inv-acento:#a392ee;--inv-sobre-acento:#1c1838;--inv-enlace:#a392ee;
+  --letra-titulo:"Figtree",sans-serif;
+  --letra:"Figtree",sans-serif;
+  --radio:20px;--radio-boton:99px;--sombra:0 16px 44px -20px rgba(70,50,180,.35);--trama:none;--sombra-flota:0 30px 80px rgba(60,40,160,.4);
+}
+body::before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(35% 40% at 25% 25%,#b8a6ff,transparent),radial-gradient(35% 40% at 78% 20%,#ffc0e2,transparent),radial-gradient(40% 40% at 60% 80%,#a6ecff,transparent);animation:deriva 22s ease-in-out infinite alternate}body{background:none}html{background:var(--fondo)}@keyframes deriva{to{transform:translate3d(6%,-5%,0) rotate(12deg)}}.seccion--suave{background:rgba(255,255,255,.45)}.barra{background:rgba(255,255,255,.85);border:0}.imagen{border:0;background:linear-gradient(135deg,#c9bbff,#ffd0e8 55%,#b9f0ff)}

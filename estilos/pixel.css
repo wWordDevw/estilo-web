@@ -1,0 +1,9 @@
+/* Pixel art: Cada punto se ve y cuenta. */
+:root{color-scheme:dark;
+  --fondo:#1f2a54;--fondo-2:#16204a;--superficie:#2b3a73;--texto:#ffffff;--texto-2:#cdd6ff;--acento:#ffd23f;--sobre-acento:#1a1a1a;--acento-2:#ff6b6b;--borde:#0b1030;--enlace:#ffd23f;--error:#ff8a80;
+  --inv-superficie:#2b3a73;--inv-texto:#ffffff;--inv-texto-2:#cdd6ff;--inv-acento:#ffd23f;--inv-sobre-acento:#1a1a1a;--inv-borde:#0b1030;--inv-fondo:#16204a;--inv-enlace:#ffd23f;
+  --letra-titulo:"Press Start 2P",monospace;
+  --letra:"VT323",monospace;
+  --radio:0px;--radio-boton:0px;--peso-titulo:400;--ajuste-titulo:0;--alto-titulo:1.45;--h1:clamp(1.25rem,3.6vw,2.7rem);--h2:clamp(1rem,2.3vw,1.7rem);--h3:.95rem;--grosor:4px;--sombra:6px 6px 0 #0b1030;--sombra-flota:10px 10px 0 #0b1030;--tiempo:0s;
+}
+body{font-size:1.35rem;line-height:1.35;image-rendering:pixelated}.boton{box-shadow:inset -4px -4px 0 rgba(0,0,0,.28);border-color:#0b1030}.boton:active{transform:translate(4px,4px)}.boton--texto{box-shadow:none;border-color:transparent}.marca{font-size:.85rem}.precio{font-size:1.5rem}.marquesina span{font-size:clamp(1.2rem,3vw,2.2rem)}.cita,.frase{font-size:clamp(1rem,2.2vw,1.7rem);line-height:1.6}.imagen{background:conic-gradient(#3f8f4f 25%,#357a43 0 50%,#3f8f4f 0 75%,#357a43 0) 0 0/32px 32px}.etiqueta,.icono{border-radius:0}.interruptor,.interruptor::after{border-radius:0}.menu-completo nav a{font-size:clamp(1.1rem,5vw,2rem)}.c-puntos i{border-radius:0}.app h1,.acceso-caja h1,.mitad h1{font-size:1.3rem}.dialogo h2{font-size:1.05rem}

@@ -1,0 +1,9 @@
+/* Y2K: El futuro visto desde el año 2000. */
+:root{
+  --fondo:#e6ecff;--fondo-2:#f7d9f3;--superficie:#f6f8ff;--texto:#1d1a52;--texto-2:#46427f;--acento:#7a1fb8;--sobre-acento:#ffffff;--acento-2:#0b7fb0;--borde:#a9b4e8;--enlace:#7a1fb8;--error:#b3261e;
+  --inv-fondo:#1d1a52;--inv-superficie:#343163;--inv-texto:#ffffff;--inv-borde:#7c7a9b;--inv-texto-2:#d2d1dc;--inv-acento:#c095dd;--inv-sobre-acento:#1d1a52;--inv-enlace:#c095dd;
+  --letra-titulo:"Orbitron",sans-serif;
+  --letra:"Figtree",sans-serif;
+  --radio:22px;--radio-boton:99px;--peso-titulo:800;--grosor:2px;--sombra:inset 0 2px 4px #fff,0 10px 26px rgba(80,60,190,.25);--sombra-flota:inset 0 2px 4px #fff,0 30px 60px rgba(60,40,160,.45);--h1:clamp(2.1rem,5.6vw,4.6rem);
+}
+body{background:linear-gradient(160deg,#cfe0ff,#f7d3f2 50%,#d4fff4) fixed}.seccion--suave{background:rgba(255,255,255,.55)}.boton{background:linear-gradient(#fff,#cfd8f5 48%,#a9b7ea 52%,#eef2ff);box-shadow:inset 0 1px 2px #fff,0 3px 8px rgba(60,40,160,.35)}.boton--principal{background:linear-gradient(#9a47d1,#7318b0 48%,#5c0d93 52%,#8a35c4)}.boton--texto{background:none;box-shadow:none}.imagen{background:radial-gradient(circle at 34% 28%,#fff 0 5%,#f3c6f7 16%,#a06be8 48%,#3f2b9c 80%)}.icono{border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff,#d9c0ff 40%,#a9b7ea)}

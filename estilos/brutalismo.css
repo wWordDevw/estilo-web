@@ -1,0 +1,9 @@
+/* Brutalismo web: La web sin maquillar: HTML crudo y directo. */
+:root{
+  --fondo:#ffffff;--fondo-2:#eeeeee;--superficie:#ffffff;--texto:#000000;--texto-2:#333333;--acento:#0000ee;--sobre-acento:#ffffff;--acento-2:#000000;--borde:#000000;--enlace:#0000ee;--error:#b3261e;
+  --inv-fondo:#000000;--inv-superficie:#1a1a1a;--inv-texto:#ffffff;--inv-borde:#6b6b6b;--inv-texto-2:#cccccc;--inv-acento:#7b7bf6;--inv-sobre-acento:#000000;--inv-enlace:#7b7bf6;
+  --letra-titulo:"Times New Roman",Times,serif;
+  --letra:"Times New Roman",Times,serif;
+  --radio:0px;--radio-boton:0px;--ajuste-titulo:0;--h1:clamp(2.2rem,5vw,3.6rem);--h2:2rem;--aire:clamp(28px,4vw,48px);--ancho:1000px;--enlace:#0000ee;--tiempo:0s;
+}
+.boton{background:#eee;border:2px outset #999;min-height:44px;font-weight:400}.boton--principal{background:var(--acento);color:var(--sobre-acento)}.barra{position:static;border-bottom:2px solid #000}.barra nav a{color:#0000ee;text-decoration:underline}.tarjeta{border:1px solid #000}.etiqueta{border-radius:0}th,td{border:1px solid #000}

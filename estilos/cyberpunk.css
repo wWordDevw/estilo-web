@@ -1,0 +1,9 @@
+/* Cyberpunk o HUD: Panel de ciencia ficción: neón y datos. */
+:root{color-scheme:dark;
+  --fondo:#07060d;--fondo-2:#100d1c;--superficie:#151126;--texto:#eafcff;--texto-2:#a9c3d6;--acento:#00f0ff;--sobre-acento:#03141a;--acento-2:#ff2bd6;--borde:#2c5a78;--enlace:#00f0ff;--error:#ff8a80;
+  --inv-superficie:#151126;--inv-texto:#eafcff;--inv-texto-2:#a9c3d6;--inv-acento:#00f0ff;--inv-sobre-acento:#03141a;--inv-borde:#2c5a78;--inv-fondo:#100d1c;--inv-enlace:#00f0ff;
+  --letra-titulo:"Orbitron",sans-serif;
+  --letra:"Space Grotesk",system-ui,sans-serif;
+  --radio:0px;--radio-boton:0px;--caja-titulo:uppercase;--ajuste-titulo:.01em;--h1:clamp(2rem,5.6vw,4.4rem);--sombra-flota:0 0 0 1px #ff2bd6,0 0 50px rgba(255,43,214,.4);--trama:none;
+}
+body{background:repeating-linear-gradient(transparent 0 3px,rgba(0,240,255,.03) 3px 4px),radial-gradient(60vw 50vh at 90% 0,rgba(255,43,214,.2),transparent),var(--fondo)}h1{text-shadow:-2px 0 #ff2bd6,2px 0 #007a94}.boton{clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,13px 100%,0 calc(100% - 13px));text-transform:uppercase}.boton:focus-visible{outline-offset:-5px;outline-color:#ff2bd6}.tarjeta{clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);border-left:3px solid #ff2bd6}.imagen{background:linear-gradient(#ff2bd644,#00f0ff33),repeating-linear-gradient(90deg,#0c1a2a 0 14px,#13243a 14px 28px)}.menu-completo nav a{font-size:clamp(1.5rem,6vw,3rem)}

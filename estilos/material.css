@@ -1,0 +1,10 @@
+/* Material Design: Hojas de papel digital con elevación y movimiento coherentes. */
+:root{
+  --fondo:#fef7ff;--fondo-2:#f3edf7;--superficie:#f7f2fa;--texto:#1d1b20;--texto-2:#49454f;--acento:#6750a4;--sobre-acento:#ffffff;--acento-2:#7d5260;--borde:#cac4d0;--enlace:#6750a4;--error:#b3261e;
+  --inv-fondo:#1d1b20;--inv-superficie:#343236;--inv-texto:#ffffff;--inv-borde:#7c7b7e;--inv-texto-2:#d2d1d2;--inv-acento:#a395c8;--inv-sobre-acento:#1d1b20;--inv-enlace:#a395c8;
+  --letra-titulo:"Roboto",sans-serif;
+  --letra:"Roboto",sans-serif;
+  --radio:16px;--radio-boton:99px;--peso-titulo:500;--ajuste-titulo:0;--grosor:1px;--sombra:0 1px 2px rgba(0,0,0,.25),0 1px 3px 1px rgba(0,0,0,.12);--sombra-flota:0 8px 12px 6px rgba(0,0,0,.15),0 4px 4px rgba(0,0,0,.3);--curva:cubic-bezier(.2,0,0,1);--tiempo:.3s;
+}
+.tarjeta,.dialogo{border:0}.dialogo{border-radius:28px}.boton{font-weight:500;position:relative;overflow:hidden}.boton::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,currentColor 10%,transparent 11%) center/1000% 1000%;opacity:0;transition:background-size .5s,opacity .7s}.boton:active::after{background-size:0 0;opacity:.25;transition:0s}
+.campo input,.campo textarea,.campo select{border-radius:4px 4px 0 0;border:0;border-bottom:1px solid var(--texto-2);background:#e6e0e9}.campo input:focus{border-bottom:2px solid var(--acento)}.etiqueta{border-radius:8px}.icono{border:0;background:#e8def8;border-radius:99px}

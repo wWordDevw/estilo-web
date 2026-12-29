@@ -1,0 +1,408 @@
+{
+  "$schema": "./mecanismos.schema.json",
+  "version": "0.1.0",
+  "actualizado": "2026-12-29",
+  "idioma": "es",
+  "objetivo": "Convención para construir sitios de nivel 4 y 5. Da el orden de trabajo y las piezas; el diseño final sale de iterar en cada web.",
+  "orden_de_trabajo": [
+    {
+      "paso": 1,
+      "nombre": "Idea",
+      "hacer": "Escribir en una frase qué elemento propio de la marca se mueve y en qué se convierte.",
+      "listo_cuando": "La frase no serviría para otra marca."
+    },
+    {
+      "paso": 2,
+      "nombre": "Guion",
+      "hacer": "Lista de secciones con mensaje, tema claro u oscuro y un solo mecanismo protagonista por sección.",
+      "listo_cuando": "No hay dos seguidas con el mismo mecanismo."
+    },
+    {
+      "paso": 3,
+      "nombre": "Base sin movimiento",
+      "hacer": "Maquetar todo con contenido real, móvil primero, sin animación.",
+      "listo_cuando": "Se entiende y se puede usar así."
+    },
+    {
+      "paso": 4,
+      "nombre": "Componentes",
+      "hacer": "Menú, ventanas, filtros y formularios con teclado y foco.",
+      "listo_cuando": "Se recorre entero sin ratón."
+    },
+    {
+      "paso": 5,
+      "nombre": "Movimiento",
+      "hacer": "Añadir los mecanismos de uno en uno, empezando por el protagonista.",
+      "listo_cuando": "Cada uno tiene versión de móvil y de movimiento reducido."
+    },
+    {
+      "paso": 6,
+      "nombre": "Escena y transiciones",
+      "hacer": "Solo si el guion las pide; en archivo aparte y con alternativa.",
+      "listo_cuando": "La primera pantalla no espera por ellas."
+    },
+    {
+      "paso": 7,
+      "nombre": "Pulido",
+      "hacer": "Recorrer con la rueda y con el dedo, a 390 y 1440 px, corrigiendo tamaños, tiempos y cortes.",
+      "listo_cuando": "Lo aprueba una persona. Aquí se va la mayor parte del tiempo."
+    }
+  ],
+  "reglas": [
+    "La rueda y el gesto táctil responden al instante; el suavizado se deja para saltos y animaciones",
+    "La primera imagen visible no se oculta para animarla",
+    "Una animación con imagen espera a que la imagen cargue",
+    "No forzar alto de pantalla completa en móvil si el contenido no lo llena",
+    "El mismo componente se construye una sola vez para todas las páginas",
+    "Todo efecto tiene estado final correcto si el JavaScript falla",
+    "De webs ajenas se estudia el mecanismo; no se copian código, marca ni recursos"
+  ],
+  "mecanismos": [
+    {
+      "id": "elemento-conductor",
+      "nombre": "Elemento conductor",
+      "para_que": "Un elemento de la marca viaja y se transforma para unir secciones.",
+      "como_se_construye": "Elegir forma inicial, recorrido y forma final. Medir origen y destino en el DOM, calcular el avance de 0 a 1 con el scroll e interpolar. SVG si la forma es simple; WebGL si se funde o deforma.",
+      "en_movil": "Recorrido más corto o solo el estado final.",
+      "movimiento_reducido": "Mostrar el estado final sin viaje.",
+      "fallos_tipicos": [
+        "tapa el texto",
+        "no recalcular al cambiar tamaño o cargar fuentes"
+      ],
+      "capas": [
+        "scroll",
+        "comportamiento",
+        "escena"
+      ],
+      "coste": "alto"
+    },
+    {
+      "id": "seccion-anclada",
+      "nombre": "Sección anclada",
+      "para_que": "Detener la página mientras algo se explica.",
+      "como_se_construye": "Contenedor alto y dentro un bloque con position: sticky. Avance = (scroll − inicio) / recorrido.",
+      "en_movil": "Acortar el recorrido o apilar los pasos.",
+      "movimiento_reducido": "Quitar el anclaje y apilar.",
+      "fallos_tipicos": [
+        "overflow en un padre rompe sticky",
+        "suavizar dos veces hace que llegue tarde"
+      ],
+      "capas": [
+        "scroll",
+        "estructura"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "scroll-horizontal",
+      "nombre": "Tira horizontal",
+      "para_que": "Recorrer proyectos o servicios sin alargar la página a la vista.",
+      "como_se_construye": "Alto de sección = alto de pantalla + ancho sobrante de la tira; la tira se mueve con translate3d.",
+      "en_movil": "Deslizar con el dedo y scroll-snap, sin anclar.",
+      "movimiento_reducido": "Tira normal con desplazamiento propio.",
+      "fallos_tipicos": [
+        "no se nota que hay más",
+        "el foco del teclado queda fuera de pantalla"
+      ],
+      "capas": [
+        "scroll",
+        "estructura",
+        "comportamiento"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "texto-por-palabras",
+      "nombre": "Texto que se enciende",
+      "para_que": "Marcar el ritmo de lectura de una frase importante.",
+      "como_se_construye": "Envolver cada palabra en un span y activarlas según el avance de la sección.",
+      "en_movil": "Igual, con recorrido corto.",
+      "movimiento_reducido": "Texto completo desde el inicio.",
+      "fallos_tipicos": [
+        "contraste bajo en las palabras apagadas",
+        "usarlo en párrafos largos"
+      ],
+      "capas": [
+        "scroll",
+        "comportamiento"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "texto-por-lineas",
+      "nombre": "Entrada por líneas o letras",
+      "para_que": "Dar peso a un titular al aparecer.",
+      "como_se_construye": "Partir el texto tras cargar la fuente, agrupar por línea y animar transform y opacity con desfase corto.",
+      "en_movil": "Por líneas, no por letras.",
+      "movimiento_reducido": "Sin animación.",
+      "fallos_tipicos": [
+        "partir antes de que cargue la fuente",
+        "espacios dentro de los span",
+        "texto que nunca se revela"
+      ],
+      "capas": [
+        "comportamiento"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "entrada-al-ver",
+      "nombre": "Entrada al aparecer",
+      "para_que": "Señalar que llega contenido nuevo.",
+      "como_se_construye": "IntersectionObserver añade una clase una sola vez.",
+      "en_movil": "Más corta y con menos distancia.",
+      "movimiento_reducido": "Visible desde el inicio.",
+      "fallos_tipicos": [
+        "ocultar lo primero que se ve retrasa la carga percibida",
+        "la entrada termina antes de que baje la imagen",
+        "ponerla en todo"
+      ],
+      "capas": [
+        "comportamiento"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "marquesina-scroll",
+      "nombre": "Marquesina",
+      "para_que": "Separar secciones y repetir un mensaje.",
+      "como_se_construye": "Texto duplicado que se mueve con translate, solo o ligado al scroll.",
+      "en_movil": "Igual, más lenta.",
+      "movimiento_reducido": "Quieta.",
+      "fallos_tipicos": [
+        "el lector de pantalla lee las copias: ocultarlas con aria-hidden"
+      ],
+      "capas": [
+        "scroll"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "avance-pasos",
+      "nombre": "Indicador de avance",
+      "para_que": "Decir cuánto queda dentro de una sección larga.",
+      "como_se_construye": "Barra con scaleX o scaleY según el avance, o número de paso.",
+      "en_movil": "Barra fina o «2 de 4».",
+      "movimiento_reducido": "Se mantiene, sin suavizado.",
+      "fallos_tipicos": [
+        "no coincide con el paso visible"
+      ],
+      "capas": [
+        "scroll"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "cambio-de-tema",
+      "nombre": "Cambio claro/oscuro entre secciones",
+      "para_que": "Separar capítulos sin líneas.",
+      "como_se_construye": "Variables de color por sección; la cabecera detecta sobre qué fondo está.",
+      "en_movil": "Igual.",
+      "movimiento_reducido": "Cambio sin transición.",
+      "fallos_tipicos": [
+        "cabecera ilegible en el borde entre dos secciones"
+      ],
+      "capas": [
+        "tokens",
+        "comportamiento"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "parallax-imagen",
+      "nombre": "Parallax dentro del marco",
+      "para_que": "Dar profundidad a una foto.",
+      "como_se_construye": "Imagen algo mayor que su marco, desplazada unos puntos con el scroll.",
+      "en_movil": "Desactivar o mínimo.",
+      "movimiento_reducido": "Desactivar.",
+      "fallos_tipicos": [
+        "se ve el borde de la imagen"
+      ],
+      "capas": [
+        "scroll"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "escena-3d",
+      "nombre": "Escena 3D",
+      "para_que": "Convertir una lista o un producto en un lugar.",
+      "como_se_construye": "Three.js en su propio archivo, cargado con import() al acercarse. Imágenes reducidas para textura. Parar el dibujo fuera de pantalla.",
+      "en_movil": "Menos detalle, versión sin WebGL o lista.",
+      "movimiento_reducido": "Lista equivalente.",
+      "fallos_tipicos": [
+        "cargar imágenes originales como textura",
+        "no liberar la escena al cambiar de página",
+        "sin alternativa en HTML"
+      ],
+      "capas": [
+        "escena",
+        "recursos",
+        "comportamiento"
+      ],
+      "coste": "muy alto"
+    },
+    {
+      "id": "pantalla-de-carga",
+      "nombre": "Pantalla de carga",
+      "para_que": "Tapar una espera real y presentar la marca.",
+      "como_se_construye": "Contar archivos de verdad, poner un tope de tiempo y mostrarla solo en la primera visita.",
+      "en_movil": "Más corta.",
+      "movimiento_reducido": "Omitir.",
+      "fallos_tipicos": [
+        "espera inventada",
+        "scroll bloqueado si algo falla"
+      ],
+      "capas": [
+        "comportamiento",
+        "navegacion"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "transicion-pagina",
+      "nombre": "Transición entre páginas",
+      "para_que": "Mantener continuidad al navegar.",
+      "como_se_construye": "View Transitions, o una cortina que cubre, navega y descubre. Solo en enlaces internos normales.",
+      "en_movil": "Más corta o ninguna.",
+      "movimiento_reducido": "Ninguna.",
+      "fallos_tipicos": [
+        "el botón Atrás deja la cortina puesta",
+        "rompe abrir en otra pestaña"
+      ],
+      "capas": [
+        "navegacion",
+        "comportamiento"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "siguiente-continuo",
+      "nombre": "Siguiente página al seguir bajando",
+      "para_que": "Encadenar proyectos.",
+      "como_se_construye": "Bloque final con avance; al completarse navega. Precargar la siguiente al acercarse.",
+      "en_movil": "Botón normal.",
+      "movimiento_reducido": "Botón normal.",
+      "fallos_tipicos": [
+        "navegar sin querer: exigir un gesto real y dar un enlace"
+      ],
+      "capas": [
+        "scroll",
+        "navegacion"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "panel-desde-boton",
+      "nombre": "Panel que nace de su botón",
+      "para_que": "Mostrar de dónde sale un menú o carrito.",
+      "como_se_construye": "Medir el botón y animar el panel desde ese tamaño hasta el suyo.",
+      "en_movil": "Panel a pantalla completa o desde abajo.",
+      "movimiento_reducido": "Aparece sin crecer.",
+      "fallos_tipicos": [
+        "animar ancho y alto cuesta: probar en móvil",
+        "olvidar el foco"
+      ],
+      "capas": [
+        "componentes",
+        "comportamiento"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "modal-accesible",
+      "nombre": "Ventana emergente bien hecha",
+      "para_que": "Pedir o mostrar algo sin cambiar de página.",
+      "como_se_construye": "<dialog> con showModal(), o role=\"dialog\" con foco inicial, foco retenido, Escape, scroll bloqueado y devolver el foco al cerrar.",
+      "en_movil": "Hoja inferior a todo el ancho.",
+      "movimiento_reducido": "Sin animación.",
+      "fallos_tipicos": [
+        "robar el foco al escribir si se reinicia en cada cambio",
+        "ventanas anidadas que desbloquean el scroll",
+        "no devolver el foco"
+      ],
+      "capas": [
+        "componentes",
+        "comportamiento"
+      ],
+      "coste": "medio"
+    },
+    {
+      "id": "cursor-contextual",
+      "nombre": "Cursor con mensaje",
+      "para_que": "Decir qué pasa al pulsar («Ver», «Arrastra»).",
+      "como_se_construye": "Burbuja que sigue al puntero con transform; el cursor real no se oculta.",
+      "en_movil": "No existe: poner la etiqueta visible.",
+      "movimiento_reducido": "Etiqueta fija.",
+      "fallos_tipicos": [
+        "ocultar el cursor en formularios"
+      ],
+      "capas": [
+        "comportamiento"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "foco-puntero",
+      "nombre": "Luz que sigue al puntero",
+      "para_que": "Dar vida a tarjetas oscuras.",
+      "como_se_construye": "Variables --x y --y con un degradado radial.",
+      "en_movil": "No.",
+      "movimiento_reducido": "No.",
+      "fallos_tipicos": [
+        "ponerlo en todas las tarjetas"
+      ],
+      "capas": [
+        "css_avanzado",
+        "comportamiento"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "inclinacion-puntero",
+      "nombre": "Inclinación por puntero",
+      "para_que": "Sugerir volumen.",
+      "como_se_construye": "rotateX y rotateY con perspectiva y límite de pocos grados.",
+      "en_movil": "No.",
+      "movimiento_reducido": "No.",
+      "fallos_tipicos": [
+        "marea si el ángulo es grande"
+      ],
+      "capas": [
+        "comportamiento"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "linea-que-se-dibuja",
+      "nombre": "Línea que se dibuja",
+      "para_que": "Conectar pasos o subrayar.",
+      "como_se_construye": "SVG con stroke-dashoffset ligado al avance.",
+      "en_movil": "Vertical y simple.",
+      "movimiento_reducido": "Dibujada desde el inicio.",
+      "fallos_tipicos": [
+        "el grosor cambia al escalar el SVG"
+      ],
+      "capas": [
+        "scroll"
+      ],
+      "coste": "bajo"
+    },
+    {
+      "id": "arrastrable",
+      "nombre": "Arrastrar",
+      "para_que": "Explorar un carrusel o jugar con piezas.",
+      "como_se_construye": "Eventos de puntero con captura, inercia corta y botones equivalentes.",
+      "en_movil": "Desplazamiento nativo con scroll-snap.",
+      "movimiento_reducido": "Sin inercia.",
+      "fallos_tipicos": [
+        "bloquear el scroll vertical",
+        "sin alternativa de teclado"
+      ],
+      "capas": [
+        "comportamiento"
+      ],
+      "coste": "medio"
+    }
+  ]
+}

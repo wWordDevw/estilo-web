@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel de trabajo</title>
+<link rel="stylesheet" href="../base.css">
+<style>
+.app{display:grid;grid-template-columns:minmax(0,1fr);min-height:100vh}.app .entre,.app .fila{min-width:0;flex-wrap:wrap}.entrada{max-width:100%}.lado{background:var(--fondo-2);border-bottom:var(--grosor) solid var(--borde);padding:16px var(--margen);display:grid;gap:12px;min-width:0}.lado nav{display:flex;gap:6px;overflow-x:auto}.lado a{padding:9px 12px;color:var(--texto);text-decoration:none;border-radius:min(var(--radio),14px);white-space:nowrap}.lado a[aria-current]{background:var(--acento);color:var(--sobre-acento)}
+.zona{padding:24px var(--margen);display:grid;gap:20px;align-content:start;min-width:0}.zona h1{font-size:var(--h2)}.cifras{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}td .boton{min-height:34px;padding:4px 12px}th[aria-sort=ascending] button::after{content:" ▲"}th[aria-sort=descending] button::after{content:" ▼"}
+@media(min-width:900px){.app{grid-template-columns:220px minmax(0,1fr)}.lado{border-bottom:0;border-right:var(--grosor) solid var(--borde);padding:22px 14px;align-content:start}.lado nav{flex-direction:column}.zona{padding:28px 32px}}
+</style>
+<link id="estilo" rel="stylesheet" href="../estilos/en-blanco.css">
+<script src="../js/estilo.js"></script>
+</head>
+<body data-plantilla="panel-datos" id="inicio">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<div class="app"><aside class="lado"><span class="marca">Tu marca</span><nav aria-label="Secciones"><a href="#" aria-current="page">Pedidos</a><a href="#">Clientes</a><a href="#">Informes</a><a href="#">Ajustes</a></nav></aside>
+<main id="contenido" class="zona">
+  <div class="entre"><h1>Pedidos</h1><button class="boton boton--principal" type="button" data-abre="nuevo" aria-haspopup="dialog">Nuevo pedido</button></div>
+  <div class="rejilla cifras"><div class="tarjeta"><p class="texto-2">Por entregar</p><p class="precio">00</p></div><div class="tarjeta"><p class="texto-2">Atrasados</p><p class="precio">00</p></div><div class="tarjeta"><p class="texto-2">Ventas del mes</p><p class="precio">$00</p></div></div>
+  <div class="entre"><div class="pestanas" role="group" aria-label="Filtrar por estado" data-grupo="estado"><button value="" aria-pressed="true">Todos</button><button value="Pendiente" aria-pressed="false">Pendientes</button><button value="Atrasado" aria-pressed="false">Atrasados</button><button value="Listo" aria-pressed="false">Listos</button></div>
+  <label class="fila"><span class="oculto">Buscar pedido o cliente</span><input class="entrada" id="busca" type="search" placeholder="Buscar pedido o cliente"></label></div>
+  <div class="tabla-marco" tabindex="0" role="region" aria-label="Tabla de pedidos"><table id="tabla"><thead><tr><th scope="col"><button type="button" data-col="0">Pedido</button></th><th scope="col"><button type="button" data-col="1">Cliente</button></th><th scope="col"><button type="button" data-col="2">Estado</button></th><th scope="col" class="num"><button type="button" data-col="3">Total</button></th><th scope="col"><span class="oculto">Acción</span></th></tr></thead><tbody>
+  <tr><td>A-001</td><td>Cliente uno</td><td><span class="etiqueta">Pendiente</span></td><td class="num">120</td><td><button class="boton" type="button" data-abre="detalle" aria-label="Ver A-001">Ver</button></td></tr><tr><td>A-002</td><td>Cliente dos</td><td><span class="etiqueta">Listo</span></td><td class="num">85</td><td><button class="boton" type="button" data-abre="detalle" aria-label="Ver A-002">Ver</button></td></tr><tr><td>A-003</td><td>Cliente tres</td><td><span class="etiqueta">Atrasado</span></td><td class="num">340</td><td><button class="boton" type="button" data-abre="detalle" aria-label="Ver A-003">Ver</button></td></tr><tr><td>A-004</td><td>Cliente cuatro</td><td><span class="etiqueta">Listo</span></td><td class="num">60</td><td><button class="boton" type="button" data-abre="detalle" aria-label="Ver A-004">Ver</button></td></tr><tr><td>A-005</td><td>Cliente cinco</td><td><span class="etiqueta">Pendiente</span></td><td class="num">210</td><td><button class="boton" type="button" data-abre="detalle" aria-label="Ver A-005">Ver</button></td></tr><tr><td>A-006</td><td>Cliente seis</td><td><span class="etiqueta">Listo</span></td><td class="num">95</td><td><button class="boton" type="button" data-abre="detalle" aria-label="Ver A-006">Ver</button></td></tr></tbody></table></div>
+  <p class="aviso" id="sin" role="status" hidden>Ningún pedido coincide. Prueba con otro nombre o quita el filtro.</p>
+</main></div>
+<dialog class="hoja" id="detalle" aria-labelledby="t-det"><div class="dialogo-cuerpo"><div class="entre"><h2 id="t-det">Detalle del pedido</h2><button class="boton" type="button" data-cierra>Cerrar</button></div><p class="texto-2">Datos, historial y acciones sin salir de la tabla.</p><button class="boton boton--principal" type="button" data-temporal="Pedido marcado como listo">Marcar como listo</button></div></dialog>
+<dialog class="dialogo" id="nuevo" aria-labelledby="t-nue"><form class="dialogo-cuerpo" data-prueba><h2 id="t-nue">Nuevo pedido</h2><div class="campo"><label for="n-cli">Cliente</label><input id="n-cli" required><p class="fallo" hidden>Elige un cliente.</p></div><div class="campo"><label for="n-tot">Total</label><input id="n-tot" inputmode="decimal" pattern="[0-9]+([.,][0-9]+)?" required><p class="fallo" hidden>Escribe un número, como 120.</p></div><div class="dialogo-pie"><button class="boton" type="button" data-cierra>Cancelar</button><button class="boton boton--principal">Guardar pedido</button></div></form></dialog>
+<script>
+addEventListener('DOMContentLoaded',function(){var t=document.querySelector('#tabla tbody'),F=[].slice.call(t.rows),est='',q='',b=document.getElementById('busca');
+function filtra(){var n=0;F.forEach(function(r){var ok=(!est||r.cells[2].textContent===est)&&r.textContent.toLowerCase().indexOf(q)>-1;r.hidden=!ok;n+=ok});document.getElementById('sin').hidden=n>0}
+document.addEventListener('grupo',function(e){est=e.detail.valor;filtra()});b.addEventListener('input',function(){q=b.value.trim().toLowerCase();filtra()});
+document.querySelectorAll('[data-col]').forEach(function(x){x.addEventListener('click',function(){var th=x.closest('th'),i=+x.dataset.col,d=th.getAttribute('aria-sort')==='ascending'?-1:1;document.querySelectorAll('th').forEach(function(o){o.removeAttribute('aria-sort')});th.setAttribute('aria-sort',d>0?'ascending':'descending');F.sort(function(a,c){return d*a.cells[i].textContent.localeCompare(c.cells[i].textContent,'es',{numeric:true})}).forEach(function(r){t.appendChild(r)})})})});
+</script>
+<script src="../js/base.js"></script>
+</body>
+</html>

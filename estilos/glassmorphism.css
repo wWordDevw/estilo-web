@@ -1,0 +1,12 @@
+/* Glassmorphism: Vidrio esmerilado: se intuye lo que hay detrás. */
+:root{
+  --fondo:#dfe9fb;--fondo-2:#cfdcf7;--superficie:#f3f7ff;--texto:#10203a;--texto-2:#35466a;--acento:#2447c9;--sobre-acento:#ffffff;--acento-2:#b0338c;--borde:#b9c8e8;--enlace:#2447c9;--error:#b3261e;
+  --inv-fondo:#10203a;--inv-superficie:#28364e;--inv-texto:#ffffff;--inv-borde:#747e8d;--inv-texto-2:#cfd2d8;--inv-acento:#90a1e3;--inv-sobre-acento:#10203a;--inv-enlace:#90a1e3;
+  --letra-titulo:"Figtree",sans-serif;
+  --letra:"Figtree",sans-serif;
+  --radio:22px;--radio-boton:99px;--sombra:inset 0 1px 0 rgba(255,255,255,.8),0 24px 50px -26px rgba(20,40,90,.45);--sombra-flota:inset 0 1px 0 rgba(255,255,255,.8),0 40px 90px -20px rgba(20,40,90,.6);--velo:rgba(20,35,70,.35);
+}
+body{background:radial-gradient(38vw 38vw at 88% 8%,#ffb8de,transparent 70%),radial-gradient(46vw 46vw at 4% 42%,#8fb8ff,transparent 70%),radial-gradient(40vw 40vw at 92% 88%,#9fe7e0,transparent 70%),var(--fondo);background-attachment:fixed}
+.seccion--suave{background:none}.barra,.tarjeta,.dialogo,.hoja,.hoja-inferior,.cookies,.pie{background:rgba(255,255,255,.74);border-color:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(16px) saturate(180%);backdrop-filter:blur(16px) saturate(180%)}
+dialog::backdrop{backdrop-filter:blur(5px)}.boton:not(.boton--principal,.boton--texto){background:rgba(255,255,255,.7)}.seccion--inversa .tarjeta{background:var(--superficie)}
+@supports not (backdrop-filter:blur(1px)){.barra,.tarjeta,.dialogo,.hoja,.cookies{background:#f3f7ff}}@media(prefers-reduced-transparency:reduce){.barra,.tarjeta,.dialogo,.hoja,.hoja-inferior,.cookies,.pie{background:#f3f7ff;backdrop-filter:none}}

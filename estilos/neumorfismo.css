@@ -1,0 +1,11 @@
+/* Neumorfismo: Los elementos parecen salir del propio fondo, como relieve en plástico blando. */
+:root{
+  --fondo:#e4e9f1;--fondo-2:#e4e9f1;--superficie:#e4e9f1;--texto:#29344a;--texto-2:#4b5872;--acento:#3d52a8;--sobre-acento:#ffffff;--acento-2:#a83d72;--borde:#e4e9f1;--enlace:#3d52a8;--error:#b3261e;
+  --inv-fondo:#29344a;--inv-superficie:#3e485c;--inv-texto:#ffffff;--inv-borde:#838996;--inv-texto-2:#d4d6db;--inv-acento:#b1badc;--inv-sobre-acento:#29344a;--inv-enlace:#b1badc;
+  --letra-titulo:"Nunito",sans-serif;
+  --letra:"Nunito",sans-serif;
+  --radio:24px;--radio-boton:16px;--grosor:0px;--sombra:9px 9px 18px #c2c9d6,-9px -9px 18px #ffffff;--sombra-flota:16px 16px 40px rgba(110,125,155,.6);--trama:none;
+}
+.boton{box-shadow:5px 5px 11px #c2c9d6,-5px -5px 11px #fff}.boton:active,.pestanas [aria-pressed=true]{box-shadow:inset 4px 4px 9px rgba(40,55,90,.35)}.boton--texto{box-shadow:none}
+.campo input,.campo textarea,.campo select,.entrada{box-shadow:inset 5px 5px 10px #c2c9d6,inset -5px -5px 10px #fff;border:1px solid #8390a8}.imagen,.icono{box-shadow:inset 6px 6px 12px #c2c9d6,inset -6px -6px 12px #fff}
+.pestanas button{box-shadow:4px 4px 9px #c2c9d6,-4px -4px 9px #fff}.interruptor{border:1px solid #6b7892;box-shadow:inset 3px 3px 6px #c2c9d6}.seccion--inversa .tarjeta,.seccion--inversa .boton,.seccion--inversa .campo :is(input,textarea){box-shadow:none}
