@@ -6,7 +6,7 @@ Una skill para elegir el estilo de una web **viéndolo**. Pregunta poco, enseña
 
 ## Instalar en Claude Code
 
-    git clone https://github.com/Program0017/estilo-web.git ~/.claude/skills/estilo-web
+    git clone https://github.com/wWordDevw/estilo-web.git ~/.claude/skills/estilo-web
 
 Abre una sesión nueva y pídelo con tus palabras:
 
